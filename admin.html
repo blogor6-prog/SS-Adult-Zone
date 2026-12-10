@@ -3,257 +3,467 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SS viral Zone — GitHub WP Admin</title>
+  <title>SS viral Zone — Pro Dark Admin</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --wp-dark: #1d2327;
-      --wp-darker: #101517;
-      --wp-blue: #2271b1;
-      --wp-blue-hover: #135e96;
-      --wp-bg: #f0f0f1;
-      --wp-border: #c3c4c7;
-      --wp-text: #1d2327;
-      --wp-muted: #646970;
-      --wp-red: #d63638;
-      --wp-green: #00a32a;
-      --wp-amber: #dba617;
+      --bg-main: #090a0f;
+      --bg-panel: #11131c;
+      --bg-card: #161925;
+      --bg-input: #0d0f17;
+      --border: rgba(139, 92, 246, 0.22);
+      --border-soft: rgba(255, 255, 255, 0.08);
+      --purple: #8b5cf6;
+      --purple-dark: #6d28d9;
+      --blue: #3b82f6;
+      --cyan: #06b6d4;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --red: #ef4444;
+      --green: #22c55e;
+      --amber: #f59e0b;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Hind Siliguri', sans-serif; }
-    body { background: var(--wp-bg); color: var(--wp-text); min-height: 100vh; }
+    body { background: var(--bg-main); color: var(--text); min-height: 100vh; }
 
-    .login-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
-    .login-box { width: 100%; max-width: 390px; }
+    /* Login */
+    .login-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; background: radial-gradient(circle at top, rgba(139,92,246,0.22), #090a0f 65%); }
+    .login-box { width: 100%; max-width: 410px; }
     .login-logo { text-align: center; margin-bottom: 18px; }
-    .login-logo-badge { display: inline-flex; align-items: center; justify-content: center; width: 62px; height: 62px; border-radius: 50%; background: var(--wp-dark); color: #fff; font-size: 26px; margin-bottom: 8px; }
-    .login-logo h1 { font-size: 20px; color: var(--wp-dark); }
-    .login-card { background: #fff; border: 1px solid var(--wp-border); padding: 22px; }
+    .login-badge { display: inline-flex; align-items: center; justify-content: center; width: 64px; height: 64px; border-radius: 18px; background: linear-gradient(135deg, var(--purple), var(--blue)); font-size: 28px; margin-bottom: 8px; box-shadow: 0 10px 30px rgba(139,92,246,0.35); }
+    .login-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; box-shadow: 0 20px 50px rgba(0,0,0,0.6); }
+
+    /* Inputs & Buttons */
     .form-group { margin-bottom: 12px; }
-    .form-group label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 4px; }
-    .wp-input, .wp-select, .wp-textarea { width: 100%; padding: 8px 10px; border: 1px solid #8c8f94; border-radius: 4px; font-size: 13.5px; background: #fff; outline: none; }
-    .wp-input:focus, .wp-select:focus, .wp-textarea:focus { border-color: var(--wp-blue); box-shadow: 0 0 0 1px var(--wp-blue); }
+    .form-group label { display: block; font-size: 12.5px; font-weight: 700; color: #cbd5e1; margin-bottom: 5px; }
+    .wp-input, .wp-select, .wp-textarea {
+      width: 100%; padding: 9px 11px; border: 1px solid var(--border-soft); border-radius: 8px;
+      font-size: 13px; background: var(--bg-input); color: var(--text); outline: none; transition: border-color 0.2s;
+    }
+    .wp-textarea { min-height: 95px; font-family: monospace; font-size: 12px; resize: vertical; }
+    .wp-input:focus, .wp-select:focus, .wp-textarea:focus { border-color: var(--purple); box-shadow: 0 0 0 2px rgba(139,92,246,0.2); }
 
-    .wp-btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 8px 14px; border-radius: 4px; border: 1px solid var(--wp-blue); background: var(--wp-blue); color: #fff; font-size: 13px; font-weight: 700; cursor: pointer; }
-    .wp-btn:hover { background: var(--wp-blue-hover); }
-    .wp-btn:disabled { opacity: 0.6; cursor: not-allowed; }
-    .wp-btn-secondary { background: #f6f7f7; color: var(--wp-blue); border-color: var(--wp-blue); }
-    .wp-btn-danger { background: var(--wp-red); border-color: var(--wp-red); color: #fff; }
-    .wp-btn-success { background: var(--wp-green); border-color: var(--wp-green); color: #fff; }
-    .wp-btn-sm { padding: 5px 10px; font-size: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 14px;
+      border-radius: 8px; border: none; background: linear-gradient(135deg, var(--purple), var(--blue));
+      color: #fff; font-size: 13px; font-weight: 700; cursor: pointer; transition: opacity 0.2s, transform 0.1s;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-secondary { background: #1e2235; border: 1px solid var(--border); color: #e2e8f0; }
+    .btn-danger { background: linear-gradient(135deg, #ef4444, #b91c1c); }
+    .btn-success { background: linear-gradient(135deg, #22c55e, #15803d); }
+    .btn-amber { background: linear-gradient(135deg, #f59e0b, #d97706); color: #111; }
+    .btn-tg { background: linear-gradient(135deg, #0284c7, #2563eb); color: #fff; }
+    .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 6px; }
 
-    .wp-topbar { position: fixed; top: 0; left: 0; width: 100%; height: 44px; background: var(--wp-dark); color: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 14px; z-index: 1000; }
-    .wp-topbar-left { display: flex; align-items: center; gap: 10px; }
-    .mobile-menu-btn { display: none; background: transparent; border: 1px solid #50575e; color: #fff; padding: 4px 8px; border-radius: 3px; cursor: pointer; font-size: 15px; }
-    .wp-topbar-brand { font-size: 14px; font-weight: 700; }
-    .wp-topbar-link { color: #72aee6; font-size: 12.5px; font-weight: 700; cursor: pointer; text-decoration: none; }
+    /* Layout */
+    .topbar {
+      position: fixed; top: 0; left: 0; width: 100%; height: 54px;
+      background: rgba(17, 19, 28, 0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between;
+      padding: 0 12px; z-index: 1000; gap: 6px;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .mobile-menu-btn { display: none; background: #1e2235; border: 1px solid var(--border); color: #fff; padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 15px; }
+    .brand-txt { font-size: 15px; font-weight: 800; background: linear-gradient(90deg, #fff, #a78bfa, #60a5fa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; white-space: nowrap; }
+    .topbar-right { display: flex; align-items: center; gap: 6px; font-size: 12px; flex-wrap: nowrap; }
+    .admin-pill { background: rgba(139,92,246,0.18); border: 1px solid var(--border); padding: 4px 9px; border-radius: 999px; font-weight: 700; color: #c4b5fd; white-space: nowrap; }
 
-    .wp-shell { display: none; padding-top: 44px; min-height: 100vh; }
-    .wp-sidebar { position: fixed; top: 44px; left: 0; bottom: 0; width: 205px; background: var(--wp-dark); color: #f0f0f1; overflow-y: auto; z-index: 900; transition: transform 0.2s ease; }
-    .wp-menu { list-style: none; padding: 10px 0; }
-    .wp-menu-item { display: flex; align-items: center; gap: 10px; padding: 10px 14px; font-size: 13.5px; cursor: pointer; border-left: 4px solid transparent; }
-    .wp-menu-item:hover { background: var(--wp-darker); color: #72aee6; }
-    .wp-menu-item.active { background: var(--wp-blue); color: #fff; font-weight: 700; border-left-color: #fff; }
-    .wp-menu-divider { height: 1px; background: #2c3338; margin: 8px 0; }
+    .shell { display: none; padding-top: 54px; min-height: 100vh; }
+    .sidebar {
+      position: fixed; top: 54px; left: 0; bottom: 0; width: 242px; background: var(--bg-panel);
+      border-right: 1px solid var(--border); overflow-y: auto; z-index: 900; transition: transform 0.2s ease; padding: 12px 10px;
+    }
+    .menu-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px;
+      border-radius: 9px; font-size: 13.5px; color: #cbd5e1; cursor: pointer; margin-bottom: 4px; transition: all 0.15s;
+    }
+    .menu-item:hover { background: rgba(139,92,246,0.12); color: #fff; }
+    .menu-item.active { background: linear-gradient(135deg, rgba(139,92,246,0.32), rgba(59,130,246,0.28)); color: #fff; font-weight: 700; border: 1px solid var(--border); }
+    .menu-divider { height: 1px; background: var(--border-soft); margin: 10px 4px; }
+    .pill-count { background: var(--red); color: #fff; font-size: 11px; font-weight: 800; padding: 1px 7px; border-radius: 999px; display: none; }
+    .pill-count.purple { background: var(--purple); }
+    .pill-count.amber { background: var(--amber); color: #111; }
 
-    .wp-main { margin-left: 205px; padding: 18px; }
-    .wp-page-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
-    .wp-page-title { font-size: 20px; font-weight: 700; }
+    .main { margin-left: 242px; padding: 18px; }
+    .page-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+    .page-title { font-size: 21px; font-weight: 800; }
 
-    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 12px; margin-bottom: 18px; }
-    .stat-card { background: #fff; border: 1px solid var(--wp-border); padding: 14px; border-left: 4px solid var(--wp-blue); }
-    .stat-card.green { border-left-color: var(--wp-green); }
-    .stat-card.amber { border-left-color: var(--wp-amber); }
-    .stat-card.red { border-left-color: var(--wp-red); }
-    .stat-num { font-size: 24px; font-weight: 800; }
-    .stat-label { font-size: 12px; color: var(--wp-muted); font-weight: 600; }
+    /* Stats Grid */
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .stat-card {
+      background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 12px; padding: 14px;
+      position: relative; overflow: hidden; cursor: pointer; transition: transform 0.15s, border-color 0.15s;
+    }
+    .stat-card:hover { transform: translateY(-2px); border-color: var(--purple); }
+    .stat-card::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: linear-gradient(90deg, var(--purple), var(--blue)); }
+    .stat-card.green::before { background: linear-gradient(90deg, #22c55e, #06b6d4); }
+    .stat-card.danger::before { background: var(--red); }
+    .stat-card.amber::before { background: #f59e0b; }
+    .stat-num { font-size: 25px; font-weight: 800; display: flex; align-items: center; justify-content: space-between; gap: 7px; }
+    .stat-label { font-size: 12px; color: var(--muted); font-weight: 600; margin-top: 2px; }
 
-    .wp-card { background: #fff; border: 1px solid var(--wp-border); margin-bottom: 16px; }
-    .wp-card-header { padding: 10px 14px; border-bottom: 1px solid var(--wp-border); font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
-    .wp-card-body { padding: 14px; }
+    /* Auto-Checker Bar */
+    .auto-check-bar {
+      background: linear-gradient(135deg, rgba(139,92,246,0.14), rgba(59,130,246,0.12));
+      border: 1px solid var(--border); border-radius: 12px; padding: 12px 15px; margin-bottom: 16px;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+    }
+    .progress-bar-wrap { width: 100%; margin-top: 8px; display: none; }
+    .progress-track { width: 100%; height: 7px; background: rgba(255,255,255,0.08); border-radius: 999px; overflow: hidden; margin-top: 5px; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--purple), var(--cyan)); transition: width 0.25s; }
+
+    /* Cards & Tables */
+    .card { background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 12px; margin-bottom: 16px; overflow: hidden; }
+    .card-head { padding: 11px 15px; border-bottom: 1px solid var(--border-soft); background: rgba(255,255,255,0.02); font-size: 14px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .card-body { padding: 15px; }
 
     .table-toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
-    .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; }
-    .filter-tab { color: var(--wp-blue); cursor: pointer; font-weight: 600; }
-    .filter-tab.active { color: var(--wp-dark); font-weight: 800; text-decoration: underline; }
+    .filter-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .filter-tab { padding: 5px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: var(--bg-card); border: 1px solid var(--border-soft); color: var(--muted); cursor: pointer; }
+    .filter-tab.active { background: linear-gradient(135deg, var(--purple), var(--blue)); color: #fff; border-color: transparent; }
 
-    .wp-table-wrap { width: 100%; overflow-x: auto; background: #fff; border: 1px solid var(--wp-border); }
-    table.wp-table { width: 100%; border-collapse: collapse; min-width: 650px; font-size: 13px; }
-    table.wp-table th, table.wp-table td { padding: 9px 11px; text-align: left; border-bottom: 1px solid #e5e5e5; vertical-align: middle; }
-    table.wp-table th { border-bottom: 1px solid var(--wp-border); font-weight: 700; }
-    table.wp-table tr:nth-child(even) { background: #f9f9f9; }
-    .thumb-img { width: 40px; height: 56px; object-fit: cover; border-radius: 3px; background: #1d2327; }
-    .badge { display: inline-block; padding: 2px 7px; border-radius: 3px; font-size: 11px; font-weight: 700; background: #e5e5e5; }
-    .badge-ok { background: #edfaef; color: #007017; border: 1px solid #68de7c; }
-    .badge-warn { background: #fcf0f1; color: #b32d2e; border: 1px solid #f86368; }
-    .badge-pin { background: #fff8e1; color: #9a6700; border: 1px solid #dba617; }
+    .bulk-bar {
+      display: none; background: rgba(139,92,246,0.16); border: 1px solid var(--purple); border-radius: 10px;
+      padding: 10px 14px; margin-bottom: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    }
 
-    .editor-grid { display: grid; grid-template-columns: 1fr 290px; gap: 16px; align-items: start; }
-    .two-col-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .three-col-inputs { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
-    .poster-preview-box { width: 100%; max-width: 160px; height: 220px; border: 1px dashed #8c8f94; border-radius: 4px; background: #f6f7f7; display: flex; align-items: center; justify-content: center; overflow: hidden; margin: 10px auto 0 auto; }
-    .poster-preview-box img { width: 100%; height: 100%; object-fit: cover; }
+    .table-wrap { width: 100%; overflow-x: auto; background: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 12px; }
+    table.tbl { width: 100%; border-collapse: collapse; min-width: 820px; font-size: 13px; }
+    table.tbl th, table.tbl td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border-soft); vertical-align: middle; }
+    table.tbl th { background: rgba(255,255,255,0.03); color: #cbd5e1; font-weight: 700; }
+    table.tbl tr:hover { background: rgba(139,92,246,0.06); }
+    table.tbl tr.row-expired { background: rgba(239, 68, 68, 0.14) !important; border-left: 4px solid var(--red); }
 
-    .cat-chips-wrap { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-    .cat-chip { display: inline-flex; align-items: center; gap: 5px; background: #f0f6fc; border: 1px solid var(--wp-blue); color: var(--wp-dark); padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
-    .cat-chip span { color: var(--wp-red); cursor: pointer; font-weight: 900; }
+    .thumb-img { width: 40px; height: 56px; object-fit: cover; border-radius: 6px; background: #090a0f; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; background: #1e2235; color: #cbd5e1; }
+    .badge-ok { background: rgba(34,197,94,0.16); color: #4ade80; border: 1px solid rgba(34,197,94,0.35); }
+    .badge-warn { background: rgba(245,158,11,0.16); color: #fbbf24; border: 1px solid rgba(245,158,11,0.35); }
+    .badge-dead { background: rgba(239,68,68,0.2); color: #fca5a5; border: 1px solid rgba(239,68,68,0.45); }
+    .badge-draft { background: rgba(148,163,184,0.2); color: #e2e8f0; border: 1px solid rgba(148,163,184,0.4); }
+    .badge-purple { background: rgba(139,92,246,0.22); color: #c4b5fd; border: 1px solid rgba(139,92,246,0.4); }
+    .badge-pin { background: rgba(245,158,11,0.2); color: #fde68a; border: 1px solid rgba(245,158,11,0.45); }
+
+    .eye-btn { display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 6px; border: 1px solid var(--border); background: #1e2235; color: #fff; cursor: pointer; font-size: 12px; font-weight: 700; }
+    .eye-btn.dead { background: rgba(239,68,68,0.25); border-color: var(--red); color: #fecaca; animation: pulseLive 1.8s infinite; }
+    @keyframes pulseLive { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+    .patch-card { background: rgba(255,255,255,0.025); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-bottom: 10px; }
+    .patch-card.disabled { opacity: 0.6; border-color: var(--border-soft); }
+
+    /* Editor */
+    .editor-grid { display: grid; grid-template-columns: 1fr 300px; gap: 16px; align-items: start; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+    .poster-box { width: 100%; max-width: 165px; height: 230px; border: 1px dashed var(--border); border-radius: 10px; background: var(--bg-input); display: flex; align-items: center; justify-content: center; overflow: hidden; margin: 10px auto 0 auto; }
+    .poster-box img { width: 100%; height: 100%; object-fit: cover; }
+    .cat-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .cat-chip { display: inline-flex; align-items: center; gap: 6px; background: rgba(139,92,246,0.2); border: 1px solid var(--purple); color: #e9d5ff; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .cat-chip span { color: #f87171; cursor: pointer; font-weight: 900; }
+
+    .lang-quick-strip { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+    .lang-chip-btn {
+      background: #1a1e2e; border: 1px solid var(--border-soft); color: #cbd5e1;
+      padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; cursor: pointer;
+    }
+    .lang-chip-btn.active { background: rgba(59,130,246,0.28); border-color: var(--blue); color: #93c5fd; }
+
+    .wp-check-row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 13px; font-weight: 700; cursor: pointer; color: #e2e8f0; }
+    .wp-check-row input { width: 16px; height: 16px; accent-color: var(--purple); }
 
     .builder-row { display: flex; gap: 6px; align-items: center; margin-bottom: 8px; flex-wrap: wrap; }
-    .episode-card { border: 1px solid #dcdcde; border-radius: 6px; padding: 10px; margin-bottom: 10px; background: #f9f9f9; }
-    .episode-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+    .ep-card { border: 1px solid var(--border); border-radius: 10px; padding: 10px; margin-bottom: 10px; background: rgba(255,255,255,0.02); }
+    .ep-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+    .dup-alert { display: none; background: rgba(245,158,11,0.14); border: 1px solid var(--amber); border-left: 4px solid var(--amber); padding: 10px 12px; border-radius: 8px; margin-top: 8px; font-size: 12.5px; color: #fde68a; }
 
-    .wp-check-row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 13px; font-weight: 700; cursor: pointer; }
-    .wp-check-row input { width: 16px; height: 16px; accent-color: var(--wp-blue); }
+    /* Modal & Toast */
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(5,6,10,0.82); backdrop-filter: blur(5px); display: none; align-items: center; justify-content: center; padding: 14px; z-index: 2500; }
+    .modal { width: 100%; max-width: 700px; max-height: 90vh; overflow-y: auto; background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 20px 60px rgba(0,0,0,0.8); }
+    .modal-head { padding: 13px 16px; border-bottom: 1px solid var(--border-soft); background: rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 5; }
+    .modal-body { padding: 16px; }
+    .eye-item { border: 1px solid var(--border-soft); border-radius: 8px; padding: 10px; margin-bottom: 8px; background: var(--bg-input); }
+    .eye-item.dead { border-color: rgba(239,68,68,0.5); background: rgba(239,68,68,0.08); }
+    .eye-item.ok { border-color: rgba(34,197,94,0.4); background: rgba(34,197,94,0.06); }
 
-    .wp-toast { position: fixed; bottom: 20px; right: 20px; background: var(--wp-dark); color: #fff; padding: 11px 16px; border-radius: 4px; border-left: 4px solid var(--wp-green); font-size: 13px; font-weight: 700; z-index: 3000; display: none; }
-    .wp-toast.error { border-left-color: var(--wp-red); }
+    .toast { position: fixed; bottom: 20px; right: 20px; background: #1e2235; border: 1px solid var(--border); border-left: 4px solid var(--green); color: #fff; padding: 11px 16px; border-radius: 8px; font-size: 13px; font-weight: 700; z-index: 3000; display: none; max-width: 360px; box-shadow: 0 10px 30px rgba(0,0,0,0.6); }
+    .toast.error { border-left-color: var(--red); }
 
-    @media (max-width: 860px) { .editor-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 900px) { .editor-grid { grid-template-columns: 1fr; } }
     @media (max-width: 768px) {
       .mobile-menu-btn { display: inline-block; }
-      .wp-sidebar { transform: translateX(-100%); }
-      .wp-sidebar.open { transform: translateX(0); }
-      .wp-main { margin-left: 0; padding: 12px; }
-      .two-col-inputs, .three-col-inputs { grid-template-columns: 1fr; }
+      .sidebar { transform: translateX(-100%); }
+      .sidebar.open { transform: translateX(0); }
+      .main { margin-left: 0; padding: 12px; }
+      .two-col, .three-col { grid-template-columns: 1fr; }
+      .admin-pill { display: none; }
     }
   </style>
 </head>
 <body>
 
-  <div class="wp-toast" id="wpToast"></div>
+  <div class="toast" id="toastBox"></div>
+
+  <!-- EYE INSPECT MODAL -->
+  <div class="modal-backdrop" id="eyeModalBackdrop" onclick="if(event.target===this) closeModal('eyeModalBackdrop')">
+    <div class="modal">
+      <div class="modal-head">
+        <strong id="eyeModalTitle">👁️ লিংক রিপোর্ট ও প্রিভিউ</strong>
+        <button class="btn btn-sm btn-secondary" onclick="closeModal('eyeModalBackdrop')">✕ বন্ধ</button>
+      </div>
+      <div class="modal-body" id="eyeModalBody"></div>
+    </div>
+  </div>
+
+  <!-- QUICK LINK TEST MODAL -->
+  <div class="modal-backdrop" id="testModalBackdrop" onclick="if(event.target===this) closeTestModal()">
+    <div class="modal" style="max-width:560px;">
+      <div class="modal-head">
+        <strong>▶ ইন-এডিটর লিংক প্রিভিউ</strong>
+        <button class="btn btn-sm btn-secondary" onclick="closeTestModal()">✕ বন্ধ</button>
+      </div>
+      <div class="modal-body" id="testModalBody"></div>
+    </div>
+  </div>
 
   <!-- LOGIN -->
   <div class="login-wrap" id="loginView">
     <div class="login-box">
       <div class="login-logo">
-        <div class="login-logo-badge">🎬</div>
-        <h1>SS viral Zone GitHub Admin</h1>
+        <div class="login-badge">🎬</div>
+        <h1 class="brand-txt" style="font-size:24px;">SS viral Zone Pro Admin</h1>
+        <p style="font-size:12.5px; color:var(--muted);">Dark Dashboard · Smart Link Checker · AdminPatch</p>
       </div>
       <div class="login-card">
         <div class="form-group">
           <label>GitHub Username</label>
-          <input type="text" id="ghUser" class="wp-input" value="blogor6-prog">
+          <input type="text" id="ghUser" class="wp-input" value="blogor6-prog" autocapitalize="none" autocorrect="off">
         </div>
         <div class="form-group">
           <label>GitHub Repository নাম</label>
-          <input type="text" id="ghRepo" class="wp-input" value="SS-Adult-Zone" placeholder="যেমন: SS-Adult-Zone">
+          <input type="text" id="ghRepo" class="wp-input" value="SS-Adult-Zone" placeholder="যেমন: SS-Adult-Zone" autocapitalize="none" autocorrect="off">
         </div>
         <div class="form-group">
           <label>GitHub Token (ghp_...)</label>
-          <input type="password" id="ghToken" class="wp-input" placeholder="ghp_xxxxxxxxxxxx">
+          <input type="password" id="ghToken" class="wp-input" placeholder="ghp_xxxxxxxxxxxx" autocapitalize="none" autocorrect="off">
         </div>
-        <div class="form-group">
-          <label>এডমিন পাসওয়ার্ড</label>
-          <input type="password" id="loginPassword" class="wp-input" placeholder="পাসওয়ার্ড (suaib5249)">
+        <div class="two-col">
+          <div class="form-group">
+            <label>আপনার নাম (Admin/Editor)</label>
+            <input type="text" id="loginAdminName" class="wp-input" value="Main Admin" placeholder="যেমন: Suaib">
+          </div>
+          <div class="form-group">
+            <label>এডমিন পাসওয়ার্ড</label>
+            <input type="password" id="loginPassword" class="wp-input" placeholder="পাসওয়ার্ড (suaib5249)" autocapitalize="none" autocorrect="off" onkeydown="if(event.key==='Enter') handleGitHubLogin()">
+          </div>
         </div>
-        <button class="wp-btn" style="width:100%;" id="btnLogin" onclick="handleGitHubLogin()">লগইন করুন</button>
+        <button class="btn" style="width:100%; padding:10px;" id="btnLogin" onclick="handleGitHubLogin()">🔐 লগইন করুন</button>
       </div>
     </div>
   </div>
 
-  <!-- ADMIN PANEL -->
-  <div class="wp-shell" id="adminShell">
-    <header class="wp-topbar">
-      <div class="wp-topbar-left">
+  <!-- SHELL -->
+  <div class="shell" id="adminShell">
+    <header class="topbar">
+      <div class="topbar-left">
         <button class="mobile-menu-btn" onclick="toggleSidebar()">☰</button>
-        <div class="wp-topbar-brand">🎬 SS viral Zone Admin</div>
+        <div class="brand-txt">🎬 SS viral Zone Pro</div>
       </div>
-      <div style="display:flex; gap:12px; align-items:center;">
-        <a href="index.html" target="_blank" class="wp-topbar-link">🌐 সাইট দেখুন</a>
-        <span class="wp-topbar-link" style="color:#f86368;" onclick="logoutAdmin()">লগআউট</span>
+      <div class="topbar-right">
+        <button class="btn btn-sm btn-secondary" id="btnGlobalRefresh" onclick="refreshEverythingNow()">🔄 রিফ্রেশ</button>
+        <span class="admin-pill" id="activeAdminPill">👤 Admin</span>
+        <a href="index.html" target="_blank" class="btn btn-sm btn-secondary" style="text-decoration:none;">🌐 সাইট</a>
+        <button class="btn btn-sm btn-danger" onclick="logoutAdmin()">লগআউট</button>
       </div>
     </header>
 
-    <aside class="wp-sidebar" id="wpSidebar">
-      <ul class="wp-menu">
-        <li class="wp-menu-item active" data-tab="dashboard" onclick="switchTab('dashboard')">📊 ড্যাশবোর্ড</li>
-        <div class="wp-menu-divider"></div>
-        <li class="wp-menu-item" data-tab="allMovies" onclick="switchTab('allMovies', 'All')">🎬 সব ভিডিও (All)</li>
-        <li class="wp-menu-item" data-tab="addMovie" onclick="openAddNewMovie()">➕ নতুন ভিডিও যোগ</li>
-        <li class="wp-menu-item" data-tab="trendingOnly" onclick="switchTab('allMovies', 'Trending')">🔥 Trending</li>
-        <li class="wp-menu-item" data-tab="pinnedOnly" onclick="switchTab('allMovies', 'Pinned')">📌 Pinned</li>
-        <div class="wp-menu-divider"></div>
-        <li class="wp-menu-item" onclick="logoutAdmin()" style="color:#f86368;">🚪 লগআউট</li>
-      </ul>
+    <aside class="sidebar" id="sidebar">
+      <div class="menu-item active" data-tab="dashboard" onclick="switchTab('dashboard')"><span>📊 ড্যাশবোর্ড</span></div>
+      <div class="menu-item" data-tab="allMovies" onclick="switchTab('allMovies', 'All')"><span>🎬 সব ভিডিও (All)</span></div>
+      <div class="menu-item" data-tab="addMovie" onclick="openAddNewMovie()"><span>➕ নতুন ভিডিও যোগ</span></div>
+      <div class="menu-item" data-tab="trendingOnly" onclick="switchTab('allMovies', 'Trending')"><span>🔥 Trending</span></div>
+      <div class="menu-item" data-tab="pinnedOnly" onclick="switchTab('allMovies', 'Pinned')"><span>📌 Pinned</span></div>
+      <div class="menu-item" data-tab="expiredOnly" onclick="switchTab('allMovies', 'Expired')">
+        <span>🔴 মেয়াদ শেষ লিংক</span><span class="pill-count" id="sideExpiredBadge">0</span>
+      </div>
+      <div class="menu-item" data-tab="draftsOnly" onclick="switchTab('allMovies', 'Drafts')">
+        <span>📝 ড্রাফট / লুকানো</span><span class="pill-count purple" id="sideDraftBadge">0</span>
+      </div>
+      <div class="menu-divider"></div>
+      <div class="menu-item" data-tab="adminPatch" onclick="switchTab('adminPatch')">
+        <span>🛠️ AdminPatch Engine</span><span class="pill-count amber" id="sideAdminPatchBadge">0</span>
+      </div>
+      <div class="menu-item" data-tab="ads" onclick="switchTab('ads')"><span>📢 বিজ্ঞাপন পরিচালনা</span></div>
+      <div class="menu-item" data-tab="trash" onclick="switchTab('trash')">
+        <span>🗑️ ট্র্যাশ (পুনরুদ্ধার)</span><span class="pill-count purple" id="sideTrashBadge">0</span>
+      </div>
+      <div class="menu-item" data-tab="logs" onclick="switchTab('logs')"><span>📜 কাজের হিসাব (Log)</span></div>
+      <div class="menu-item" data-tab="settings" onclick="switchTab('settings')"><span>⚙️ সেটিংস, টেলিগ্রাম &amp; টিম</span></div>
     </aside>
 
-    <main class="wp-main">
+    <main class="main">
+      <!-- DASHBOARD -->
       <section id="tabDashboard">
-        <div class="wp-page-header">
-          <h2 class="wp-page-title">ড্যাশবোর্ড</h2>
+        <div class="page-header">
+          <h2 class="page-title">📊 ড্যাশবোর্ড ও সিস্টেম অভারভিউ</h2>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <button class="wp-btn wp-btn-success" id="btnImportSheet" onclick="importFromGoogleSheet()">📥 Google Sheet থেকে সব ভিডিও আনো</button>
-            <button class="wp-btn wp-btn-secondary" onclick="loadMoviesFromGitHub()">🔄 রিফ্রেশ</button>
-            <button class="wp-btn" onclick="openAddNewMovie()">➕ নতুন ভিডিও যোগ</button>
+            <button class="btn btn-secondary" id="btnUploadLastToggle" onclick="toggleUploadLastMode()">📥 আপলোড: সবার সামনে (Normal)</button>
+            <button class="btn btn-secondary" onclick="refreshEverythingNow()">🔄 সম্পূর্ণ রিফ্রেশ</button>
+            <button class="btn btn-success" id="btnImportSheet" onclick="importFromGoogleSheet()">📥 Google Sheet থেকে সব ভিডিও আনো</button>
+            <button class="btn" onclick="openAddNewMovie()">➕ নতুন ভিডিও যোগ</button>
           </div>
         </div>
+
+        <div class="auto-check-bar">
+          <div>
+            <strong>⏱️ ১ ঘণ্টা পরপর লিংক অটো-চেকার</strong>
+            <span class="badge badge-ok" id="autoCheckStatusBadge" style="margin-left:6px;">চালু</span>
+            <div style="font-size:12px; color:var(--muted); margin-top:2px;" id="lastScanTimeText">শেষ স্ক্যান: এখনো হয়নি</div>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-sm btn-secondary" id="btnToggleAutoCheck" onclick="toggleAutoCheck()">অটো-চেক বন্ধ করুন</button>
+            <button class="btn btn-sm" id="btnScanAllLinks" onclick="scanAllMoviesLinks()">🔍 সব লিংক এখনই চেক</button>
+            <button class="btn btn-sm btn-secondary" id="btnClearExpired" onclick="clearAllExpiredMarks()">🧹 লাল মার্ক ক্লিয়ার</button>
+          </div>
+          <div class="progress-bar-wrap" id="scanProgressBox">
+            <div style="font-size:12px; color:#c4b5fd;" id="scanProgressText">স্ক্যান হচ্ছে...</div>
+            <div class="progress-track"><div class="progress-fill" id="scanProgressFill"></div></div>
+          </div>
+        </div>
+
         <div class="stats-grid">
-          <div class="stat-card"><div class="stat-num" id="statTotal">0</div><div class="stat-label">মোট ভিডিও</div></div>
-          <div class="stat-card green"><div class="stat-num" id="statLinks">0</div><div class="stat-label">ডাউনলোড লিংক যুক্ত</div></div>
-          <div class="stat-card amber"><div class="stat-num" id="statTrending">0</div><div class="stat-label">🔥 Trending</div></div>
-          <div class="stat-card red"><div class="stat-num" id="statPinned">0</div><div class="stat-label">📌 Pinned</div></div>
-        </div>
-        <div class="wp-card">
-          <div class="wp-card-header">
-            <span>🆕 সর্বশেষ যুক্ত করা ৫টি ভিডিও</span>
-            <button class="wp-btn wp-btn-sm wp-btn-secondary" onclick="switchTab('allMovies', 'All')">সব দেখুন ➔</button>
+          <div class="stat-card" onclick="switchTab('allMovies', 'All')">
+            <div class="stat-num" id="statTotal">0</div>
+            <div class="stat-label">🎬 মোট ভিডিও</div>
           </div>
-          <div class="wp-card-body" id="recentFiveList">লোড হচ্ছে...</div>
+          <div class="stat-card green" onclick="switchTab('allMovies', 'All')">
+            <div class="stat-num" id="statLinks" style="color:#4ade80;">0</div>
+            <div class="stat-label">📥 ডাউনলোড লিংক যুক্ত</div>
+          </div>
+          <div class="stat-card amber" onclick="switchTab('allMovies', 'Trending')">
+            <div class="stat-num" id="statTrending" style="color:#fbbf24;">0</div>
+            <div class="stat-label">🔥 Trending</div>
+          </div>
+          <div class="stat-card" onclick="switchTab('allMovies', 'Pinned')">
+            <div class="stat-num" id="statPinned" style="color:#c4b5fd;">0</div>
+            <div class="stat-label">📌 Pinned</div>
+          </div>
+          <div class="stat-card danger" onclick="switchTab('allMovies', 'Expired')">
+            <div class="stat-num" id="statExpired" style="color:#f87171;">0</div>
+            <div class="stat-label">🔴 মেয়াদ শেষ লিংক</div>
+          </div>
+          <div class="stat-card" onclick="switchTab('allMovies', 'Drafts')">
+            <div class="stat-num" id="statDrafts" style="color:#cbd5e1;">0</div>
+            <div class="stat-label">📝 ড্রাফট / লুকানো</div>
+          </div>
+        </div>
+
+        <div class="card" id="expiredSummaryCard" style="display:none; border-color:rgba(239,68,68,0.5);">
+          <div class="card-head" style="background:rgba(239,68,68,0.14); color:#fecaca;">
+            <span>🔴 যেসব ভিডিওর লিংক ভেঙেছে / মেয়াদ শেষ (চোখের আইকন 👁️ ক্লিক করে দেখুন)</span>
+            <button class="btn btn-sm btn-danger" onclick="switchTab('allMovies', 'Expired')">সব দেখুন ➔</button>
+          </div>
+          <div class="card-body" id="expiredSummaryList"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span>🆕 সর্বশেষ যুক্ত করা ৫টি ভিডিও</span>
+            <button class="btn btn-sm btn-secondary" onclick="switchTab('allMovies', 'All')">সব দেখুন ➔</button>
+          </div>
+          <div class="card-body" id="recentFiveList">লোড হচ্ছে...</div>
         </div>
       </section>
 
+      <!-- ALL MOVIES -->
       <section id="tabAllMovies" style="display:none;">
-        <div class="wp-page-header">
-          <h2 class="wp-page-title">সব ভিডিও তালিকা</h2>
-          <div style="display:flex; gap:8px;">
-            <button class="wp-btn wp-btn-secondary" onclick="loadMoviesFromGitHub()">🔄 রিফ্রেশ</button>
-            <button class="wp-btn" onclick="openAddNewMovie()">➕ Add New</button>
+        <div class="page-header">
+          <h2 class="page-title">🎬 সব ভিডিও তালিকা</h2>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-secondary" onclick="loadAllGitHubData()">🔄 রিফ্রেশ</button>
+            <button class="btn" onclick="openAddNewMovie()">➕ Add New</button>
           </div>
         </div>
+
         <div class="table-toolbar">
           <div class="filter-tabs" id="tableFilterTabs">
-            <span class="filter-tab active" onclick="setTableFilter('All', this)">All</span> |
-            <span class="filter-tab" onclick="setTableFilter('Trending', this)">Trending</span> |
-            <span class="filter-tab" onclick="setTableFilter('Pinned', this)">Pinned</span> |
-            <span class="filter-tab" onclick="setTableFilter('কক্সবাজার', this)">কক্সবাজার</span> |
-            <span class="filter-tab" onclick="setTableFilter('কট খাওয়া', this)">কট খাওয়া</span> |
-            <span class="filter-tab" onclick="setTableFilter('পরকীয়া', this)">পরকীয়া</span> |
+            <span class="filter-tab active" onclick="setTableFilter('All', this)">All</span>
+            <span class="filter-tab" onclick="setTableFilter('Trending', this)">Trending</span>
+            <span class="filter-tab" onclick="setTableFilter('Pinned', this)">Pinned</span>
+            <span class="filter-tab" onclick="setTableFilter('কক্সবাজার', this)">কক্সবাজার</span>
+            <span class="filter-tab" onclick="setTableFilter('কট খাওয়া', this)">কট খাওয়া</span>
+            <span class="filter-tab" onclick="setTableFilter('পরকীয়া', this)">পরকীয়া</span>
             <span class="filter-tab" onclick="setTableFilter('ভাবি', this)">ভাবি</span>
+            <span class="filter-tab" onclick="setTableFilter('বাংলা কথা', this)">বাংলা কথা</span>
+            <span class="filter-tab" onclick="setTableFilter('পর্ণ সিনেমা', this)">পর্ণ সিনেমা</span>
+            <span class="filter-tab" onclick="setTableFilter('Expired', this)">🔴 মেয়াদ শেষ</span>
+            <span class="filter-tab" onclick="setTableFilter('Drafts', this)">📝 Drafts</span>
           </div>
-          <input type="text" id="adminSearchInput" class="wp-input" style="width:210px;" placeholder="ভিডিওর নাম খুঁজুন..." oninput="renderMoviesTable()">
+          <input type="text" id="adminSearchInput" class="wp-input" style="width:220px;" placeholder="ভিডিওর নাম খুঁজুন..." oninput="renderMoviesTable()">
         </div>
-        <div class="wp-table-wrap">
-          <table class="wp-table">
+
+        <div class="bulk-bar" id="bulkActionBar">
+          <strong id="bulkSelectedText">০টি নির্বাচিত</strong>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button class="btn btn-sm btn-success" onclick="bulkSetDraft(false)">✅ Publish করুন</button>
+            <button class="btn btn-sm btn-secondary" onclick="bulkSetDraft(true)">📝 Draft করুন</button>
+            <button class="btn btn-sm btn-amber" onclick="bulkCheckSelected()">🔍 লিংক চেক করুন</button>
+            <button class="btn btn-sm btn-danger" onclick="bulkMoveToTrash()">🗑️ ট্র্যাশে পাঠান</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="tbl">
             <thead>
-              <tr><th>পোস্টার</th><th>নাম ও তথ্য</th><th>ক্যাটাগরি</th><th>সিরিয়াল</th><th>ডাউনলোড লিংক</th><th>অ্যাকশন</th></tr>
+              <tr>
+                <th style="width:34px;"><input type="checkbox" id="selectAllCheckbox" onchange="toggleSelectAllRows(this.checked)"></th>
+                <th>পোস্টার</th>
+                <th>নাম ও তথ্য</th>
+                <th>ক্যাটাগরি</th>
+                <th>সিরিয়াল</th>
+                <th>ডাউনলোড ও লিংক হেলথ</th>
+                <th>অ্যাকশন</th>
+              </tr>
             </thead>
             <tbody id="moviesTableBody"></tbody>
           </table>
         </div>
       </section>
 
+      <!-- EDITOR -->
       <section id="tabEditor" style="display:none;">
-        <div class="wp-page-header">
-          <h2 class="wp-page-title" id="editorPageTitle">নতুন ভিডিও যোগ করুন</h2>
-          <button class="wp-btn wp-btn-secondary" onclick="switchTab('allMovies', 'All')">⬅️ তালিকায় ফিরুন</button>
+        <div class="page-header">
+          <h2 class="page-title" id="editorPageTitle">➕ নতুন ভিডিও যোগ করুন</h2>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-amber" id="btnCheckCurrentMovie" onclick="checkCurrentEditingMovie()">🔍 এই ভিডিওর সব লিংক চেক</button>
+            <button class="btn btn-secondary" onclick="switchTab('allMovies', 'All')">⬅️ তালিকায় ফিরুন</button>
+          </div>
         </div>
 
         <div class="editor-grid">
           <div>
-            <div class="wp-card">
-              <div class="wp-card-header">📝 মূল তথ্য</div>
-              <div class="wp-card-body">
+            <div class="card">
+              <div class="card-head">📝 মূল তথ্য</div>
+              <div class="card-body">
                 <div class="form-group">
                   <label>ভিডিওর নাম *</label>
-                  <input type="text" id="fTitle" class="wp-input" placeholder="নাম লিখুন...">
+                  <input type="text" id="fTitle" class="wp-input" placeholder="নাম লিখুন..." oninput="checkDuplicateTitleLive()">
+                  <div class="dup-alert" id="duplicateAlertBox"></div>
                 </div>
 
-                <div class="three-col-inputs">
-                  <div class="form-group"><label>🗣️ Language</label><input type="text" id="fLanguage" class="wp-input" value="বাংলা"></div>
+                <div class="three-col">
+                  <div class="form-group">
+                    <label>🗣️ Language</label>
+                    <input type="text" id="fLanguage" class="wp-input" value="বাংলা" oninput="refreshLanguageQuickChips()">
+                  </div>
                   <div class="form-group"><label>📅 Release Date</label><input type="text" id="fReleaseDate" class="wp-input" placeholder="2026"></div>
                   <div class="form-group"><label>⭐ রেটিং</label><input type="text" id="fRating" class="wp-input" placeholder="8.0"></div>
                 </div>
+
+                <div class="lang-quick-strip" id="langQuickStrip" style="margin-bottom:12px;"></div>
 
                 <div class="form-group">
                   <label>🔢 সিরিয়াল নম্বর (১, ২ বা ৩ দিলে ওই নম্বরে যাবে)</label>
@@ -264,37 +474,45 @@
                   <label>🏷️ ক্যাটাগরি (বেছে `+ ক্যাটাগরি যোগ` চাপুন)</label>
                   <div style="display:flex; gap:6px; flex-wrap:wrap;">
                     <select id="catSelectDropdown" class="wp-select" style="flex:1; min-width:180px;"></select>
-                    <button type="button" class="wp-btn wp-btn-secondary" onclick="addSelectedCategory()">+ ক্যাটাগরি যোগ</button>
+                    <button type="button" class="btn btn-secondary" onclick="addSelectedCategory()">+ ক্যাটাগরি যোগ</button>
                   </div>
                   <div style="display:flex; gap:6px; margin-top:6px;">
                     <input type="text" id="customCatInput" class="wp-input" placeholder="অথবা নিজে ক্যাটাগরি লিখে + দিন...">
-                    <button type="button" class="wp-btn wp-btn-sm wp-btn-secondary" onclick="addCustomCategory()">+ যোগ</button>
+                    <button type="button" class="btn btn-sm btn-secondary" onclick="addCustomCategory()">+ যোগ</button>
                   </div>
-                  <div class="cat-chips-wrap" id="selectedCatChips"></div>
+                  <div class="cat-chips" id="selectedCatChips"></div>
+                </div>
+
+                <div class="form-group">
+                  <label>🎬 সরাসরি Watch Online লিংক (ঐচ্ছিক - MP4 / Embed)</label>
+                  <div style="display:flex; gap:6px;">
+                    <input type="url" id="fWatchUrl" class="wp-input" placeholder="https://...">
+                    <button type="button" class="btn btn-sm btn-secondary" onclick="testSingleInputUrl('fWatchUrl')">▶ Test</button>
+                  </div>
                 </div>
               </div>
             </div>
 
-            <div class="wp-card">
-              <div class="wp-card-header">
+            <div class="card">
+              <div class="card-head">
                 <span>📥 ডাউনলোড লিংক ও কোয়ালিটি (যত ইচ্ছা কোয়ালিটি যোগ করুন)</span>
-                <button type="button" class="wp-btn wp-btn-sm wp-btn-secondary" onclick="addDownloadRow()">+ আরও কোয়ালিটি</button>
+                <button type="button" class="btn btn-sm btn-secondary" onclick="addDownloadRow()">+ আরও কোয়ালিটি</button>
               </div>
-              <div class="wp-card-body"><div id="downloadLinksContainer"></div></div>
+              <div class="card-body"><div id="downloadLinksContainer"></div></div>
             </div>
 
-            <div class="wp-card">
-              <div class="wp-card-header">
+            <div class="card">
+              <div class="card-head">
                 <span>📺 পার্ট / এপিসোড ও কোয়ালিটি (ঐচ্ছিক - একাধিক পার্টের জন্য)</span>
-                <button type="button" class="wp-btn wp-btn-sm wp-btn-secondary" onclick="addEpisodeBlock()">+ নতুন পার্ট</button>
+                <button type="button" class="btn btn-sm btn-secondary" onclick="addEpisodeBlock()">+ নতুন পার্ট</button>
               </div>
-              <div class="wp-card-body"><div id="episodesBuilderContainer"></div></div>
+              <div class="card-body"><div id="episodesBuilderContainer"></div></div>
             </div>
 
-            <div class="wp-card">
-              <div class="wp-card-header">📢 অ্যাড লিংক (ঐচ্ছিক)</div>
-              <div class="wp-card-body">
-                <div class="two-col-inputs">
+            <div class="card">
+              <div class="card-head">📢 অ্যাড লিংক (ঐচ্ছিক)</div>
+              <div class="card-body">
+                <div class="two-col">
                   <div class="form-group"><label>অ্যাড লিংক ১</label><input type="text" id="fAd1" class="wp-input" placeholder="খালি রাখলে ডিফল্ট অ্যাড"></div>
                   <div class="form-group"><label>অ্যাড লিংক ২</label><input type="text" id="fAd2" class="wp-input" placeholder="খালি রাখলে ডিফল্ট অ্যাড"></div>
                 </div>
@@ -303,35 +521,232 @@
           </div>
 
           <div>
-            <div class="wp-card">
-              <div class="wp-card-header">🚀 Publish</div>
-              <div class="wp-card-body">
+            <div class="card">
+              <div class="card-head">🚀 Publish &amp; Telegram</div>
+              <div class="card-body">
+                <div class="form-group">
+                  <label>পোস্ট স্ট্যাটাস</label>
+                  <select id="fDraft" class="wp-select">
+                    <option value="false">✅ Published (সাইটে দেখাবে)</option>
+                    <option value="true">📝 Draft / Hidden (লুকানো)</option>
+                  </select>
+                </div>
                 <label class="wp-check-row"><input type="checkbox" id="fTrending"> 🔥 Trending-এ রাখুন</label>
                 <label class="wp-check-row"><input type="checkbox" id="fPinned"> 📌 সবার উপরে PINNED করুন</label>
+                <label class="wp-check-row" style="color:#fbbf24;"><input type="checkbox" id="chkUploadToLast" onchange="toggleUploadLastMode(this.checked)"> 🔚 সবার শেষে (Last) রাখুন</label>
+
                 <div class="form-group">
-                  <label>কোয়ালিটি / ধরন ব্যাজ</label>
-                  <input type="text" id="fBadge" class="wp-input" value="1080p">
-                  <div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:6px;">
-                    <button type="button" class="wp-btn wp-btn-sm wp-btn-secondary" onclick="document.getElementById('fBadge').value='1080p'">1080p</button>
-                    <button type="button" class="wp-btn wp-btn-sm wp-btn-secondary" onclick="document.getElementById('fBadge').value='720p'">720p</button>
-                    <button type="button" class="wp-btn wp-btn-sm wp-btn-secondary" onclick="document.getElementById('fBadge').value='HD'">HD</button>
-                    <button type="button" class="wp-btn wp-btn-sm wp-btn-danger" onclick="document.getElementById('fBadge').value='18+ Adult'">18+ Adult</button>
-                  </div>
+                  <label>📅 আপলোড তারিখ</label>
+                  <input type="date" id="fAddedDate" class="wp-input">
                 </div>
-                <button class="wp-btn" style="width:100%; padding:10px;" id="btnSaveMovie" onclick="saveMovieToGitHub()">💾 পাবলিশ / সেভ করুন</button>
+
+                <div class="form-group">
+                  <label>🏷️ কোয়ালিটি / ধরন ব্যাজ</label>
+                  <select id="fBadgePreset" class="wp-select" style="margin-bottom:6px;" onchange="if(this.value) document.getElementById('fBadge').value=this.value">
+                    <option value="">— সব ব্যাজ থেকে বাছুন —</option>
+                    <option value="1080p">1080p</option>
+                    <option value="720p">720p</option>
+                    <option value="480p">480p</option>
+                    <option value="HD">HD</option>
+                    <option value="4K UHD">4K UHD</option>
+                    <option value="WEB-DL">WEB-DL</option>
+                    <option value="18+ Adult">18+ Adult</option>
+                    <option value="VIRAL">VIRAL</option>
+                    <option value="HOT">HOT</option>
+                    <option value="NEW">NEW</option>
+                    <option value="TRENDING">TRENDING</option>
+                    <option value="EXCLUSIVE">EXCLUSIVE</option>
+                  </select>
+                  <input type="text" id="fBadge" class="wp-input" value="1080p" oninput="syncBadgePreset()">
+                </div>
+
+                <label style="display:flex; align-items:center; gap:7px; font-size:12.5px; color:#93c5fd; font-weight:700; margin-bottom:10px; cursor:pointer;">
+                  <input type="checkbox" id="chkAutoPostTelegram" style="width:16px; height:16px; accent-color:#0284c7;">
+                  📢 পাবলিশের সাথে টেলিগ্রামে পোস্ট করুন
+                </label>
+
+                <button class="btn" style="width:100%; padding:11px; margin-bottom:8px;" id="btnSaveMovie" onclick="saveMovieToGitHub()">💾 পাবলিশ / সেভ করুন</button>
+                <button type="button" class="btn btn-tg" style="width:100%; padding:9px;" onclick="postEditorMovieToTelegram()">📢 শুধু টেলিগ্রাম চ্যানেলে পোস্ট</button>
               </div>
             </div>
 
-            <div class="wp-card">
-              <div class="wp-card-header">🖼️ পোস্টার / থাম্বনেইল ছবি</div>
-              <div class="wp-card-body">
-                <div class="form-group"><label>ছবির URL</label><input type="url" id="fImage" class="wp-input" oninput="updatePosterPreview()"></div>
-                <div class="poster-preview-box">
+            <div class="card">
+              <div class="card-head">🖼️ পোস্টার / থাম্বনেইল ছবি</div>
+              <div class="card-body">
+                <div class="form-group"><label>ছবির URL</label><input type="url" id="fImage" class="wp-input" placeholder="https://..." oninput="updatePosterPreview()"></div>
+                <div class="poster-box">
                   <img id="posterPreviewImg" src="" style="display:none;">
-                  <span id="posterPreviewPlaceholder" style="font-size:12px; color:#646970;">ছবির প্রিভিউ</span>
+                  <span id="posterPreviewPlaceholder" style="font-size:12px; color:var(--muted);">ছবির প্রিভিউ</span>
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADMINPATCH ENGINE -->
+      <section id="tabAdminPatch" style="display:none;">
+        <div class="page-header">
+          <h2 class="page-title">🛠️ AdminPatch Engine (অ্যাডমিন প্যানেলে অটো কোড যোগ করুন)</h2>
+          <button class="btn btn-secondary" onclick="loadAllGitHubData()">🔄 রিফ্রেশ</button>
+        </div>
+        <div class="card" style="border-color:rgba(245,158,11,0.35);">
+          <div class="card-head" style="background:rgba(245,158,11,0.08); color:#fde68a;">
+            <span>এখানে যেকোনো CSS, HTML বা JavaScript কোড দিয়ে সেভ করলে অ্যাডমিন কোডে হাত না দিয়েই সাথে সাথে এই অ্যাডমিন প্যানেলে (`admin_patches.json`) যুক্ত ও চালু হবে!</span>
+          </div>
+          <div class="card-body">
+            <div class="two-col">
+              <div class="form-group">
+                <label>অ্যাডমিন আপডেটের নাম *</label>
+                <input type="text" id="adminPatchName" class="wp-input" placeholder="যেমন: কাস্টম শর্টকাট বাটন / নতুন ফিল্ড">
+              </div>
+              <div class="form-group">
+                <label>স্ট্যাটাস ও HTML টার্গেট (ঐচ্ছিক)</label>
+                <div style="display:flex; gap:6px;">
+                  <select id="adminPatchEnabled" class="wp-select" style="width:140px;">
+                    <option value="true">✅ চালু (ON)</option>
+                    <option value="false">⛔ বন্ধ (OFF)</option>
+                  </select>
+                  <input type="text" id="adminPatchTarget" class="wp-input" placeholder="Target CSS selector (যেমন: #tabDashboard)">
+                </div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>🎨 CSS কোড (ঐচ্ছিক)</label>
+              <textarea id="adminPatchCss" class="wp-textarea" placeholder="যেমন: .page-title { color: #facc15; }"></textarea>
+            </div>
+            <div class="form-group">
+              <label>🧱 HTML কোড (ঐচ্ছিক)</label>
+              <textarea id="adminPatchHtml" class="wp-textarea" placeholder="যেমন: <div class='card'><div class='card-body'>Custom Admin Box</div></div>"></textarea>
+            </div>
+            <div class="form-group">
+              <label>⚡ JavaScript কোড (ঐচ্ছিক)</label>
+              <textarea id="adminPatchJs" class="wp-textarea" placeholder="যেমন: console.log('AdminPatch Running!');"></textarea>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="btn btn-amber" id="btnSaveAdminPatch" onclick="saveAdminPatch()">💾 AdminPatch সেভ ও এডমিনে যোগ করুন</button>
+              <button class="btn btn-secondary" onclick="resetAdminPatchEditor()">🧹 ফর্ম খালি করুন</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><span>📦 অ্যাডমিনে যুক্ত করা সব AdminPatch (admin_patches.json)</span></div>
+          <div class="card-body" id="adminPatchesListBox"><p style="color:var(--muted);">এখনো কোনো AdminPatch কোড যোগ করা হয়নি।</p></div>
+        </div>
+      </section>
+
+      <!-- AD MANAGER -->
+      <section id="tabAds" style="display:none;">
+        <div class="page-header">
+          <h2 class="page-title">📢 বিজ্ঞাপন পরিচালনা (Ad Manager)</h2>
+          <button class="btn" id="btnSaveAds" onclick="saveAdsConfig()">💾 ads.json সেভ করুন</button>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="two-col">
+              <div class="form-group">
+                <label>বিজ্ঞাপন সিস্টেম স্ট্যাটাস</label>
+                <select id="adEnabled" class="wp-select">
+                  <option value="true">✅ চালু (Ads ON)</option>
+                  <option value="false">⛔ বন্ধ (Ads OFF — ডাইরেক্ট আনলক)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>আনলক ওয়েট টাইম (সেকেন্ড)</label>
+                <input type="number" id="adUnlockSec" class="wp-input" value="5" min="1" max="30">
+              </div>
+            </div>
+            <div class="two-col">
+              <div class="form-group"><label>প্রি-রোল ওয়েট টাইম (সেকেন্ড)</label><input type="number" id="adPreRollSec" class="wp-input" value="5" min="0" max="20"></div>
+              <div class="form-group"><label>Entry / Sponsor Direct Link</label><input type="url" id="adEntryUrl" class="wp-input"></div>
+            </div>
+            <div class="two-col">
+              <div class="form-group"><label>Non-Sheet Ad 1</label><input type="url" id="adNonSheet1" class="wp-input"></div>
+              <div class="form-group"><label>Non-Sheet Ad 2</label><input type="url" id="adNonSheet2" class="wp-input"></div>
+            </div>
+            <div class="two-col">
+              <div class="form-group"><label>Backup Adsterra 1</label><input type="url" id="adBackup1" class="wp-input"></div>
+              <div class="form-group"><label>Backup Adsterra 2</label><input type="url" id="adBackup2" class="wp-input"></div>
+            </div>
+            <div class="three-col">
+              <div class="form-group"><label>Monetag Main</label><input type="url" id="adMonetagMain" class="wp-input"></div>
+              <div class="form-group"><label>Monetag Backup 1</label><input type="url" id="adMonetagB1" class="wp-input"></div>
+              <div class="form-group"><label>Monetag Backup 2</label><input type="url" id="adMonetagB2" class="wp-input"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRASH -->
+      <section id="tabTrash" style="display:none;">
+        <div class="page-header">
+          <h2 class="page-title">🗑️ ট্র্যাশ (ভুলে ডিলিট হলে পুনরুদ্ধার)</h2>
+          <button class="btn btn-danger" onclick="emptyTrash()">🧹 ট্র্যাশ খালি করুন</button>
+        </div>
+        <div class="card"><div class="card-body" id="trashListBox">খালি</div></div>
+      </section>
+
+      <!-- ACTIVITY LOG -->
+      <section id="tabLogs" style="display:none;">
+        <div class="page-header">
+          <h2 class="page-title">📜 কাজের হিসাব (Activity Log)</h2>
+          <button class="btn btn-secondary" onclick="clearActivityLogs()">🧹 লগ ক্লিয়ার</button>
+        </div>
+        <div class="card"><div class="card-body" id="logsListBox">কোনো লগ নেই।</div></div>
+      </section>
+
+      <!-- SETTINGS, TELEGRAM, MULTI-ADMIN & BACKUP -->
+      <section id="tabSettings" style="display:none;">
+        <div class="page-header"><h2 class="page-title">⚙️ সেটিংস, টেলিগ্রাম, টিম ও ব্যাকআপ</h2></div>
+
+        <div class="card">
+          <div class="card-head">📢 টেলিগ্রাম চ্যানেল অটো-পোস্ট সেটিংস</div>
+          <div class="card-body">
+            <div class="three-col">
+              <div class="form-group"><label>🤖 Telegram Bot Token</label><input type="text" id="cfgTgToken" class="wp-input" placeholder="যেমন: 9241231506:AAH..."></div>
+              <div class="form-group"><label>📢 টেলিগ্রাম চ্যানেল (@username)</label><input type="text" id="cfgTgChannel" class="wp-input" placeholder="@channelname"></div>
+              <div class="form-group"><label>🌐 মূল সাইটের লিংক</label><input type="url" id="cfgSiteUrl" class="wp-input" placeholder="https://blogor6-prog.github.io/SS-Adult-Zone/"></div>
+            </div>
+            <button class="btn btn-tg" onclick="saveTelegramSettings()">💾 টেলিগ্রাম সেটিংস সেভ করুন</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">🔗 লিংক চেকার Worker / API সেটিংস (ঐচ্ছিক)</div>
+          <div class="card-body">
+            <div class="two-col">
+              <div class="form-group"><label>📧 Gmail এড্রেস</label><input type="email" id="cfgGmail" class="wp-input" placeholder="your@gmail.com"></div>
+              <div class="form-group"><label>🔗 Live Worker / API URL (লিংক চেকের জন্য)</label><input type="url" id="cfgGasUrl" class="wp-input" placeholder="https://your-worker.workers.dev"></div>
+            </div>
+            <button class="btn" onclick="saveApiSettings()">💾 সেটিংস সেভ করুন</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">👥 Multi-Admin / মডারেটর ম্যানেজমেন্ট (admins.json)</div>
+          <div class="card-body">
+            <div class="three-col" style="margin-bottom:10px;">
+              <input type="text" id="newAdmName" class="wp-input" placeholder="অ্যাডমিনের নাম (যেমন: Karim)">
+              <input type="password" id="newAdmPass" class="wp-input" placeholder="পাসওয়ার্ড">
+              <select id="newAdmRole" class="wp-select">
+                <option value="Moderator">Moderator (পোস্ট/এডিট)</option>
+                <option value="Super Admin">Super Admin (ফুল অ্যাক্সেস)</option>
+              </select>
+            </div>
+            <button class="btn btn-secondary" onclick="addNewAdminAccount()">➕ নতুন অ্যাডমিন যোগ</button>
+            <div id="adminsListBox" style="margin-top:12px;"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">💾 ১-ক্লিক ব্যাকআপ ও রিস্টোর</div>
+          <div class="card-body" style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+            <button class="btn btn-success" onclick="downloadFullBackup()">⬇️ পূর্ণ ব্যাকআপ ডাউনলোড (.json)</button>
+            <label class="btn btn-amber" style="cursor:pointer;">
+              ⬆️ ব্যাকআপ থেকে Restore করুন
+              <input type="file" accept=".json" style="display:none;" onchange="restoreFromBackupFile(event)">
+            </label>
           </div>
         </div>
       </section>
@@ -341,6 +756,7 @@
   <script>
     const GOOGLE_SHEET_ID = "13bBAZVd1Z3CCOF-1CM1qQCd0kjtlTqWCf6QXs-zd-zo";
     const ADMIN_PASS = "suaib5249";
+    const DEFAULT_GMAIL = "blogor6@gmail.com";
 
     const ALL_CATEGORIES = [
       "কক্সবাজার",
@@ -357,19 +773,39 @@
       "Trending"
     ];
 
+    const QUICK_LANG_OPTIONS = ["বাংলা", "বাংলা কথা", "হিন্দি", "ইংরেজি", "উর্দু", "Dual Audio"];
+    const QUALITY_PRESETS = ["480p", "720p", "1080p", "2K", "4K", "HD", "WEB-DL", "Fast Server"];
+
+    const DEFAULT_ADS_CFG = {
+      adsEnabled: true, unlockWaitSec: 5, preRollSec: 5,
+      entryAdUrl: "", nonSheetAd1: "", nonSheetAd2: "",
+      backupAd1: "", backupAd2: "",
+      monetagMain: "", monetagBackup1: "", monetagBackup2: ""
+    };
+
     let ghConfig = JSON.parse(localStorage.getItem("ssviral_gh_config") || "null");
+    let apiCfg = JSON.parse(localStorage.getItem("ssviral_api_cfg") || "null") || { gmail: DEFAULT_GMAIL, gasUrl: "" };
+    let tgCfg = JSON.parse(localStorage.getItem("ssviral_tg_cfg") || "null") || {
+      token: "",
+      channel: "",
+      siteUrl: window.location.origin + window.location.pathname.replace(/[^/]*$/, "")
+    };
+    let currentAdmin = JSON.parse(localStorage.getItem("ssviral_current_admin") || "null") || { name: "Main Admin", role: "Super Admin" };
+    let checkerCfg = JSON.parse(localStorage.getItem("ssviral_checker_cfg") || "null") || { autoCheckEnabled: true, lastFullScanAt: 0 };
+    let uploadToLastMode = localStorage.getItem("ssviral_upload_last") === "1";
+
     let defaultBranch = "main";
-    let fileSha = null;
-    let allMovies = [];
-    let currentFilter = "All";
-    let editingIndex = null;
-    let pendingDeleteIndex = null;
-    let selectedCategories = [];
-    let episodeCounter = 0;
+    let shaMap = { movies: null, trash: null, logs: null, ads: null, admins: null, adminPatches: null };
+    let allMovies = [], trashMovies = [], activityLogs = [], adsConfig = { ...DEFAULT_ADS_CFG }, teamAdmins = [], adminPatches = [];
+
+    let currentFilter = "All", editingIndex = null, editingAdminPatchIndex = null;
+    let selectedCategories = [], episodeCounter = 0;
+    let selectedRowIndices = new Set(), isScanningNow = false, autoCheckTimerId = null;
 
     document.getElementById("catSelectDropdown").innerHTML = ALL_CATEGORIES.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
 
     (function autoDetectRepo() {
+      if (ghConfig && ghConfig.user && ghConfig.repo) return;
       const host = window.location.hostname || "";
       const pathParts = window.location.pathname.split("/").filter(Boolean);
       if (host.endsWith(".github.io")) {
@@ -380,150 +816,970 @@
       }
     })();
 
+    function syncUploadLastUI() {
+      const btn = document.getElementById("btnUploadLastToggle");
+      if (btn) {
+        if (uploadToLastMode) {
+          btn.className = "btn btn-amber";
+          btn.innerText = "🔚 আপলোড: সবার শেষে (ON)";
+        } else {
+          btn.className = "btn btn-secondary";
+          btn.innerText = "📥 আপলোড: সবার সামনে (Normal)";
+        }
+      }
+      const chk = document.getElementById("chkUploadToLast");
+      if (chk) chk.checked = uploadToLastMode;
+    }
+
+    function toggleUploadLastMode(forceVal) {
+      uploadToLastMode = typeof forceVal === "boolean" ? forceVal : !uploadToLastMode;
+      localStorage.setItem("ssviral_upload_last", uploadToLastMode ? "1" : "0");
+      syncUploadLastUI();
+      showToast(uploadToLastMode
+        ? "🔚 চালু হয়েছে: এখন থেকে নতুন ভিডিও সবার শেষে যাবে!"
+        : "📥 বন্ধ হয়েছে: এখন থেকে নতুন ভিডিও সবার সামনে যাবে!");
+    }
+    syncUploadLastUI();
+
     if (ghConfig && ghConfig.user && ghConfig.repo && ghConfig.token) {
       document.getElementById("ghUser").value = ghConfig.user;
       document.getElementById("ghRepo").value = ghConfig.repo;
       document.getElementById("ghToken").value = ghConfig.token;
       if (localStorage.getItem("ssviral_gh_logged") === "1") {
-        openAdminFromSaved();
+        connectAndLoadAll();
       }
     }
 
-    function utf8ToBase64(str) {
+    function utf8ToB64(str) {
       const bytes = new TextEncoder().encode(str);
-      let bin = "";
-      bytes.forEach(b => bin += String.fromCharCode(b));
+      let bin = ""; bytes.forEach(b => bin += String.fromCharCode(b));
       return btoa(bin);
     }
-
-    function base64ToUtf8(b64) {
+    function b64ToUtf8(b64) {
       const bin = atob(b64.replace(/\s/g, ""));
       const bytes = new Uint8Array(bin.length);
       for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
       return new TextDecoder().decode(bytes);
     }
+    function escapeHtml(s) { return String(s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c])); }
+    function getTodayIso(d = new Date()) { return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`; }
 
     function showToast(msg, isError = false) {
-      const toast = document.getElementById("wpToast");
-      toast.innerText = msg;
-      toast.className = "wp-toast" + (isError ? " error" : "");
-      toast.style.display = "block";
-      setTimeout(() => { toast.style.display = "none"; }, 3500);
+      const t = document.getElementById("toastBox");
+      t.innerText = msg; t.className = "toast" + (isError ? " error" : ""); t.style.display = "block";
+      clearTimeout(t._tid); t._tid = setTimeout(() => t.style.display = "none", 3800);
+    }
+    function toggleSidebar() { document.getElementById("sidebar").classList.toggle("open"); }
+    function closeModal(id) { document.getElementById(id).style.display = "none"; }
+
+    // GitHub Helpers
+    async function ghGetJson(filePath, fallbackVal) {
+      const res = await fetch(`https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}/contents/${filePath}?ref=${defaultBranch}&t=${Date.now()}`, {
+        headers: { Authorization: `Bearer ${ghConfig.token}`, Accept: "application/vnd.github+json" }, cache: "no-store"
+      });
+      if (res.status === 404) return { data: fallbackVal, sha: null };
+      if (!res.ok) throw new Error(`Load ${filePath} failed`);
+      const j = await res.json();
+      return { data: JSON.parse(b64ToUtf8(j.content || "") || JSON.stringify(fallbackVal)), sha: j.sha };
     }
 
-    function toggleSidebar() { document.getElementById("wpSidebar").classList.toggle("open"); }
+    async function ghPutJson(filePath, dataObj, shaKey, msg) {
+      const body = { message: msg || `Update ${filePath}`, content: utf8ToB64(JSON.stringify(dataObj, null, 2)), branch: defaultBranch };
+      if (shaMap[shaKey]) body.sha = shaMap[shaKey];
+      let res = await fetch(`https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}/contents/${filePath}`, {
+        method: "PUT", headers: { Authorization: `Bearer ${ghConfig.token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+        body: JSON.stringify(body)
+      });
+      if (res.status === 409) {
+        const cur = await ghGetJson(filePath, dataObj);
+        body.sha = cur.sha;
+        res = await fetch(`https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}/contents/${filePath}`, {
+          method: "PUT", headers: { Authorization: `Bearer ${ghConfig.token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+          body: JSON.stringify(body)
+        });
+      }
+      if (!res.ok) { const e = await res.json().catch(() => ({})); throw new Error(e.message || `GitHub Token-এ repo পারমিশন নেই!`); }
+      const out = await res.json();
+      shaMap[shaKey] = out.content?.sha || null;
+    }
 
     async function handleGitHubLogin() {
       const user = document.getElementById("ghUser").value.trim();
       const repo = document.getElementById("ghRepo").value.trim();
       const token = document.getElementById("ghToken").value.trim();
-      const pass = document.getElementById("loginPassword").value;
+      const admName = document.getElementById("loginAdminName").value.trim() || "Main Admin";
+      const pass = document.getElementById("loginPassword").value.trim();
 
-      if (!user || !repo || !token || !pass) { showToast("সবগুলো ঘর পূরণ করুন!", true); return; }
-      if (pass !== ADMIN_PASS) { showToast("ভুল পাসওয়ার্ড!", true); return; }
+      if (!user || !repo || !token || !pass) return showToast("সবগুলো ঘর পূরণ করুন!", true);
 
       ghConfig = { user, repo, token };
       const btn = document.getElementById("btnLogin");
-      btn.disabled = true; btn.innerText = "কানেক্ট হচ্ছে...";
+      btn.disabled = true; btn.innerText = "যাচাই হচ্ছে...";
 
-      const ok = await connectAndLoadGitHub();
-      btn.disabled = false; btn.innerText = "লগইন করুন";
-
-      if (ok) {
-        localStorage.setItem("ssviral_gh_config", JSON.stringify(ghConfig));
-        localStorage.setItem("ssviral_gh_logged", "1");
-      }
-    }
-
-    async function openAdminFromSaved() {
-      await connectAndLoadGitHub();
-    }
-
-    async function connectAndLoadGitHub() {
       try {
-        const repoRes = await fetch(`https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}`, {
-          headers: { Authorization: `Bearer ${ghConfig.token}`, Accept: "application/vnd.github+json" },
-          cache: "no-store"
-        });
-        if (!repoRes.ok) {
-          showToast("GitHub তথ্য বা Token সঠিক নয়!", true);
-          return false;
-        }
-        const repoInfo = await repoRes.json();
-        defaultBranch = repoInfo.default_branch || "main";
+        const rRes = await fetch(`https://api.github.com/repos/${user}/${repo}`, { headers: { Authorization: `Bearer ${token}` }, cache: "no-store" });
+        if (!rRes.ok) throw new Error("GitHub তথ্য বা Token সঠিক নয়!");
+        defaultBranch = (await rRes.json()).default_branch || "main";
 
-        await loadMoviesFromGitHub(true);
+        const admRes = await ghGetJson("admins.json", []);
+        teamAdmins = Array.isArray(admRes.data) ? admRes.data : [];
+        shaMap.admins = admRes.sha;
+
+        let matchedRole = null;
+        if (pass === ADMIN_PASS) matchedRole = "Super Admin";
+        else {
+          const hit = teamAdmins.find(a => String(a.password).trim() === pass && a.name.toLowerCase() === admName.toLowerCase()) || teamAdmins.find(a => String(a.password).trim() === pass);
+          if (hit) matchedRole = hit.role || "Moderator";
+        }
+        if (!matchedRole) throw new Error("ভুল পাসওয়ার্ড বা অ্যাডমিন নাম!");
+
+        currentAdmin = { name: admName, role: matchedRole };
+        localStorage.setItem("ssviral_gh_config", JSON.stringify(ghConfig));
+        localStorage.setItem("ssviral_current_admin", JSON.stringify(currentAdmin));
+        localStorage.setItem("ssviral_gh_logged", "1");
+        await connectAndLoadAll();
+      } catch (e) {
+        showToast(e.message, true);
+      }
+      btn.disabled = false; btn.innerText = "🔐 লগইন করুন";
+    }
+
+    async function connectAndLoadAll() {
+      try {
+        const rRes = await fetch(`https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}`, { headers: { Authorization: `Bearer ${ghConfig.token}` }, cache: "no-store" });
+        if (!rRes.ok) return showToast("GitHub কানেকশন ব্যর্থ!", true);
+        defaultBranch = (await rRes.json()).default_branch || "main";
+        await loadAllGitHubData(true);
         document.getElementById("loginView").style.display = "none";
         document.getElementById("adminShell").style.display = "block";
-        return true;
-      } catch (e) {
-        showToast("নেটওয়ার্ক সমস্যা!", true);
-        return false;
-      }
+        document.getElementById("activeAdminPill").innerText = `👤 ${currentAdmin.name} (${currentAdmin.role})`;
+
+        updateAutoCheckUI();
+        startAutoCheckLoop();
+      } catch (e) { showToast("নেটওয়ার্ক সমস্যা!", true); }
     }
 
-    async function loadMoviesFromGitHub(silent = false) {
+    async function loadAllGitHubData(silent = false) {
+      if (!silent) showToast("🔄 GitHub থেকে লোড হচ্ছে...");
+      const [m, t, l, a, adm, ap] = await Promise.all([
+        ghGetJson("movies.json", []),
+        ghGetJson("trash.json", []),
+        ghGetJson("admin_logs.json", []),
+        ghGetJson("ads.json", DEFAULT_ADS_CFG),
+        ghGetJson("admins.json", []),
+        ghGetJson("admin_patches.json", [])
+      ]);
+      allMovies = Array.isArray(m.data) ? m.data : []; shaMap.movies = m.sha;
+      trashMovies = Array.isArray(t.data) ? t.data : []; shaMap.trash = t.sha;
+      activityLogs = Array.isArray(l.data) ? l.data : []; shaMap.logs = l.sha;
+      adsConfig = { ...DEFAULT_ADS_CFG, ...(a.data || {}) }; shaMap.ads = a.sha;
+      teamAdmins = Array.isArray(adm.data) ? adm.data : []; shaMap.admins = adm.sha;
+      adminPatches = Array.isArray(ap.data) ? ap.data : []; shaMap.adminPatches = ap.sha;
+
+      renderAllViews();
+      applyAdminPatches();
+      if (!silent) showToast("✅ তালিকা আপডেট হয়েছে!");
+    }
+
+    async function refreshEverythingNow() {
+      const btn = document.getElementById("btnGlobalRefresh");
+      if (btn) { btn.disabled = true; btn.innerText = "⏳..."; }
       try {
-        if (!silent) showToast("🔄 GitHub থেকে লোড হচ্ছে...");
-        const res = await fetch(`https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}/contents/movies.json?ref=${defaultBranch}&t=${Date.now()}`, {
-          headers: { Authorization: `Bearer ${ghConfig.token}`, Accept: "application/vnd.github+json" },
-          cache: "no-store"
-        });
-        if (res.status === 404) {
-          fileSha = null;
-          allMovies = [];
-        } else if (res.ok) {
-          const data = await res.json();
-          fileSha = data.sha;
-          const jsonStr = base64ToUtf8(data.content || "W10=");
-          allMovies = JSON.parse(jsonStr || "[]");
-        } else {
-          showToast("movies.json লোড ব্যর্থ!", true);
-          return;
-        }
-        renderDashboardStats();
-        renderMoviesTable();
-        if (!silent) showToast("✅ তালিকা আপডেট হয়েছে!");
+        await loadAllGitHubData(true);
+        showToast("✅ সম্পূর্ণ প্যানেল রিফ্রেশ হয়েছে!");
       } catch (e) {
-        showToast("লোড করতে সমস্যা হয়েছে!", true);
+        showToast("রিফ্রেশ করতে সমস্যা হয়েছে!", true);
       }
+      if (btn) { btn.disabled = false; btn.innerText = "🔄 রিফ্রেশ"; }
     }
 
-    async function pushMoviesToGitHub(newList, commitMsg) {
-      const body = {
-        message: commitMsg || "Update movies.json",
-        content: utf8ToBase64(JSON.stringify(newList, null, 2)),
-        branch: defaultBranch
-      };
-      if (fileSha) body.sha = fileSha;
+    function logoutAdmin() {
+      localStorage.removeItem("ssviral_gh_logged");
+      clearInterval(autoCheckTimerId);
+      document.getElementById("adminShell").style.display = "none";
+      document.getElementById("loginView").style.display = "flex";
+      document.getElementById("loginPassword").value = "";
+    }
 
-      let res = await fetch(`https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}/contents/movies.json`, {
-        method: "PUT",
-        headers: { Authorization: `Bearer ${ghConfig.token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
-        body: JSON.stringify(body)
+    async function addActivityLog(action, target, details = "") {
+      const entry = { id: Date.now(), time: new Date().toLocaleString(), admin: currentAdmin.name, role: currentAdmin.role, action, target, details };
+      activityLogs.unshift(entry);
+      activityLogs = activityLogs.slice(0, 150);
+      try { await ghPutJson("admin_logs.json", activityLogs, "logs", `Log: ${action} ${target}`); } catch (e) {}
+      renderLogs();
+    }
+
+    function renderAllViews() {
+      syncUploadLastUI();
+      renderDashboardStats();
+      renderExpiredSummary();
+      renderMoviesTable();
+      renderAdminPatchesList();
+      renderTrash();
+      renderLogs();
+      renderAdsForm();
+      renderSettingsView();
+    }
+
+    function switchTab(tab, filterCat = null) {
+      ["tabDashboard","tabAllMovies","tabEditor","tabAdminPatch","tabAds","tabTrash","tabLogs","tabSettings"].forEach(id => {
+        document.getElementById(id).style.display = "none";
+      });
+      const map = { dashboard:"tabDashboard", allMovies:"tabAllMovies", addMovie:"tabEditor", adminPatch:"tabAdminPatch", ads:"tabAds", trash:"tabTrash", logs:"tabLogs", settings:"tabSettings" };
+      document.getElementById(map[tab]).style.display = "block";
+
+      document.querySelectorAll(".menu-item").forEach(el => el.classList.remove("active"));
+      const mKey = filterCat === "Trending" ? "trendingOnly"
+                 : filterCat === "Pinned" ? "pinnedOnly"
+                 : filterCat === "Expired" ? "expiredOnly"
+                 : filterCat === "Drafts" ? "draftsOnly"
+                 : tab;
+      const mEl = document.querySelector(`.menu-item[data-tab="${mKey}"]`);
+      if (mEl) mEl.classList.add("active");
+
+      if (filterCat) {
+        currentFilter = filterCat;
+        document.querySelectorAll(".filter-tab").forEach(t => {
+          const txt = t.innerText.trim();
+          const match = (filterCat === "Expired" && txt.includes("মেয়াদ")) || (filterCat === "Drafts" && txt.includes("Drafts")) || txt === filterCat;
+          t.classList.toggle("active", match);
+        });
+        renderMoviesTable();
+      }
+      document.getElementById("sidebar").classList.remove("open");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function isTrendingItem(m) {
+      return !!m.trending || !!m.pinned || (m.category || "").indexOf("ট্রেন্ডিং") !== -1 || (m.category || "").toLowerCase().indexOf("trending") !== -1;
+    }
+
+    function hasDownloadLink(m) {
+      return (m.links && m.links.length > 0) || (m.downloadUrl && m.downloadUrl !== "#") || !!m.episodes;
+    }
+
+    function renderDashboardStats() {
+      const expired = allMovies.filter(m => Array.isArray(m.expiredLinks) && m.expiredLinks.length > 0);
+      const drafts = allMovies.filter(m => !!m.draft);
+      const activeAdminPatches = adminPatches.filter(p => p.enabled !== false).length;
+
+      document.getElementById("statTotal").innerText = allMovies.length;
+      document.getElementById("statLinks").innerText = allMovies.filter(hasDownloadLink).length;
+      document.getElementById("statTrending").innerText = allMovies.filter(isTrendingItem).length;
+      document.getElementById("statPinned").innerText = allMovies.filter(m => !!m.pinned).length;
+      document.getElementById("statExpired").innerText = expired.length;
+      document.getElementById("statDrafts").innerText = drafts.length;
+
+      const setPill = (id, n) => { const el = document.getElementById(id); if (!el) return; el.innerText = n; el.style.display = n > 0 ? "inline-block" : "none"; };
+      setPill("sideExpiredBadge", expired.length);
+      setPill("sideDraftBadge", drafts.length);
+      setPill("sideTrashBadge", trashMovies.length);
+      setPill("sideAdminPatchBadge", activeAdminPatches);
+
+      const top5 = allMovies.slice(0, 5);
+      document.getElementById("recentFiveList").innerHTML = top5.length === 0
+        ? "<p style='color:var(--muted);'>কোনো ভিডিও নেই। উপরে 'Google Sheet থেকে সব ভিডিও আনো' চাপুন অথবা নতুন ভিডিও যোগ করুন।</p>"
+        : top5.map((m, idx) => `
+        <div style="display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-bottom:1px solid var(--border-soft); gap:10px;">
+          <div>
+            <strong>${m.draft ? "📝 [Draft] " : ""}${escapeHtml(m.title)}</strong>
+            <div style="font-size:12px; color:var(--muted);">${escapeHtml(m.category)} ${m.pinned ? "• 📌 PINNED" : ""} ${m.sortOrder ? "• #" + m.sortOrder : ""}</div>
+          </div>
+          <div style="display:flex; gap:5px;">
+            <button class="btn btn-sm btn-tg" onclick="postMovieObjToTelegram(allMovies[${idx}])" title="টেলিগ্রামে পোস্ট">📢</button>
+            <button class="btn btn-sm btn-secondary" onclick="openEditMovie(${idx})">✏️ এডিট</button>
+          </div>
+        </div>`).join("");
+    }
+
+    function renderExpiredSummary() {
+      const card = document.getElementById("expiredSummaryCard"), listBox = document.getElementById("expiredSummaryList");
+      const broken = allMovies.map((m, idx) => ({ m, idx })).filter(x => Array.isArray(x.m.expiredLinks) && x.m.expiredLinks.length > 0);
+      if (broken.length === 0) { card.style.display = "none"; return; }
+      card.style.display = "block";
+      listBox.innerHTML = broken.slice(0, 8).map(({ m, idx }) => `
+        <div style="display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-bottom:1px solid var(--border-soft); gap:8px; flex-wrap:wrap;">
+          <div>
+            <strong>🔴 ${escapeHtml(m.title)}</strong>
+            <span class="badge badge-dead" style="margin-left:6px;">${m.expiredLinks.length}টি লিংক নষ্ট</span>
+            <div style="font-size:11.5px; color:var(--muted);">${escapeHtml(m.expiredLinks.map(e => `${e.source}: ${e.code}`).join(" · "))}</div>
+          </div>
+          <div style="display:flex; gap:6px;">
+            <button class="eye-btn dead" onclick="inspectMovieLinks(${idx})">👁️ বিস্তারিত</button>
+            <button class="btn btn-sm btn-amber" onclick="checkSingleRowMovie(${idx})">🔍 রি-চেক</button>
+            <button class="btn btn-sm" onclick="openEditMovie(${idx})">✏️ ঠিক করুন</button>
+          </div>
+        </div>`).join("");
+    }
+
+    // Table & Filters & Bulk Actions
+    function setTableFilter(cat, el) {
+      currentFilter = cat;
+      document.querySelectorAll(".filter-tab").forEach(t => t.classList.remove("active"));
+      if (el) el.classList.add("active");
+      selectedRowIndices.clear(); updateBulkBar();
+      renderMoviesTable();
+    }
+
+    function renderMoviesTable() {
+      const tbody = document.getElementById("moviesTableBody");
+      const q = document.getElementById("adminSearchInput").value.trim().toLowerCase();
+      const rows = allMovies.map((m, idx) => ({ m, idx })).filter(({ m }) => {
+        if (q && !(m.title || "").toLowerCase().includes(q) && !(m.category || "").toLowerCase().includes(q)) return false;
+        if (currentFilter === "All") return true;
+        if (currentFilter === "Pinned") return !!m.pinned;
+        if (currentFilter === "Trending") return isTrendingItem(m);
+        if (currentFilter === "Expired") return Array.isArray(m.expiredLinks) && m.expiredLinks.length > 0;
+        if (currentFilter === "Drafts") return !!m.draft;
+        return (m.category || "").toLowerCase().indexOf(currentFilter.toLowerCase()) !== -1;
       });
 
-      if (res.status === 409) {
-        const cur = await (await fetch(`https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}/contents/movies.json?ref=${defaultBranch}&t=${Date.now()}`, {
-          headers: { Authorization: `Bearer ${ghConfig.token}` }, cache: "no-store"
-        })).json();
-        body.sha = cur.sha;
-        res = await fetch(`https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}/contents/movies.json`, {
-          method: "PUT",
-          headers: { Authorization: `Bearer ${ghConfig.token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
-          body: JSON.stringify(body)
-        });
+      if (rows.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="7" style="text-align:center; padding:25px; color:var(--muted);">কোনো ভিডিও পাওয়া যায়নি!</td></tr>`;
+        return;
       }
 
-      if (!res.ok) {
-        const err = await res.json().catch(() => ({}));
-        throw new Error(err.message || "GitHub Token-এ repo পারমিশন নেই!");
-      }
-      const out = await res.json();
-      fileSha = out.content?.sha || null;
-      allMovies = newList;
+      tbody.innerHTML = rows.map(({ m, idx }) => {
+        const hasLink = hasDownloadLink(m);
+        const exp = Array.isArray(m.expiredLinks) ? m.expiredLinks : [];
+        const isDead = exp.length > 0;
+        return `
+        <tr class="${isDead ? "row-expired" : ""}">
+          <td><input type="checkbox" ${selectedRowIndices.has(idx) ? "checked" : ""} onchange="toggleRowSelect(${idx}, this.checked)"></td>
+          <td><img class="thumb-img" src="${escapeHtml(m.image)}" onerror="this.style.display='none'"></td>
+          <td>
+            <strong>${escapeHtml(m.title)}</strong><br>
+            <span style="font-size:11.5px; color:var(--muted);">
+              ⭐ ${escapeHtml(m.rating || "8.0")} · ${escapeHtml(m.badge || "HD")}
+              ${m.language ? " · " + escapeHtml(m.language) : ""}
+              ${m.pinned ? ' <span class="badge badge-pin">📌 PINNED</span>' : ''}
+              ${m.draft ? ' <span class="badge badge-draft">📝 Draft</span>' : ''}
+            </span>
+          </td>
+          <td><span class="badge badge-purple">${escapeHtml(m.category)}</span></td>
+          <td>${m.sortOrder ? `<span class="badge badge-ok">#${m.sortOrder}</span>` : "—"}</td>
+          <td>
+            ${hasLink ? '<span class="badge badge-ok">✔ লিংক যুক্ত</span>' : '<span class="badge badge-warn">লিংক নেই</span>'}
+            ${isDead ? `<div style="margin-top:4px;"><span class="badge badge-dead">🔴 ${exp.length} মেয়াদ শেষ</span></div>` : ""}
+            ${m.lastLinkCheck ? `<div style="font-size:10.5px; color:var(--muted); margin-top:2px;">চেক: ${escapeHtml(m.lastLinkCheck)}</div>` : ""}
+          </td>
+          <td>
+            <div style="display:flex; gap:5px;">
+              <button class="eye-btn ${isDead ? "dead" : ""}" onclick="inspectMovieLinks(${idx})" title="লিংক রিপোর্ট ও প্রিভিউ">👁️</button>
+              <button class="btn btn-sm btn-secondary" onclick="checkSingleRowMovie(${idx})" title="লিংক চেক">🔍</button>
+              <button class="btn btn-sm btn-tg" onclick="postMovieObjToTelegram(allMovies[${idx}])" title="টেলিগ্রামে পোস্ট">📢</button>
+              <button class="btn btn-sm btn-secondary" onclick="openEditMovie(${idx})" title="এডিট">✏️</button>
+              <button class="btn btn-sm btn-danger" onclick="moveMovieToTrash(${idx})" title="ট্র্যাশে পাঠান">🗑️</button>
+            </div>
+          </td>
+        </tr>`;
+      }).join("");
     }
 
+    function toggleRowSelect(idx, checked) { if (checked) selectedRowIndices.add(idx); else selectedRowIndices.delete(idx); updateBulkBar(); }
+    function toggleSelectAllRows(checked) {
+      selectedRowIndices.clear();
+      if (checked) document.querySelectorAll("#moviesTableBody input[type=checkbox]").forEach(cb => {
+        cb.checked = true;
+        const m = cb.getAttribute("onchange").match(/toggleRowSelect\((\d+)/);
+        if (m) selectedRowIndices.add(Number(m[1]));
+      });
+      else document.querySelectorAll("#moviesTableBody input[type=checkbox]").forEach(cb => cb.checked = false);
+      updateBulkBar();
+    }
+    function updateBulkBar() {
+      const bar = document.getElementById("bulkActionBar");
+      if (selectedRowIndices.size > 0) {
+        bar.style.display = "flex";
+        document.getElementById("bulkSelectedText").innerText = `${selectedRowIndices.size}টি ভিডিও নির্বাচিত`;
+      } else bar.style.display = "none";
+    }
+    async function bulkSetDraft(isDraft) {
+      const updated = [...allMovies];
+      const count = selectedRowIndices.size;
+      selectedRowIndices.forEach(i => { if (updated[i]) updated[i] = { ...updated[i], draft: isDraft }; });
+      await ghPutJson("movies.json", updated, "movies", `Bulk ${isDraft ? "draft" : "publish"}`);
+      allMovies = updated; selectedRowIndices.clear(); updateBulkBar();
+      await addActivityLog(isDraft ? "Bulk Draft" : "Bulk Publish", `${count}টি ভিডিও`);
+      renderAllViews(); showToast("✅ আপডেট সম্পন্ন!");
+    }
+    async function bulkMoveToTrash() {
+      const toTrash = [], kept = [];
+      allMovies.forEach((m, i) => {
+        if (selectedRowIndices.has(i)) toTrash.push({ ...m, deletedAt: new Date().toLocaleString(), deletedBy: currentAdmin.name });
+        else kept.push(m);
+      });
+      trashMovies = [...toTrash, ...trashMovies];
+      await Promise.all([ghPutJson("movies.json", kept, "movies", "Bulk trash"), ghPutJson("trash.json", trashMovies, "trash", "Bulk trash")]);
+      allMovies = kept; selectedRowIndices.clear(); updateBulkBar();
+      await addActivityLog("Bulk Delete -> Trash", `${toTrash.length}টি ভিডিও`);
+      renderAllViews(); showToast(`🗑️ ${toTrash.length}টি ভিডিও ট্র্যাশে পাঠানো হয়েছে!`);
+    }
+    async function bulkCheckSelected() {
+      const indices = [...selectedRowIndices];
+      if (!indices.length) return;
+      await runSmartScanOnIndices(indices, `নির্বাচিত ${indices.length}টি ভিডিও`);
+    }
+
+    // Duplicate Warning & Quick Language Helper
+    function normTitleBase(t) {
+      return String(t || "").toLowerCase().replace(/\(\s*\d{4}\s*\)|\[\s*\d{4}\s*\]/g, "").replace(/\b(480p|720p|1080p|2k|4k|hd|full|video|part\s*\d+)\b/gi, "").replace(/\s+/g, " ").trim();
+    }
+    function checkDuplicateTitleLive() {
+      const box = document.getElementById("duplicateAlertBox");
+      const val = normTitleBase(document.getElementById("fTitle").value);
+      if (val.length < 2) { box.style.display = "none"; return; }
+      const hitIdx = allMovies.findIndex((m, idx) => idx !== editingIndex && normTitleBase(m.title) === val);
+      if (hitIdx !== -1) {
+        box.style.display = "block";
+        box.innerHTML = `⚠️ <b>সতর্কতা (Duplicate):</b> "${escapeHtml(allMovies[hitIdx].title)}" ভিডিওটি আগে থেকেই তালিকায় আছে! <button type="button" class="btn btn-sm btn-secondary" style="margin-left:8px;" onclick="openEditMovie(${hitIdx})">✏️ ওটি এডিট করুন</button>`;
+      } else box.style.display = "none";
+    }
+
+    function refreshLanguageQuickChips() {
+      const curList = (document.getElementById("fLanguage").value || "")
+        .split(/[-,|/]+/)
+        .map(s => s.trim().toLowerCase())
+        .filter(Boolean);
+      document.getElementById("langQuickStrip").innerHTML = QUICK_LANG_OPTIONS.map(lang => {
+        const isOn = curList.includes(lang.toLowerCase());
+        return `<span class="lang-chip-btn ${isOn ? 'active' : ''}" onclick="toggleQuickLanguage('${escapeHtml(lang)}')">${isOn ? '✓ ' : '+ '}${escapeHtml(lang)}</span>`;
+      }).join("");
+    }
+    function toggleQuickLanguage(lang) {
+      const input = document.getElementById("fLanguage");
+      let list = (input.value || "").split(/[-,|/]+/).map(s => s.trim()).filter(Boolean);
+      const idx = list.findIndex(x => x.toLowerCase() === lang.toLowerCase());
+      if (idx !== -1) list.splice(idx, 1);
+      else list.push(lang);
+      input.value = list.join(" - ");
+      refreshLanguageQuickChips();
+    }
+
+    function syncBadgePreset() {
+      const val = document.getElementById("fBadge").value.trim();
+      const sel = document.getElementById("fBadgePreset");
+      const matched = Array.from(sel.options).find(o => o.value.toLowerCase() === val.toLowerCase());
+      sel.value = matched ? matched.value : "";
+    }
+
+    function testSingleInputUrl(inputIdOrEl) {
+      const el = typeof inputIdOrEl === "string" ? document.getElementById(inputIdOrEl) : inputIdOrEl;
+      const url = (el?.value || "").trim();
+      if (!url) return showToast("আগে লিংক দিন!", true);
+      const body = document.getElementById("testModalBody");
+      if (/\.(mp4|mkv|webm|mov|m3u8)(\?|$)/i.test(url) || /r2\.dev/i.test(url)) {
+        body.innerHTML = `<video src="${escapeHtml(url)}" controls autoplay style="width:100%; max-height:320px; background:#000; border-radius:8px;"></video><p style="font-size:12px; color:var(--muted); margin-top:8px; word-break:break-all;">${escapeHtml(url)}</p>`;
+      } else {
+        body.innerHTML = `<iframe src="${escapeHtml(url)}" style="width:100%; height:280px; border:none; border-radius:8px; background:#000;"></iframe><div style="margin-top:8px;"><a href="${escapeHtml(url)}" target="_blank" class="btn btn-sm btn-secondary">🌐 নতুন ট্যাবে ওপেন করে দেখুন</a></div>`;
+      }
+      document.getElementById("testModalBackdrop").style.display = "flex";
+    }
+    function closeTestModal() { document.getElementById("testModalBody").innerHTML = ""; closeModal("testModalBackdrop"); }
+
+    function buildQualitySelectHtml(selectedVal = "", targetClass = ".dl-label") {
+      const opts = QUALITY_PRESETS.map(q => `<option value="${escapeHtml(q)}" ${q.toLowerCase() === String(selectedVal || "").trim().toLowerCase() ? "selected" : ""}>${escapeHtml(q)}</option>`).join("");
+      return `<select class="wp-select" style="width:120px;" onchange="if(this.value) this.parentElement.querySelector('${targetClass}').value=this.value"><option value="">কোয়ালিটি</option>${opts}</select>`;
+    }
+
+    // Smart Link Checker & Auto-Checker
+    function collectMovieUrlItems(m) {
+      const items = [];
+      if (m.watchUrl) items.push({ source: "Watch Online", url: m.watchUrl });
+      if (Array.isArray(m.links)) {
+        m.links.forEach((l, i) => { if (l && l.link) items.push({ source: l.label || `Download #${i+1}`, url: l.link }); });
+      } else if (m.downloadUrl && m.downloadUrl !== "#") {
+        items.push({ source: "Download HD", url: m.downloadUrl });
+      }
+      if (m.episodes) {
+        if (m.episodes.includes("::")) {
+          m.episodes.split(" || ").forEach(ep => {
+            const [epName, qRaw] = ep.split("::");
+            (qRaw || "").split(";;").forEach(q => {
+              const p = q.split("|");
+              const u = (p[0] || "").trim();
+              if (u) items.push({ source: `${(epName||"Part").trim()} (${(p[1]||"HD").trim()})`, url: u });
+            });
+          });
+        } else {
+          m.episodes.split(/,|\n/).forEach((ep, i) => {
+            const u = ep.split("|")[0].trim();
+            if (u) items.push({ source: `Part ${i+1}`, url: u });
+          });
+        }
+      }
+      return items;
+    }
+
+    function checkUrlInBrowserSmart(rawUrl, timeoutMs = 10000) {
+      return new Promise((resolve) => {
+        const url = String(rawUrl || "").trim();
+        if (!url || !/^https?:\/\//i.test(url)) return resolve({ status: "dead", code: "BAD_URL" });
+        const lower = url.toLowerCase();
+
+        if (/youtube\.com|youtu\.be|vimeo\.com|drive\.google\.com|t\.me|telegram\.me/i.test(lower)) {
+          return resolve({ status: "ok", code: "SKIP_HOST" });
+        }
+
+        if (/\.(mp4|mkv|webm|mov|m3u8)(\?|$)/i.test(lower)) {
+          let done = false;
+          const v = document.createElement("video");
+          v.preload = "metadata";
+          v.muted = true;
+          const finish = (st, code) => {
+            if (done) return;
+            done = true;
+            clearTimeout(tid);
+            v.onloadedmetadata = null;
+            v.onerror = null;
+            v.removeAttribute("src");
+            try { v.load(); } catch (e) {}
+            resolve({ status: st, code });
+          };
+          const tid = setTimeout(() => finish("ok", "TIMEOUT_OK"), timeoutMs);
+          v.onloadedmetadata = () => finish("ok", "VIDEO_OK");
+          v.onerror = () => finish("dead", "VIDEO_ERR");
+          v.src = url;
+          return;
+        }
+
+        const ctrl = new AbortController();
+        const tid = setTimeout(() => { ctrl.abort(); resolve({ status: "ok", code: "TIMEOUT_OK" }); }, timeoutMs);
+        fetch(url, { mode: "no-cors", signal: ctrl.signal })
+          .then(() => { clearTimeout(tid); resolve({ status: "ok", code: "REACHABLE" }); })
+          .catch(() => { clearTimeout(tid); resolve({ status: "dead", code: "UNREACHABLE" }); });
+      });
+    }
+
+    async function checkBrowserPool(urls, concurrency = 4) {
+      const results = new Array(urls.length);
+      let cursor = 0;
+      async function worker() {
+        while (cursor < urls.length) {
+          const i = cursor++;
+          results[i] = await checkUrlInBrowserSmart(urls[i]);
+        }
+      }
+      await Promise.all(Array.from({ length: Math.min(concurrency, urls.length) }, worker));
+      return results;
+    }
+
+    async function checkUrlsSmartPool(urls) {
+      const cleanUrls = urls.map(u => String(u || "").trim());
+      const apiUrl = (apiCfg.gasUrl || "").trim();
+      if (apiUrl) {
+        try {
+          const res = await fetch(apiUrl, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify({ action: "checkLinks", urls: cleanUrls })
+          });
+          const data = await res.json();
+          if (data && Array.isArray(data.results) && data.results.length === cleanUrls.length) {
+            return data.results;
+          }
+        } catch (e) {}
+      }
+      return await checkBrowserPool(cleanUrls, 4);
+    }
+
+    async function runSmartScanOnIndices(indices, label = "সব ভিডিও") {
+      if (isScanningNow) return showToast("ইতিমধ্যেই স্ক্যান চলছে...", true);
+      if (!indices.length) return showToast("চেক করার মতো কোনো ভিডিও নেই!", true);
+
+      isScanningNow = true;
+      const box = document.getElementById("scanProgressBox");
+      const txt = document.getElementById("scanProgressText");
+      const fill = document.getElementById("scanProgressFill");
+      if (box) box.style.display = "block";
+
+      let brokenCount = 0;
+      const updated = [...allMovies];
+      const nowStr = new Date().toLocaleString();
+
+      try {
+        for (let k = 0; k < indices.length; k++) {
+          const idx = indices[k];
+          const m = updated[idx];
+          if (!m) continue;
+
+          if (txt) txt.innerText = `স্ক্যান হচ্ছে (${k + 1}/${indices.length}): ${m.title}`;
+          if (fill) fill.style.width = `${Math.round(((k + 1) / indices.length) * 100)}%`;
+
+          const urlItems = collectMovieUrlItems(m);
+          if (urlItems.length === 0) {
+            updated[idx] = { ...m, expiredLinks: [], lastLinkCheck: nowStr };
+            continue;
+          }
+          const checks = await checkUrlsSmartPool(urlItems.map(x => x.url));
+          const expired = [];
+          urlItems.forEach((it, i) => {
+            if (checks[i] && checks[i].status === "dead") {
+              expired.push({ source: it.source, url: it.url, code: checks[i].code || "DEAD" });
+            }
+          });
+          if (expired.length > 0) brokenCount++;
+          updated[idx] = { ...m, expiredLinks: expired, lastLinkCheck: nowStr };
+        }
+
+        await ghPutJson("movies.json", updated, "movies", `Link Scan: ${label}`);
+        allMovies = updated;
+        checkerCfg.lastFullScanAt = Date.now();
+        localStorage.setItem("ssviral_checker_cfg", JSON.stringify(checkerCfg));
+        await addActivityLog("Link Scan", label, `${brokenCount}টি ভিডিওতে নষ্ট লিংক`);
+        updateAutoCheckUI();
+        renderAllViews();
+        showToast(brokenCount > 0 ? `🔴 স্ক্যান শেষ: ${brokenCount}টি ভিডিওতে নষ্ট লিংক পাওয়া গেছে!` : `✅ স্ক্যান শেষ: সব লিংক ঠিক আছে!`);
+      } catch (e) {
+        showToast("স্ক্যান ত্রুটি: " + e.message, true);
+      }
+
+      isScanningNow = false;
+      if (box) box.style.display = "none";
+    }
+
+    async function scanAllMoviesLinks() {
+      const indices = allMovies.map((_, i) => i);
+      await runSmartScanOnIndices(indices, `সব ${indices.length}টি ভিডিও`);
+    }
+
+    async function checkSingleRowMovie(idx) {
+      if (!allMovies[idx]) return;
+      await runSmartScanOnIndices([idx], allMovies[idx].title);
+    }
+
+    async function checkCurrentEditingMovie() {
+      if (editingIndex !== null) {
+        await checkSingleRowMovie(editingIndex);
+        inspectMovieLinks(editingIndex);
+        return;
+      }
+      const urls = [];
+      const w = document.getElementById("fWatchUrl").value.trim(); if (w) urls.push({ source: "Watch Online", url: w });
+      document.querySelectorAll("#downloadLinksContainer .dl-row").forEach((r, i) => {
+        const u = r.querySelector(".dl-url").value.trim();
+        if (u) urls.push({ source: r.querySelector(".dl-label").value.trim() || `Download #${i+1}`, url: u });
+      });
+      if (!urls.length) return showToast("আগে অন্তত ১টি লিংক বসান!", true);
+      showToast("🔍 লিংকগুলো চেক হচ্ছে...");
+      const res = await checkUrlsSmartPool(urls.map(x => x.url));
+      const dead = res.filter(r => r && r.status === "dead").length;
+      showToast(dead > 0 ? `🔴 ${dead}টি লিংক নষ্ট!` : "✅ সবগুলো লিংক ঠিক আছে!");
+    }
+
+    function inspectMovieLinks(idx) {
+      const m = allMovies[idx];
+      if (!m) return;
+      const items = collectMovieUrlItems(m);
+      const deadMap = new Map((m.expiredLinks || []).map(e => [e.url, e.code]));
+
+      document.getElementById("eyeModalTitle").innerText = `👁️ ${m.title} — লিংক রিপোর্ট`;
+      const body = document.getElementById("eyeModalBody");
+      if (!items.length) {
+        body.innerHTML = "<p style='color:var(--muted);'>এই ভিডিওতে কোনো ডাউনলোড লিংক নেই।</p>";
+      } else {
+        body.innerHTML = items.map(it => {
+          const deadCode = deadMap.get(it.url);
+          return `
+            <div class="eye-item ${deadCode ? "dead" : "ok"}">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <strong>${escapeHtml(it.source)}</strong>
+                <span class="badge ${deadCode ? "badge-dead" : "badge-ok"}">${deadCode ? `🔴 নষ্ট (${escapeHtml(deadCode)})` : "✅ OK"}</span>
+              </div>
+              <div style="font-size:11.5px; color:var(--muted); word-break:break-all; margin:5px 0;">${escapeHtml(it.url)}</div>
+              <a href="${escapeHtml(it.url)}" target="_blank" class="btn btn-sm btn-secondary">🌐 খুলুন</a>
+            </div>`;
+        }).join("") + `
+          <div style="display:flex; gap:8px; margin-top:12px;">
+            <button class="btn btn-sm btn-amber" onclick="closeModal('eyeModalBackdrop'); checkSingleRowMovie(${idx})">🔍 এখনই রি-চেক</button>
+            <button class="btn btn-sm" onclick="closeModal('eyeModalBackdrop'); openEditMovie(${idx})">✏️ এডিট করুন</button>
+          </div>`;
+      }
+      document.getElementById("eyeModalBackdrop").style.display = "flex";
+    }
+
+    async function clearAllExpiredMarks() {
+      const updated = allMovies.map(m => ({ ...m, expiredLinks: [] }));
+      await ghPutJson("movies.json", updated, "movies", "Clear expired link marks");
+      allMovies = updated;
+      renderAllViews();
+      showToast("🧹 সব লাল মার্ক পরিষ্কার হয়েছে!");
+    }
+
+    function updateAutoCheckUI() {
+      const badge = document.getElementById("autoCheckStatusBadge");
+      const btn = document.getElementById("btnToggleAutoCheck");
+      const lastTxt = document.getElementById("lastScanTimeText");
+      if (badge) {
+        badge.className = "badge " + (checkerCfg.autoCheckEnabled ? "badge-ok" : "badge-draft");
+        badge.innerText = checkerCfg.autoCheckEnabled ? "চালু" : "বন্ধ";
+      }
+      if (btn) btn.innerText = checkerCfg.autoCheckEnabled ? "অটো-চেক বন্ধ করুন" : "অটো-চেক চালু করুন";
+      if (lastTxt) lastTxt.innerText = checkerCfg.lastFullScanAt
+        ? `শেষ স্ক্যান: ${new Date(checkerCfg.lastFullScanAt).toLocaleString()}`
+        : "শেষ স্ক্যান: এখনো হয়নি";
+    }
+
+    function toggleAutoCheck() {
+      checkerCfg.autoCheckEnabled = !checkerCfg.autoCheckEnabled;
+      localStorage.setItem("ssviral_checker_cfg", JSON.stringify(checkerCfg));
+      updateAutoCheckUI();
+      startAutoCheckLoop();
+      showToast(checkerCfg.autoCheckEnabled ? "⏱️ অটো-চেকার চালু হয়েছে!" : "⏸️ অটো-চেকার বন্ধ হয়েছে!");
+    }
+
+    function startAutoCheckLoop() {
+      clearInterval(autoCheckTimerId);
+      if (!checkerCfg.autoCheckEnabled) return;
+      autoCheckTimerId = setInterval(() => {
+        if (!isScanningNow && allMovies.length > 0 && Date.now() - (checkerCfg.lastFullScanAt || 0) >= 3600000) {
+          scanAllMoviesLinks();
+        }
+      }, 60000);
+    }
+
+    // Categories & Builders
+    function renderCategoryChips() {
+      document.getElementById("selectedCatChips").innerHTML = selectedCategories.map((c, idx) =>
+        `<div class="cat-chip">${escapeHtml(c)} <span onclick="removeCategoryChip(${idx})">✕</span></div>`
+      ).join("");
+    }
+    function addCategoryName(cat) {
+      const clean = String(cat || "").trim();
+      if (!clean || clean.toLowerCase() === "all") return;
+      if (!selectedCategories.some(x => x.toLowerCase() === clean.toLowerCase())) {
+        selectedCategories.push(clean);
+        renderCategoryChips();
+      }
+    }
+    function addSelectedCategory() { addCategoryName(document.getElementById("catSelectDropdown").value); }
+    function addCustomCategory() { const inp = document.getElementById("customCatInput"); addCategoryName(inp.value); inp.value = ""; }
+    function removeCategoryChip(idx) { selectedCategories.splice(idx, 1); renderCategoryChips(); }
+
+    function addDownloadRow(url = "", label = "") {
+      const container = document.getElementById("downloadLinksContainer");
+      const row = document.createElement("div");
+      row.className = "builder-row dl-row";
+      row.innerHTML = `
+        <input type="text" class="wp-input dl-url" style="flex:2; min-width:150px;" placeholder="ডাউনলোড লিংক দিন..." value="${escapeHtml(url)}">
+        ${buildQualitySelectHtml(label, ".dl-label")}
+        <input type="text" class="wp-input dl-label" style="flex:1; min-width:95px;" placeholder="কোয়ালিটি (যেমন: 720p)" value="${escapeHtml(label)}">
+        <button type="button" class="btn btn-sm btn-secondary" onclick="testSingleInputUrl(this.parentElement.querySelector('.dl-url'))">▶ Test</button>
+        <button type="button" class="btn btn-sm btn-danger" onclick="this.parentElement.remove()">✕</button>
+      `;
+      container.appendChild(row);
+    }
+
+    function collectDownloadLinks() {
+      const list = [];
+      document.querySelectorAll("#downloadLinksContainer .dl-row").forEach(r => {
+        const link = r.querySelector(".dl-url").value.trim();
+        const label = r.querySelector(".dl-label").value.trim() || "Download HD";
+        if (link) list.push({ link, label });
+      });
+      return list;
+    }
+
+    function addEpisodeBlock(epName = "", qualities = []) {
+      episodeCounter++;
+      const epId = "epBlock_" + episodeCounter;
+      const container = document.getElementById("episodesBuilderContainer");
+      const currentNum = container.querySelectorAll(".ep-card").length + 1;
+      const card = document.createElement("div");
+      card.className = "ep-card";
+      card.id = epId;
+      card.innerHTML = `
+        <div class="ep-head">
+          <input type="text" class="wp-input ep-name" style="font-weight:700; max-width:220px;" value="${escapeHtml(epName || `Part ${currentNum}`)}" placeholder="Part 1">
+          <div style="display:flex; gap:6px;">
+            <button type="button" class="btn btn-sm btn-secondary" onclick="addQualityToEpisode('${epId}')">+ কোয়ালিটি</button>
+            <button type="button" class="btn btn-sm btn-danger" onclick="this.closest('.ep-card').remove()">✕</button>
+          </div>
+        </div>
+        <div class="ep-qualities-list"></div>
+      `;
+      container.appendChild(card);
+      if (qualities && qualities.length > 0) qualities.forEach(q => addQualityToEpisode(epId, q.url, q.label));
+      else addQualityToEpisode(epId, "", "480p");
+    }
+
+    function addQualityToEpisode(epId, url = "", label = "") {
+      const list = document.querySelector(`#${epId} .ep-qualities-list`);
+      if (!list) return;
+      const row = document.createElement("div");
+      row.className = "builder-row ep-q-row";
+      row.innerHTML = `
+        <input type="text" class="wp-input ep-q-url" style="flex:2; min-width:140px;" placeholder="ডাউনলোড লিংক..." value="${escapeHtml(url)}">
+        ${buildQualitySelectHtml(label, ".ep-q-label")}
+        <input type="text" class="wp-input ep-q-label" style="flex:1; min-width:85px;" placeholder="কোয়ালিটি (720p)" value="${escapeHtml(label)}">
+        <button type="button" class="btn btn-sm btn-secondary" onclick="testSingleInputUrl(this.parentElement.querySelector('.ep-q-url'))">▶</button>
+        <button type="button" class="btn btn-sm btn-danger" onclick="this.parentElement.remove()">✕</button>
+      `;
+      list.appendChild(row);
+    }
+
+    function collectEpisodesData() {
+      const eps = [];
+      document.querySelectorAll("#episodesBuilderContainer .ep-card").forEach((card, idx) => {
+        const epName = card.querySelector(".ep-name").value.trim() || `Part ${idx + 1}`;
+        const qList = [];
+        card.querySelectorAll(".ep-q-row").forEach(qr => {
+          const u = qr.querySelector(".ep-q-url").value.trim();
+          const l = qr.querySelector(".ep-q-label").value.trim() || "HD";
+          if (u) qList.push(`${u}|${l}`);
+        });
+        if (qList.length > 0) eps.push(`${epName}::${qList.join(";;")}`);
+      });
+      return eps.join(" || ");
+    }
+
+    function populateEpisodesFromStr(raw) {
+      const container = document.getElementById("episodesBuilderContainer");
+      container.innerHTML = "";
+      if (!raw) return;
+      if (raw.includes("::")) {
+        raw.split(" || ").forEach(epStr => {
+          const [epName, qRaw] = epStr.split("::");
+          const qs = (qRaw || "").split(";;").map(q => {
+            const p = q.split("|");
+            return { url: (p[0] || "").trim(), label: (p[1] || "HD").trim() };
+          }).filter(x => x.url);
+          if (qs.length > 0) addEpisodeBlock(epName.trim(), qs);
+        });
+      }
+    }
+
+    function openAddNewMovie() {
+      editingIndex = null;
+      document.getElementById("editorPageTitle").innerText = "➕ নতুন ভিডিও যোগ করুন";
+      document.getElementById("btnSaveMovie").innerText = "💾 পাবলিশ করুন";
+      document.getElementById("duplicateAlertBox").style.display = "none";
+      ["fTitle","fReleaseDate","fRating","fSortOrder","fImage","fAd1","fAd2","fWatchUrl","customCatInput"].forEach(id => document.getElementById(id).value = "");
+      document.getElementById("fLanguage").value = "বাংলা";
+      refreshLanguageQuickChips();
+      document.getElementById("fRating").value = "8.0";
+      document.getElementById("fBadge").value = "1080p";
+      syncBadgePreset();
+      document.getElementById("fDraft").value = "false";
+      document.getElementById("fPinned").checked = false;
+      document.getElementById("fTrending").checked = false;
+      document.getElementById("chkUploadToLast").checked = uploadToLastMode;
+      document.getElementById("fAddedDate").value = getTodayIso();
+      document.getElementById("chkAutoPostTelegram").checked = false;
+      selectedCategories = [];
+      renderCategoryChips();
+      document.getElementById("downloadLinksContainer").innerHTML = "";
+      addDownloadRow("", "480p");
+      addDownloadRow("", "720p");
+      addDownloadRow("", "1080p");
+      document.getElementById("episodesBuilderContainer").innerHTML = "";
+      updatePosterPreview();
+      switchTab("addMovie");
+    }
+
+    function openEditMovie(idx) {
+      const m = allMovies[idx];
+      if (!m) return;
+      editingIndex = idx;
+      document.getElementById("editorPageTitle").innerText = "✏️ ভিডিও এডিট করুন";
+      document.getElementById("btnSaveMovie").innerText = "💾 আপডেট সেভ করুন";
+      document.getElementById("fTitle").value = m.title || "";
+      document.getElementById("fLanguage").value = m.language || "বাংলা";
+      refreshLanguageQuickChips();
+      document.getElementById("fReleaseDate").value = m.releaseDate || "";
+      document.getElementById("fRating").value = String(m.rating || "8.0").replace(/⭐/g, "").trim();
+      document.getElementById("fSortOrder").value = m.sortOrder || "";
+      document.getElementById("fImage").value = m.image || "";
+      document.getElementById("fAd1").value = m.ad1 || "";
+      document.getElementById("fAd2").value = m.ad2 || "";
+      document.getElementById("fWatchUrl").value = m.watchUrl || "";
+      document.getElementById("fBadge").value = m.badge || "1080p";
+      syncBadgePreset();
+      document.getElementById("fDraft").value = m.draft ? "true" : "false";
+      document.getElementById("fPinned").checked = !!m.pinned;
+      document.getElementById("fTrending").checked = !!m.trending;
+      document.getElementById("chkUploadToLast").checked = uploadToLastMode;
+      document.getElementById("fAddedDate").value = m.addedDate || getTodayIso();
+      document.getElementById("chkAutoPostTelegram").checked = false;
+
+      selectedCategories = (m.category || "").split(",").map(s => s.trim()).filter(s => s && s.toLowerCase() !== "all");
+      renderCategoryChips();
+
+      const dlBox = document.getElementById("downloadLinksContainer");
+      dlBox.innerHTML = "";
+      if (m.links && m.links.length > 0) m.links.forEach(l => addDownloadRow(l.link, l.label));
+      else if (m.downloadUrl && m.downloadUrl !== "#") addDownloadRow(m.downloadUrl, "Download HD");
+      else addDownloadRow("", "720p");
+
+      populateEpisodesFromStr(m.episodes || "");
+      checkDuplicateTitleLive();
+      updatePosterPreview();
+      switchTab("addMovie");
+    }
+
+    function updatePosterPreview() {
+      const url = document.getElementById("fImage").value.trim();
+      const img = document.getElementById("posterPreviewImg"), ph = document.getElementById("posterPreviewPlaceholder");
+      if (url) { img.src = url; img.style.display = "block"; ph.style.display = "none"; }
+      else { img.style.display = "none"; ph.style.display = "block"; }
+    }
+
+    async function saveMovieToGitHub() {
+      const title = document.getElementById("fTitle").value.trim();
+      if (!title) { showToast("ভিডিওর নাম দিন!", true); return; }
+      const sortRaw = parseInt(document.getElementById("fSortOrder").value.trim(), 10);
+      const collectedLinks = collectDownloadLinks();
+
+      const movieObj = {
+        id: editingIndex !== null ? allMovies[editingIndex].id : Date.now(),
+        title,
+        category: selectedCategories.length > 0 ? selectedCategories.join(", ") : "ট্রেন্ডিং ভিডিও",
+        rating: document.getElementById("fRating").value.trim() || "8.0",
+        sortOrder: (!isNaN(sortRaw) && sortRaw > 0) ? sortRaw : null,
+        pinned: document.getElementById("fPinned").checked,
+        trending: document.getElementById("fTrending").checked,
+        image: document.getElementById("fImage").value.trim(),
+        ad1: document.getElementById("fAd1").value.trim(),
+        ad2: document.getElementById("fAd2").value.trim(),
+        watchUrl: document.getElementById("fWatchUrl").value.trim(),
+        links: collectedLinks,
+        downloadUrl: (collectedLinks[0] && collectedLinks[0].link) ? collectedLinks[0].link : "#",
+        badge: document.getElementById("fBadge").value.trim() || "1080p",
+        episodes: collectEpisodesData(),
+        language: document.getElementById("fLanguage").value.trim() || "বাংলা",
+        releaseDate: document.getElementById("fReleaseDate").value.trim() || "2026",
+        addedDate: document.getElementById("fAddedDate").value.trim() || getTodayIso(),
+        draft: document.getElementById("fDraft").value === "true",
+        expiredLinks: [],
+        lastLinkCheck: ""
+      };
+
+      const isEdit = editingIndex !== null;
+      const putAtLast = document.getElementById("chkUploadToLast").checked || uploadToLastMode;
+      const shouldPostTg = document.getElementById("chkAutoPostTelegram").checked && !movieObj.draft;
+      const updated = [...allMovies];
+
+      if (isEdit) updated[editingIndex] = movieObj;
+      else if (putAtLast) updated.push(movieObj);
+      else updated.unshift(movieObj);
+
+      const btn = document.getElementById("btnSaveMovie");
+      btn.disabled = true; btn.innerText = "⏳ সেভ হচ্ছে...";
+      try {
+        await ghPutJson("movies.json", updated, "movies", (isEdit ? "Edit: " : "Add: ") + title);
+        allMovies = updated;
+        await addActivityLog(isEdit ? "Edit Video" : "Add Video", title, movieObj.draft ? "Saved as Draft" : (putAtLast && !isEdit ? "Published (Last)" : "Published"));
+        renderAllViews();
+        showToast("✅ GitHub-এ সেভ হয়েছে! ৩০-৪৫ সেকেন্ড পর সাইটে দেখাবে।");
+        if (shouldPostTg) await postMovieObjToTelegram(movieObj);
+        switchTab("allMovies", "All");
+      } catch (e) {
+        showToast("সেভ ব্যর্থ: " + e.message, true);
+      }
+      btn.disabled = false; btn.innerText = isEdit ? "💾 আপডেট সেভ করুন" : "💾 পাবলিশ করুন";
+    }
+
+    // Google Sheet Import (Preserved exact SS viral Zone Sheet Mapping)
     async function importFromGoogleSheet() {
       const btn = document.getElementById("btnImportSheet");
       btn.disabled = true; btn.innerText = "⏳ ইমপোর্ট হচ্ছে...";
@@ -575,18 +1831,23 @@
             sortOrder: null,
             episodes: "",
             language: "বাংলা",
-            releaseDate: "2026"
+            releaseDate: "2026",
+            addedDate: getTodayIso(),
+            draft: false,
+            expiredLinks: [],
+            lastLinkCheck: ""
           });
         }
         imported.reverse();
 
         const existingTitles = new Set(allMovies.map(m => (m.title || "").trim().toLowerCase()));
         const onlyNewFromSheet = imported.filter(m => !existingTitles.has((m.title || "").trim().toLowerCase()));
-        const merged = [...allMovies, ...onlyNewFromSheet];
+        const merged = uploadToLastMode ? [...allMovies, ...onlyNewFromSheet] : [...allMovies, ...onlyNewFromSheet];
 
-        await pushMoviesToGitHub(merged, "Import videos from Google Sheet");
-        renderDashboardStats();
-        renderMoviesTable();
+        await ghPutJson("movies.json", merged, "movies", "Import videos from Google Sheet");
+        allMovies = merged;
+        await addActivityLog("Google Sheet Import", `${onlyNewFromSheet.length}টি নতুন ভিডিও`);
+        renderAllViews();
         showToast(`✅ মোট ${merged.length}টি ভিডিও সেভ হয়েছে! (নতুন ইমপোর্ট: ${onlyNewFromSheet.length}টি)`);
       } catch (e) {
         showToast("ইমপোর্ট ব্যর্থ: " + e.message, true);
@@ -594,329 +1855,386 @@
       btn.disabled = false; btn.innerText = "📥 Google Sheet থেকে সব ভিডিও আনো";
     }
 
-    function logoutAdmin() {
-      localStorage.removeItem("ssviral_gh_logged");
-      document.getElementById("adminShell").style.display = "none";
-      document.getElementById("loginView").style.display = "flex";
-      document.getElementById("loginPassword").value = "";
+    // Trash & Restore
+    async function moveMovieToTrash(idx) {
+      const target = allMovies[idx]; if (!target) return;
+      const kept = allMovies.filter((_, i) => i !== idx);
+      const trashed = [{ ...target, deletedAt: new Date().toLocaleString(), deletedBy: currentAdmin.name }, ...trashMovies];
+      try {
+        await Promise.all([ghPutJson("movies.json", kept, "movies", `Trash: ${target.title}`), ghPutJson("trash.json", trashed, "trash", `Trash: ${target.title}`)]);
+        allMovies = kept; trashMovies = trashed;
+        await addActivityLog("Move to Trash", target.title);
+        renderAllViews(); showToast("🗑️ ট্র্যাশে পাঠানো হয়েছে (পুনরুদ্ধারযোগ্য)!");
+      } catch (e) { showToast(e.message, true); }
+    }
+    function renderTrash() {
+      const box = document.getElementById("trashListBox");
+      if (!trashMovies.length) { box.innerHTML = "<p style='color:var(--muted);'>ট্র্যাশ খালি।</p>"; return; }
+      box.innerHTML = trashMovies.map((m, i) => `
+        <div style="display:flex; justify-content:space-between; align-items:center; padding:10px; border-bottom:1px solid var(--border-soft); gap:10px; flex-wrap:wrap;">
+          <div><strong>🎬 ${escapeHtml(m.title)}</strong><div style="font-size:12px; color:var(--muted);">ডিলিট করেছেন: ${escapeHtml(m.deletedBy || "Admin")} · ${escapeHtml(m.deletedAt || "")}</div></div>
+          <div style="display:flex; gap:6px;">
+            <button class="btn btn-sm btn-success" onclick="restoreFromTrash(${i})">♻️ Restore</button>
+            <button class="btn btn-sm btn-danger" onclick="deleteForeverFromTrash(${i})">✕ চিরতরে ডিলিট</button>
+          </div>
+        </div>`).join("");
+    }
+    async function restoreFromTrash(i) {
+      const m = trashMovies[i]; if (!m) return;
+      const clean = { ...m }; delete clean.deletedAt; delete clean.deletedBy;
+      const newMovies = [clean, ...allMovies], newTrash = trashMovies.filter((_, idx) => idx !== i);
+      await Promise.all([ghPutJson("movies.json", newMovies, "movies", `Restore: ${m.title}`), ghPutJson("trash.json", newTrash, "trash", `Restore: ${m.title}`)]);
+      allMovies = newMovies; trashMovies = newTrash;
+      await addActivityLog("Restore Video", m.title);
+      renderAllViews(); showToast("♻️ ভিডিও পুনরুদ্ধার হয়েছে!");
+    }
+    async function deleteForeverFromTrash(i) {
+      const m = trashMovies[i]; if (!m) return;
+      const newTrash = trashMovies.filter((_, idx) => idx !== i);
+      await ghPutJson("trash.json", newTrash, "trash", `Permanent Delete: ${m.title}`);
+      trashMovies = newTrash;
+      await addActivityLog("Permanent Delete", m.title);
+      renderAllViews(); showToast("চিরতরে মুছে ফেলা হয়েছে।");
+    }
+    async function emptyTrash() {
+      if (!trashMovies.length) return;
+      await ghPutJson("trash.json", [], "trash", "Empty trash");
+      trashMovies = []; await addActivityLog("Empty Trash", "All items"); renderAllViews(); showToast("🧹 ট্র্যাশ খালি করা হয়েছে!");
     }
 
-    function switchTab(tab, filterCat = null) {
-      document.getElementById("tabDashboard").style.display = tab === "dashboard" ? "block" : "none";
-      document.getElementById("tabAllMovies").style.display = tab === "allMovies" ? "block" : "none";
-      document.getElementById("tabEditor").style.display = tab === "addMovie" ? "block" : "none";
+    // Activity Logs
+    function renderLogs() {
+      const box = document.getElementById("logsListBox");
+      if (!activityLogs.length) { box.innerHTML = "<p style='color:var(--muted);'>এখনো কোনো লগ নেই।</p>"; return; }
+      box.innerHTML = activityLogs.map(l => `
+        <div style="display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid var(--border-soft); gap:8px; flex-wrap:wrap; font-size:13px;">
+          <div><span class="badge badge-purple">${escapeHtml(l.admin)}</span> <b>${escapeHtml(l.action)}</b> — ${escapeHtml(l.target)} <span style="color:var(--muted);">${escapeHtml(l.details||"")}</span></div>
+          <span style="font-size:11.5px; color:var(--muted);">${escapeHtml(l.time)}</span>
+        </div>`).join("");
+    }
+    async function clearActivityLogs() {
+      await ghPutJson("admin_logs.json", [], "logs", "Clear logs");
+      activityLogs = []; renderLogs(); showToast("লগ পরিষ্কার হয়েছে!");
+    }
 
-      document.querySelectorAll(".wp-menu-item").forEach(el => el.classList.remove("active"));
-      if (filterCat === "Trending") document.querySelector('[data-tab="trendingOnly"]').classList.add("active");
-      else if (filterCat === "Pinned") document.querySelector('[data-tab="pinnedOnly"]').classList.add("active");
-      else {
-        const el = document.querySelector(`[data-tab="${tab}"]`);
-        if (el) el.classList.add("active");
-      }
+    // AdminPatch Engine
+    function applyAdminPatches() {
+      document.querySelectorAll("[data-adminpatch],[data-adminpatch-html],[data-adminpatch-js]").forEach(el => el.remove());
+      if (!Array.isArray(adminPatches)) return;
 
-      if (filterCat) {
-        currentFilter = filterCat;
-        document.querySelectorAll(".filter-tab").forEach(t => t.classList.toggle("active", t.innerText.trim() === filterCat));
-        renderMoviesTable();
-      }
-      document.getElementById("wpSidebar").classList.remove("open");
+      adminPatches.forEach(p => {
+        if (!p || p.enabled === false) return;
+
+        if (p.css && p.css.trim()) {
+          const st = document.createElement("style");
+          st.setAttribute("data-adminpatch", p.id || "");
+          st.textContent = p.css;
+          document.head.appendChild(st);
+        }
+
+        if (p.html && p.html.trim()) {
+          const target = (p.targetSelector && document.querySelector(p.targetSelector)) || document.getElementById("tabDashboard") || document.body;
+          if (target) {
+            const wrap = document.createElement("div");
+            wrap.setAttribute("data-adminpatch-html", p.id || "");
+            wrap.innerHTML = p.html;
+            target.appendChild(wrap);
+          }
+        }
+
+        if (p.js && p.js.trim()) {
+          try {
+            const sc = document.createElement("script");
+            sc.setAttribute("data-adminpatch-js", p.id || "");
+            sc.textContent = p.js;
+            document.body.appendChild(sc);
+          } catch (err) {
+            console.error("AdminPatch JS Error (" + (p.name || "") + "):", err);
+          }
+        }
+      });
+    }
+
+    function resetAdminPatchEditor() {
+      editingAdminPatchIndex = null;
+      document.getElementById("adminPatchName").value = "";
+      document.getElementById("adminPatchEnabled").value = "true";
+      document.getElementById("adminPatchTarget").value = "";
+      document.getElementById("adminPatchCss").value = "";
+      document.getElementById("adminPatchHtml").value = "";
+      document.getElementById("adminPatchJs").value = "";
+      document.getElementById("btnSaveAdminPatch").innerText = "💾 AdminPatch সেভ ও এডমিনে যোগ করুন";
+    }
+
+    function editAdminPatch(idx) {
+      const p = adminPatches[idx]; if (!p) return;
+      editingAdminPatchIndex = idx;
+      document.getElementById("adminPatchName").value = p.name || "";
+      document.getElementById("adminPatchEnabled").value = p.enabled !== false ? "true" : "false";
+      document.getElementById("adminPatchTarget").value = p.targetSelector || "";
+      document.getElementById("adminPatchCss").value = p.css || "";
+      document.getElementById("adminPatchHtml").value = p.html || "";
+      document.getElementById("adminPatchJs").value = p.js || "";
+      document.getElementById("btnSaveAdminPatch").innerText = "💾 আপডেট সেভ করুন";
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
-    function isTrendingItem(m) {
-      return !!m.trending || !!m.pinned || (m.category || "").indexOf("ট্রেন্ডিং") !== -1 || (m.category || "").toLowerCase().indexOf("trending") !== -1;
+    async function saveAdminPatch() {
+      const name = document.getElementById("adminPatchName").value.trim();
+      if (!name) return showToast("অ্যাডমিন আপডেটের নাম দিন!", true);
+      const css = document.getElementById("adminPatchCss").value.trim();
+      const html = document.getElementById("adminPatchHtml").value.trim();
+      const js = document.getElementById("adminPatchJs").value.trim();
+      if (!css && !html && !js) return showToast("CSS, HTML বা JS অন্তত একটি কোড দিন!", true);
+
+      const patchObj = {
+        id: editingAdminPatchIndex !== null ? adminPatches[editingAdminPatchIndex].id : Date.now(),
+        name,
+        enabled: document.getElementById("adminPatchEnabled").value === "true",
+        targetSelector: document.getElementById("adminPatchTarget").value.trim(),
+        css, html, js,
+        updatedAt: new Date().toLocaleString()
+      };
+
+      const updated = [...adminPatches];
+      if (editingAdminPatchIndex !== null) updated[editingAdminPatchIndex] = patchObj;
+      else updated.unshift(patchObj);
+
+      const btn = document.getElementById("btnSaveAdminPatch"); btn.disabled = true; btn.innerText = "⏳ সেভ হচ্ছে...";
+      try {
+        await ghPutJson("admin_patches.json", updated, "adminPatches", `AdminPatch: ${name}`);
+        adminPatches = updated;
+        await addActivityLog("AdminPatch Engine", name, patchObj.enabled ? "Active" : "Disabled");
+        resetAdminPatchEditor();
+        renderAllViews();
+        applyAdminPatches();
+        showToast("✅ AdminPatch সেভ হয়ে সাথে সাথে এডমিন প্যানেলে যুক্ত হয়েছে!");
+      } catch (e) { showToast("সেভ ব্যর্থ: " + e.message, true); }
+      btn.disabled = false; btn.innerText = "💾 AdminPatch সেভ ও এডমিনে যোগ করুন";
     }
 
-    function renderDashboardStats() {
-      document.getElementById("statTotal").innerText = allMovies.length;
-      document.getElementById("statLinks").innerText = allMovies.filter(m => (m.links && m.links.length > 0) || (m.downloadUrl && m.downloadUrl !== "#") || m.episodes).length;
-      document.getElementById("statTrending").innerText = allMovies.filter(isTrendingItem).length;
-      document.getElementById("statPinned").innerText = allMovies.filter(m => !!m.pinned).length;
+    async function toggleAdminPatchStatus(idx) {
+      const updated = [...adminPatches];
+      updated[idx] = { ...updated[idx], enabled: updated[idx].enabled === false };
+      await ghPutJson("admin_patches.json", updated, "adminPatches", `Toggle AdminPatch: ${updated[idx].name}`);
+      adminPatches = updated;
+      renderAllViews();
+      applyAdminPatches();
+      showToast(updated[idx].enabled ? "✅ চালু করা হয়েছে!" : "⛔ বন্ধ করা হয়েছে।");
+    }
 
-      const top5 = allMovies.slice(0, 5);
-      document.getElementById("recentFiveList").innerHTML = top5.length === 0 ? "<p>কোনো ভিডিও নেই। উপরে 'Google Sheet থেকে সব ভিডিও আনো' চাপুন অথবা নতুন ভিডিও যোগ করুন।</p>" : top5.map((m, idx) => `
-        <div style="display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-bottom:1px solid #eee; gap:10px;">
-          <div><strong>${escapeHtml(m.title)}</strong><div style="font-size:12px; color:#646970;">${escapeHtml(m.category)} ${m.pinned ? "• 📌 PINNED" : ""} ${m.sortOrder ? "• #" + m.sortOrder : ""}</div></div>
-          <button class="wp-btn wp-btn-sm wp-btn-secondary" onclick="openEditMovie(${idx})">✏️ এডিট</button>
+    async function deleteAdminPatch(idx) {
+      const name = adminPatches[idx]?.name || "";
+      const updated = adminPatches.filter((_, i) => i !== idx);
+      await ghPutJson("admin_patches.json", updated, "adminPatches", `Delete AdminPatch: ${name}`);
+      adminPatches = updated;
+      await addActivityLog("Delete AdminPatch", name);
+      renderAllViews();
+      applyAdminPatches();
+      showToast("🗑️ AdminPatch মুছে ফেলা হয়েছে।");
+    }
+
+    function renderAdminPatchesList() {
+      const box = document.getElementById("adminPatchesListBox");
+      if (!box) return;
+      if (!adminPatches.length) {
+        box.innerHTML = "<p style='color:var(--muted);'>এখনো কোনো AdminPatch কোড যোগ করা হয়নি।</p>";
+        return;
+      }
+      box.innerHTML = adminPatches.map((p, idx) => `
+        <div class="patch-card ${p.enabled === false ? 'disabled' : ''}">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <div>
+              <strong>🛠️ ${escapeHtml(p.name)}</strong>
+              <span class="badge ${p.enabled !== false ? 'badge-ok' : 'badge-draft'}" style="margin-left:6px;">${p.enabled !== false ? '✅ Active' : '⛔ OFF'}</span>
+              ${p.css ? '<span class="badge badge-purple" style="margin-left:4px;">CSS</span>' : ''}
+              ${p.html ? '<span class="badge badge-warn" style="margin-left:4px;">HTML</span>' : ''}
+              ${p.js ? '<span class="badge" style="margin-left:4px;">JS</span>' : ''}
+              <div style="font-size:11.5px; color:var(--muted); margin-top:3px;">আপডেট: ${escapeHtml(p.updatedAt || "")}</div>
+            </div>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <button class="btn btn-sm btn-secondary" onclick="toggleAdminPatchStatus(${idx})">${p.enabled !== false ? '⏸️ বন্ধ' : '▶️ চালু'}</button>
+              <button class="btn btn-sm" onclick="editAdminPatch(${idx})">✏️ এডিট</button>
+              <button class="btn btn-sm btn-danger" onclick="deleteAdminPatch(${idx})">🗑️</button>
+            </div>
+          </div>
         </div>
       `).join("");
     }
 
-    function setTableFilter(cat, el) {
-      currentFilter = cat;
-      document.querySelectorAll(".filter-tab").forEach(t => t.classList.remove("active"));
-      if (el) el.classList.add("active");
-      renderMoviesTable();
+    // Ad Manager
+    function renderAdsForm() {
+      document.getElementById("adEnabled").value = adsConfig.adsEnabled !== false ? "true" : "false";
+      document.getElementById("adUnlockSec").value = adsConfig.unlockWaitSec ?? 5;
+      document.getElementById("adPreRollSec").value = adsConfig.preRollSec ?? 5;
+      document.getElementById("adEntryUrl").value = adsConfig.entryAdUrl || "";
+      document.getElementById("adNonSheet1").value = adsConfig.nonSheetAd1 || "";
+      document.getElementById("adNonSheet2").value = adsConfig.nonSheetAd2 || "";
+      document.getElementById("adBackup1").value = adsConfig.backupAd1 || "";
+      document.getElementById("adBackup2").value = adsConfig.backupAd2 || "";
+      document.getElementById("adMonetagMain").value = adsConfig.monetagMain || "";
+      document.getElementById("adMonetagB1").value = adsConfig.monetagBackup1 || "";
+      document.getElementById("adMonetagB2").value = adsConfig.monetagBackup2 || "";
     }
-
-    function renderMoviesTable() {
-      const tbody = document.getElementById("moviesTableBody");
-      const q = document.getElementById("adminSearchInput").value.trim().toLowerCase();
-      const rows = allMovies.map((m, idx) => ({ m, idx })).filter(({ m }) => {
-        if (q && !m.title.toLowerCase().includes(q) && !(m.category || "").toLowerCase().includes(q)) return false;
-        if (currentFilter === "All") return true;
-        if (currentFilter === "Pinned") return !!m.pinned;
-        if (currentFilter === "Trending") return isTrendingItem(m);
-        return (m.category || "").toLowerCase().indexOf(currentFilter.toLowerCase()) !== -1;
-      });
-
-      if (rows.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="6" style="text-align:center; padding:25px;">কোনো ভিডিও পাওয়া যায়নি!</td></tr>`;
-        return;
-      }
-
-      tbody.innerHTML = rows.map(({ m, idx }) => {
-        const hasLink = (m.links && m.links.length > 0) || (m.downloadUrl && m.downloadUrl !== "#") || m.episodes;
-        return `
-        <tr>
-          <td><img class="thumb-img" src="${escapeHtml(m.image)}" onerror="this.style.display='none'"></td>
-          <td><strong>${escapeHtml(m.title)}</strong><br><span style="font-size:11.5px; color:#646970;">⭐ ${escapeHtml(m.rating || "8.0")} · ${escapeHtml(m.badge || "HD")} ${m.pinned ? '<span class="badge badge-pin">📌 PINNED</span>' : ''}</span></td>
-          <td><span class="badge">${escapeHtml(m.category)}</span></td>
-          <td>${m.sortOrder ? `<span class="badge badge-ok">#${m.sortOrder}</span>` : "—"}</td>
-          <td>${hasLink ? '<span class="badge badge-ok">✔ যুক্ত আছে</span>' : '<span class="badge badge-warn">নেই</span>'}</td>
-          <td>
-            <div style="display:flex; gap:6px;">
-              <button class="wp-btn wp-btn-sm wp-btn-secondary" onclick="openEditMovie(${idx})">✏️</button>
-              <button class="wp-btn wp-btn-sm wp-btn-danger" id="delBtn_${idx}" onclick="deleteMovieRow(${idx})">🗑️</button>
-            </div>
-          </td>
-        </tr>
-      `;
-      }).join("");
-    }
-
-    function renderCategoryChips() {
-      document.getElementById("selectedCatChips").innerHTML = selectedCategories.map((c, idx) =>
-        `<div class="cat-chip">${escapeHtml(c)} <span onclick="removeCategoryChip(${idx})">✕</span></div>`
-      ).join("");
-    }
-    function addCategoryName(cat) {
-      const clean = String(cat || "").trim();
-      if (!clean || clean.toLowerCase() === "all") return;
-      if (!selectedCategories.some(x => x.toLowerCase() === clean.toLowerCase())) {
-        selectedCategories.push(clean);
-        renderCategoryChips();
-      }
-    }
-    function addSelectedCategory() { addCategoryName(document.getElementById("catSelectDropdown").value); }
-    function addCustomCategory() { const inp = document.getElementById("customCatInput"); addCategoryName(inp.value); inp.value = ""; }
-    function removeCategoryChip(idx) { selectedCategories.splice(idx, 1); renderCategoryChips(); }
-
-    function addDownloadRow(url = "", label = "") {
-      const container = document.getElementById("downloadLinksContainer");
-      const row = document.createElement("div");
-      row.className = "builder-row dl-row";
-      row.innerHTML = `
-        <input type="text" class="wp-input dl-url" style="flex:2; min-width:160px;" placeholder="ডাউনলোড লিংক দিন..." value="${escapeHtml(url)}">
-        <input type="text" class="wp-input dl-label" style="flex:1; min-width:110px;" placeholder="কোয়ালিটি নাম (যেমন: 480p / 720p / 1080p)" value="${escapeHtml(label)}">
-        <button type="button" class="wp-btn wp-btn-sm wp-btn-danger" onclick="this.parentElement.remove()">✕</button>
-      `;
-      container.appendChild(row);
-    }
-
-    function collectDownloadLinks() {
-      const list = [];
-      document.querySelectorAll("#downloadLinksContainer .dl-row").forEach(r => {
-        const link = r.querySelector(".dl-url").value.trim();
-        const label = r.querySelector(".dl-label").value.trim() || "Download HD";
-        if (link) list.push({ link, label });
-      });
-      return list;
-    }
-
-    function addEpisodeBlock(epName = "", qualities = []) {
-      episodeCounter++;
-      const epId = "epBlock_" + episodeCounter;
-      const container = document.getElementById("episodesBuilderContainer");
-      const currentNum = container.querySelectorAll(".episode-card").length + 1;
-      const card = document.createElement("div");
-      card.className = "episode-card";
-      card.id = epId;
-      card.innerHTML = `
-        <div class="episode-card-head">
-          <input type="text" class="wp-input ep-name" style="font-weight:700; max-width:220px;" value="${escapeHtml(epName || `Part ${currentNum}`)}" placeholder="Part 1">
-          <div style="display:flex; gap:6px;">
-            <button type="button" class="wp-btn wp-btn-sm wp-btn-secondary" onclick="addQualityToEpisode('${epId}')">+ কোয়ালিটি</button>
-            <button type="button" class="wp-btn wp-btn-sm wp-btn-danger" onclick="this.closest('.episode-card').remove()">✕</button>
-          </div>
-        </div>
-        <div class="ep-qualities-list"></div>
-      `;
-      container.appendChild(card);
-      if (qualities && qualities.length > 0) qualities.forEach(q => addQualityToEpisode(epId, q.url, q.label));
-      else addQualityToEpisode(epId, "", "480p");
-    }
-
-    function addQualityToEpisode(epId, url = "", label = "") {
-      const list = document.querySelector(`#${epId} .ep-qualities-list`);
-      if (!list) return;
-      const row = document.createElement("div");
-      row.className = "builder-row ep-q-row";
-      row.innerHTML = `
-        <input type="text" class="wp-input ep-q-url" style="flex:2; min-width:150px;" placeholder="ডাউনলোড লিংক..." value="${escapeHtml(url)}">
-        <input type="text" class="wp-input ep-q-label" style="flex:1; min-width:95px;" placeholder="কোয়ালিটি (যেমন: 720p)" value="${escapeHtml(label)}">
-        <button type="button" class="wp-btn wp-btn-sm wp-btn-danger" onclick="this.parentElement.remove()">✕</button>
-      `;
-      list.appendChild(row);
-    }
-
-    function collectEpisodesData() {
-      const eps = [];
-      document.querySelectorAll("#episodesBuilderContainer .episode-card").forEach((card, idx) => {
-        const epName = card.querySelector(".ep-name").value.trim() || `Part ${idx + 1}`;
-        const qList = [];
-        card.querySelectorAll(".ep-q-row").forEach(qr => {
-          const u = qr.querySelector(".ep-q-url").value.trim();
-          const l = qr.querySelector(".ep-q-label").value.trim() || "HD";
-          if (u) qList.push(`${u}|${l}`);
-        });
-        if (qList.length > 0) eps.push(`${epName}::${qList.join(";;")}`);
-      });
-      return eps.join(" || ");
-    }
-
-    function populateEpisodesFromStr(raw) {
-      const container = document.getElementById("episodesBuilderContainer");
-      container.innerHTML = "";
-      if (!raw) return;
-      if (raw.includes("::")) {
-        raw.split(" || ").forEach(epStr => {
-          const [epName, qRaw] = epStr.split("::");
-          const qs = (qRaw || "").split(";;").map(q => {
-            const p = q.split("|");
-            return { url: (p[0] || "").trim(), label: (p[1] || "HD").trim() };
-          }).filter(x => x.url);
-          if (qs.length > 0) addEpisodeBlock(epName.trim(), qs);
-        });
-      }
-    }
-
-    function openAddNewMovie() {
-      editingIndex = null;
-      document.getElementById("editorPageTitle").innerText = "➕ নতুন ভিডিও যোগ করুন";
-      document.getElementById("btnSaveMovie").innerText = "💾 পাবলিশ করুন";
-      ["fTitle","fReleaseDate","fRating","fSortOrder","fImage","fAd1","fAd2","customCatInput"].forEach(id => document.getElementById(id).value = "");
-      document.getElementById("fLanguage").value = "বাংলা";
-      document.getElementById("fRating").value = "8.0";
-      document.getElementById("fBadge").value = "1080p";
-      document.getElementById("fPinned").checked = false;
-      document.getElementById("fTrending").checked = false;
-      selectedCategories = [];
-      renderCategoryChips();
-      document.getElementById("downloadLinksContainer").innerHTML = "";
-      addDownloadRow("", "480p");
-      addDownloadRow("", "720p");
-      addDownloadRow("", "1080p");
-      document.getElementById("episodesBuilderContainer").innerHTML = "";
-      updatePosterPreview();
-      switchTab("addMovie");
-    }
-
-    function openEditMovie(idx) {
-      const m = allMovies[idx];
-      if (!m) return;
-      editingIndex = idx;
-      document.getElementById("editorPageTitle").innerText = "✏️ ভিডিও এডিট করুন";
-      document.getElementById("btnSaveMovie").innerText = "💾 আপডেট সেভ করুন";
-      document.getElementById("fTitle").value = m.title || "";
-      document.getElementById("fLanguage").value = m.language || "বাংলা";
-      document.getElementById("fReleaseDate").value = m.releaseDate || "";
-      document.getElementById("fRating").value = String(m.rating || "8.0").replace(/⭐/g, "").trim();
-      document.getElementById("fSortOrder").value = m.sortOrder || "";
-      document.getElementById("fImage").value = m.image || "";
-      document.getElementById("fAd1").value = m.ad1 || "";
-      document.getElementById("fAd2").value = m.ad2 || "";
-      document.getElementById("fBadge").value = m.badge || "1080p";
-      document.getElementById("fPinned").checked = !!m.pinned;
-      document.getElementById("fTrending").checked = !!m.trending;
-
-      selectedCategories = (m.category || "").split(",").map(s => s.trim()).filter(s => s && s.toLowerCase() !== "all");
-      renderCategoryChips();
-
-      const dlBox = document.getElementById("downloadLinksContainer");
-      dlBox.innerHTML = "";
-      if (m.links && m.links.length > 0) m.links.forEach(l => addDownloadRow(l.link, l.label));
-      else if (m.downloadUrl && m.downloadUrl !== "#") addDownloadRow(m.downloadUrl, "Download HD");
-      else addDownloadRow("", "720p");
-
-      populateEpisodesFromStr(m.episodes || "");
-      updatePosterPreview();
-      switchTab("addMovie");
-    }
-
-    function updatePosterPreview() {
-      const url = document.getElementById("fImage").value.trim();
-      const img = document.getElementById("posterPreviewImg"), ph = document.getElementById("posterPreviewPlaceholder");
-      if (url) { img.src = url; img.style.display = "block"; ph.style.display = "none"; }
-      else { img.style.display = "none"; ph.style.display = "block"; }
-    }
-
-    async function saveMovieToGitHub() {
-      const title = document.getElementById("fTitle").value.trim();
-      if (!title) { showToast("ভিডিওর নাম দিন!", true); return; }
-      const sortRaw = parseInt(document.getElementById("fSortOrder").value.trim(), 10);
-      const collectedLinks = collectDownloadLinks();
-
-      const movieObj = {
-        id: editingIndex !== null ? allMovies[editingIndex].id : Date.now(),
-        title,
-        category: selectedCategories.length > 0 ? selectedCategories.join(", ") : "ট্রেন্ডিং ভিডিও",
-        rating: document.getElementById("fRating").value.trim() || "8.0",
-        sortOrder: (!isNaN(sortRaw) && sortRaw > 0) ? sortRaw : null,
-        pinned: document.getElementById("fPinned").checked,
-        trending: document.getElementById("fTrending").checked,
-        image: document.getElementById("fImage").value.trim(),
-        ad1: document.getElementById("fAd1").value.trim(),
-        ad2: document.getElementById("fAd2").value.trim(),
-        links: collectedLinks,
-        downloadUrl: (collectedLinks[0] && collectedLinks[0].link) ? collectedLinks[0].link : "#",
-        badge: document.getElementById("fBadge").value.trim() || "1080p",
-        episodes: collectEpisodesData(),
-        language: document.getElementById("fLanguage").value.trim() || "বাংলা",
-        releaseDate: document.getElementById("fReleaseDate").value.trim() || "2026"
+    async function saveAdsConfig() {
+      const cfg = {
+        adsEnabled: document.getElementById("adEnabled").value === "true",
+        unlockWaitSec: Number(document.getElementById("adUnlockSec").value) || 5,
+        preRollSec: Number(document.getElementById("adPreRollSec").value) || 0,
+        entryAdUrl: document.getElementById("adEntryUrl").value.trim(),
+        nonSheetAd1: document.getElementById("adNonSheet1").value.trim(),
+        nonSheetAd2: document.getElementById("adNonSheet2").value.trim(),
+        backupAd1: document.getElementById("adBackup1").value.trim(),
+        backupAd2: document.getElementById("adBackup2").value.trim(),
+        monetagMain: document.getElementById("adMonetagMain").value.trim(),
+        monetagBackup1: document.getElementById("adMonetagB1").value.trim(),
+        monetagBackup2: document.getElementById("adMonetagB2").value.trim()
       };
-
-      const updated = [...allMovies];
-      if (editingIndex !== null) updated[editingIndex] = movieObj;
-      else updated.unshift(movieObj);
-
-      const btn = document.getElementById("btnSaveMovie");
-      btn.disabled = true; btn.innerText = "⏳ সেভ হচ্ছে...";
-      try {
-        await pushMoviesToGitHub(updated, (editingIndex !== null ? "Edit: " : "Add: ") + title);
-        renderDashboardStats();
-        renderMoviesTable();
-        showToast("✅ GitHub-এ সেভ হয়েছে! ৩০-৪৫ সেকেন্ড পর সাইটে দেখাবে।");
-        switchTab("allMovies", "All");
-      } catch (e) {
-        showToast("সেভ ব্যর্থ: " + e.message, true);
-      }
-      btn.disabled = false; btn.innerText = editingIndex !== null ? "💾 আপডেট সেভ করুন" : "💾 পাবলিশ করুন";
+      await ghPutJson("ads.json", cfg, "ads", "Update ads config");
+      adsConfig = cfg;
+      await addActivityLog("Update Ads", "ads.json", cfg.adsEnabled ? `ON (${cfg.unlockWaitSec}s)` : "Ads OFF");
+      showToast("✅ ads.json সেভ হয়েছে!");
     }
 
-    async function deleteMovieRow(idx) {
-      if (pendingDeleteIndex !== idx) {
-        pendingDeleteIndex = idx;
-        const btn = document.getElementById("delBtn_" + idx);
-        if (btn) btn.innerText = "নিশ্চিত?";
-        showToast("ডিলিট করতে আরেকবার ক্লিক করুন", true);
-        setTimeout(() => { if (pendingDeleteIndex === idx) { pendingDeleteIndex = null; renderMoviesTable(); } }, 4000);
-        return;
+    // Telegram Auto Poster
+    function saveTelegramSettings() {
+      tgCfg = {
+        token: document.getElementById("cfgTgToken").value.trim(),
+        channel: document.getElementById("cfgTgChannel").value.trim(),
+        siteUrl: document.getElementById("cfgSiteUrl").value.trim()
+      };
+      localStorage.setItem("ssviral_tg_cfg", JSON.stringify(tgCfg));
+      showToast("✅ টেলিগ্রাম চ্যানেল সেটিংস সেভ হয়েছে!");
+    }
+
+    async function postMovieObjToTelegram(m) {
+      if (!m) return false;
+      if (!tgCfg.token || !tgCfg.channel) {
+        showToast("আগে সেটিংস থেকে Telegram Bot Token ও Channel সেভ করুন!", true);
+        switchTab("settings");
+        return false;
       }
-      pendingDeleteIndex = null;
-      const updated = allMovies.filter((_, i) => i !== idx);
+      const chatId = tgCfg.channel.trim().replace(/^https?:\/\/(t\.me|telegram\.me)\//i, "@");
+      const baseSite = (tgCfg.siteUrl || window.location.origin).replace(/\/+$/, "");
+      const movieUrl = m.id ? `${baseSite}/?id=${m.id}` : `${baseSite}/`;
+      const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+      const caption = (
+        `🔥 <b>New Video Added!</b>\n\n` +
+        `🎬 <b>Title:</b> ${esc(m.title)}\n` +
+        `⭐ <b>Rating:</b> ${esc(m.rating || "8.0")}\n` +
+        `🏷️ <b>Quality:</b> ${esc(m.badge || "1080p")}\n` +
+        `📂 <b>Category:</b> ${esc(m.category || "ট্রেন্ডিং ভিডিও")}\n` +
+        `🗣️ <b>Language:</b> ${esc(m.language || "বাংলা")}\n` +
+        `📅 <b>Release:</b> ${esc(m.releaseDate || "2026")}\n\n` +
+        `🔗 <b>Watch &amp; Download Now:</b>\n${movieUrl}`
+      ).slice(0, 1000);
+
+      showToast(`📢 "${m.title}" টেলিগ্রামে পোস্ট হচ্ছে...`);
       try {
-        showToast("🗑️ ডিলিট হচ্ছে...");
-        await pushMoviesToGitHub(updated, "Delete video");
-        renderDashboardStats();
-        renderMoviesTable();
-        showToast("✅ ডিলিট হয়েছে!");
+        let data;
+        if (m.image && /^https?:\/\//i.test(m.image)) {
+          data = await (await fetch(`https://api.telegram.org/bot${tgCfg.token}/sendPhoto`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ chat_id: chatId, photo: m.image, caption, parse_mode: "HTML" })
+          })).json();
+          if (!data.ok) {
+            data = await (await fetch(`https://api.telegram.org/bot${tgCfg.token}/sendMessage`, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ chat_id: chatId, text: caption, parse_mode: "HTML" })
+            })).json();
+          }
+        } else {
+          data = await (await fetch(`https://api.telegram.org/bot${tgCfg.token}/sendMessage`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ chat_id: chatId, text: caption, parse_mode: "HTML" })
+          })).json();
+        }
+        if (data.ok) {
+          await addActivityLog("Telegram Post", m.title, chatId);
+          showToast(`✅ "${m.title}" টেলিগ্রাম চ্যানেলে পোস্ট হয়েছে!`);
+          return true;
+        }
+        showToast(`⚠️ টেলিগ্রাম এরর: ${data.description || "পোস্ট ব্যর্থ"}`, true);
+        return false;
       } catch (e) {
-        showToast("ডিলিট ব্যর্থ: " + e.message, true);
+        showToast(`⚠️ নেটওয়ার্ক এরর: ${e.message}`, true);
+        return false;
       }
     }
 
-    function escapeHtml(str) { return String(str || "").replace(/[&<>"']/g, s => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[s])); }
+    async function postEditorMovieToTelegram() {
+      const title = document.getElementById("fTitle").value.trim();
+      if (!title) return showToast("আগে ভিডিওর নাম দিন!", true);
+      const id = editingIndex !== null ? allMovies[editingIndex].id : "";
+      await postMovieObjToTelegram({
+        id,
+        title,
+        rating: document.getElementById("fRating").value.trim() || "8.0",
+        badge: document.getElementById("fBadge").value.trim() || "1080p",
+        category: selectedCategories.join(", ") || "ট্রেন্ডিং ভিডিও",
+        language: document.getElementById("fLanguage").value.trim() || "বাংলা",
+        releaseDate: document.getElementById("fReleaseDate").value.trim() || "2026",
+        image: document.getElementById("fImage").value.trim()
+      });
+    }
+
+    // Settings, Multi-Admin & Backup
+    function renderSettingsView() {
+      document.getElementById("cfgTgToken").value = tgCfg.token || "";
+      document.getElementById("cfgTgChannel").value = tgCfg.channel || "";
+      document.getElementById("cfgSiteUrl").value = tgCfg.siteUrl || "";
+      document.getElementById("cfgGmail").value = apiCfg.gmail || DEFAULT_GMAIL;
+      document.getElementById("cfgGasUrl").value = apiCfg.gasUrl || "";
+      document.getElementById("adminsListBox").innerHTML = teamAdmins.length
+        ? teamAdmins.map((a, i) => `<div style="display:flex; justify-content:space-between; padding:7px 0; border-bottom:1px solid var(--border-soft); font-size:13px;"><span>👤 <b>${escapeHtml(a.name)}</b> (${escapeHtml(a.role)})</span><button class="btn btn-sm btn-danger" onclick="removeTeamAdmin(${i})">✕</button></div>`).join("")
+        : "<p style='color:var(--muted); font-size:12.5px;'>কোনো অতিরিক্ত অ্যাডমিন যোগ করা হয়নি।</p>";
+    }
+    function saveApiSettings() {
+      apiCfg = {
+        gmail: document.getElementById("cfgGmail").value.trim() || DEFAULT_GMAIL,
+        gasUrl: document.getElementById("cfgGasUrl").value.trim()
+      };
+      localStorage.setItem("ssviral_api_cfg", JSON.stringify(apiCfg));
+      showToast("✅ সেটিংস সেভ হয়েছে!");
+    }
+    async function addNewAdminAccount() {
+      const name = document.getElementById("newAdmName").value.trim(), password = document.getElementById("newAdmPass").value, role = document.getElementById("newAdmRole").value;
+      if (!name || !password) return showToast("নাম ও পাসওয়ার্ড দিন!", true);
+      teamAdmins.push({ name, password, role });
+      await ghPutJson("admins.json", teamAdmins, "admins", `Add admin: ${name}`);
+      await addActivityLog("Add Admin", name, role);
+      document.getElementById("newAdmName").value = ""; document.getElementById("newAdmPass").value = "";
+      renderSettingsView(); showToast("✅ নতুন অ্যাডমিন যুক্ত হয়েছে!");
+    }
+    async function removeTeamAdmin(i) {
+      const rem = teamAdmins[i];
+      teamAdmins = teamAdmins.filter((_, idx) => idx !== i);
+      await ghPutJson("admins.json", teamAdmins, "admins", `Remove admin: ${rem?.name || ""}`);
+      renderSettingsView(); showToast("অ্যাডমিন সরানো হয়েছে।");
+    }
+
+    function downloadFullBackup() {
+      const blob = new Blob([JSON.stringify({ exportedAt: new Date().toISOString(), movies: allMovies, trash: trashMovies, ads: adsConfig, adminPatches: adminPatches, logs: activityLogs }, null, 2)], { type: "application/json" });
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `ssviral-backup-${getTodayIso()}.json`; a.click();
+      showToast("⬇️ ব্যাকআপ ডাউনলোড হয়েছে!");
+    }
+    async function restoreFromBackupFile(e) {
+      const file = e.target.files[0]; if (!file) return;
+      try {
+        const parsed = JSON.parse(await file.text());
+        const list = Array.isArray(parsed) ? parsed : (Array.isArray(parsed.movies) ? parsed.movies : null);
+        if (!list) throw new Error("সঠিক ব্যাকআপ ফাইল নয়!");
+        await ghPutJson("movies.json", list, "movies", "Restore movies from backup");
+        allMovies = list;
+        await addActivityLog("Restore Backup", `${list.length}টি ভিডিও`);
+        renderAllViews(); showToast(`✅ ${list.length}টি ভিডিও Restore সম্পন্ন!`);
+      } catch (err) { showToast(err.message, true); }
+      e.target.value = "";
+    }
   </script>
 </body>
-</html>
+  </html>
