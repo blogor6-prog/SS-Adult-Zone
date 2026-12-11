@@ -1,0 +1,13 @@
+{
+  "adsEnabled": true,
+  "unlockWaitSec": 5,
+  "preRollSec": 5,
+  "entryAdUrl": "https://directyp.org/4/4efb0f438c711d6932662cc00c8e4d56",
+  "nonSheetAd1": "https://auctionr.org/4/e9e9b60e5e7becc2eb6a19c8f120cfdd",
+  "nonSheetAd2": "https://auctionr.org/4/65f43ffc33fe79a1323bfe7402ae52f3",
+  "backupAd1": "https://asiafilm.org/4/13ea836dfdd1e0cc3f590b100bff3fb6",
+  "backupAd2": "https://auctionr.org/4/81600715177eea404486411b72771077",
+  "monetagMain": "https://auctionr.org/4/e9e9b60e5e7becc2eb6a19c8f120cfdd",
+  "monetagBackup1": "https://auctionr.org/4/e987faae17c1331cc1fe83762de3c190",
+  "monetagBackup2": "https://asiafilm.org/4/c998294d6d6bf0c66ee377f41e144fa3"
+}
