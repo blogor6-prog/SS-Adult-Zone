@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
   <title>SS Viral Zone - 18+ Exclusive</title>
   <meta name="theme-color" content="#050507">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -137,7 +138,7 @@
     .page-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
     .page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
 
-    /* বটম নেভিগেশন (শুধু Home, Trending, Recently Added) */
+    /* বটম নেভিগেশন */
     .bottom-nav { position: fixed; bottom: 0; left: 0; width: 100%; height: 60px; background: rgba(10, 10, 14, 0.96); backdrop-filter: blur(12px); border-top: 1px solid var(--border-color); display: flex; justify-content: space-around; align-items: center; z-index: 999; padding: 4px 0; }
     .nav-item { display: flex; flex-direction: column; align-items: center; color: var(--text-muted); font-size: 10px; text-decoration: none; cursor: pointer; gap: 3px; position: relative; }
     .nav-item.active { color: var(--primary); font-weight: bold; }
@@ -150,7 +151,7 @@
     .entry-ad-banner span { background: #e11d48; color: #fff; font-size: 10px; padding: 2px 6px; border-radius: 4px; margin-right: 6px; }
     .ad-box-wrap { width: 100%; display: flex; justify-content: center; align-items: center; overflow: hidden; border-radius: 8px; background: rgba(18, 19, 26, 0.6); }
 
-    /* মুভির ডিটেইল পেজ — ১ম কোডের সেম স্টাইল */
+    /* মুভির ডিটেইল পেজ */
     .cine-detail-view { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #050507; z-index: 2000; overflow-y: auto; display: none; padding-bottom: 50px; -webkit-overflow-scrolling: touch; }
     .cine-top-nav { position: sticky; top: 0; left: 0; width: 100%; background: rgba(5, 5, 7, 0.94); backdrop-filter: blur(10px); padding: 12px 14px; display: flex; align-items: center; justify-content: space-between; z-index: 2100; border-bottom: 1px solid var(--border-color); }
     .cine-back-btn { background: #16161e; border: 1px solid var(--border-color); color: #fff; padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: bold; cursor: pointer; display: flex; align-items: center; gap: 5px; }
@@ -172,6 +173,7 @@
     .cine-action-grid { display: grid; grid-template-columns: 1fr; gap: 10px; padding: 14px 14px 10px 14px; }
     .cine-btn { padding: 12px; border-radius: 999px; font-size: 13.5px; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; border: none; text-decoration: none; }
     .btn-download { background: linear-gradient(135deg, #16a34a, #15803d); color: #fff; box-shadow: 0 4px 16px rgba(22, 163, 74, 0.35); }
+    .btn-watch-now { background: linear-gradient(135deg, #e11d48, #f97316); color: #fff; box-shadow: 0 4px 16px rgba(225, 29, 72, 0.35); }
 
     .detail-sponsor-card {
       margin: 6px 14px 4px 14px; background: linear-gradient(135deg, rgba(225, 29, 72, 0.16), rgba(249, 115, 22, 0.14));
@@ -201,7 +203,7 @@
     .indicator-light { width: 10px; height: 10px; border-radius: 50%; }
     .light-blue { background-color: #22c55e; }
 
-    /* ৫ সেকেন্ডের ভেরিফিকেশন মডাল — ১ম কোডের সেম (300x250 ব্যানারসহ) */
+    /* ৫ সেকেন্ডের ভেরিফিকেশন মডাল */
     .monetag-overlay-modal { display: none; position: fixed; inset: 0; background: rgba(3, 4, 8, 0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); z-index: 9500; justify-content: center; align-items: center; padding: 14px; }
     .monetag-ad-card { width: 100%; max-width: 380px; max-height: 92vh; overflow-y: auto; background: linear-gradient(160deg, #161824 0%, #0b0c12 100%); border: 1px solid rgba(225, 29, 72, 0.55); border-radius: 18px; padding: 14px 13px; position: relative; text-align: center; box-shadow: 0 20px 55px rgba(0, 0, 0, 0.9); }
     .monetag-top-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
@@ -214,6 +216,12 @@
     .modal-ad-300x250-wrap { width: 100%; max-width: 300px; min-height: 250px; margin: 0 auto 10px auto; display: flex; justify-content: center; align-items: center; background: #0a0b10; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden; }
     .monetag-visit-btn { width: 100%; padding: 10px 14px; border: none; border-radius: 999px; background: linear-gradient(135deg, #e11d48, #f97316); color: #fff; font-size: 12.5px; font-weight: 800; cursor: pointer; box-shadow: 0 4px 14px rgba(225, 29, 72, 0.4); }
     .monetag-warn-note { font-size: 11px; color: #fca5a5; line-height: 1.4; }
+
+    /* Watch Online প্লেয়ার মডাল */
+    .watch-modal-backdrop { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.92); backdrop-filter: blur(8px); z-index: 9600; align-items: center; justify-content: center; padding: 12px; }
+    .watch-modal-box { width: 100%; max-width: 720px; background: #12131a; border: 1px solid rgba(225, 29, 72, 0.45); border-radius: 14px; overflow: hidden; }
+    .watch-modal-head { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--border-color); }
+    .watch-modal-body { background: #000; }
   </style>
 </head>
 <body>
@@ -297,7 +305,7 @@
 
   <!-- হিরো ব্যানার -->
   <section class="hero-banner-wrap" id="heroBannerSection">
-    <img id="heroBgImg" class="hero-bg-img" src="" alt="Featured Video" onerror="handleImageError(this)">
+    <img id="heroBgImg" class="hero-bg-img" src="" alt="Featured Video" referrerpolicy="no-referrer" onerror="handleImageError(this)">
     <div class="hero-gradient"></div>
     <div class="hero-content">
       <div class="hero-type-tag" id="heroTypeTag">18+ EXCLUSIVE</div>
@@ -344,8 +352,8 @@
     <div class="pagination-bar" id="fullListPaginationBar" style="display: none;"></div>
   </div>
 
-  <!-- নিচের অ্যাড সেকশন (১ম কোডের সেম) -->
-  <div class="bottom-ad-section">
+  <!-- নিচের অ্যাড সেকশন -->
+  <div class="bottom-ad-section" id="bottomAdSection">
     <div class="entry-ad-banner" onclick="openEntryAd()"><p><span>SPONSOR</span> Check out sponsored offers 🎁</p></div>
     <div class="ad-box-wrap" id="ad300x250Wrap">
       <script>atOptions = { 'key' : '6ca0efc6f46a904645aa70e1f122ac83', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };</script>
@@ -357,7 +365,7 @@
     </div>
   </div>
 
-  <!-- মুভির ডিটেইল পেজ (১ম কোডের সেম — ভেতরে ব্যানার, স্পন্সর কার্ড ও ডাউনলোড আনলকসহ) -->
+  <!-- মুভির ডিটেইল পেজ -->
   <div class="cine-detail-view" id="cineDetailView">
     <div class="cine-top-nav">
       <button class="cine-back-btn" onclick="closeCineDetail()">⬅️ Back</button>
@@ -374,7 +382,7 @@
     <div class="cine-hero-banner" id="cineHeroBanner"></div>
 
     <div class="cine-main-info">
-      <img src="" id="cinePosterImg" class="cine-poster" alt="Poster" onerror="handleImageError(this)">
+      <img src="" id="cinePosterImg" class="cine-poster" alt="Poster" referrerpolicy="no-referrer" onerror="handleImageError(this)">
       <div class="cine-text-info">
         <h2 class="cine-title" id="cineMovieTitle">Video Title</h2>
         <div class="cine-badges-wrap">
@@ -385,18 +393,19 @@
       </div>
     </div>
 
-    <!-- মুভির ভেতরের 320x50 ব্যানার অ্যাড (১ম কোডের সেম) -->
+    <!-- মুভির ভেতরের 320x50 ব্যানার অ্যাড -->
     <div class="detail-banner-ad-wrap" id="detailBannerAdBox">
       <script>atOptions = { 'key' : '8c51e3c6e22b700ea7f548944de49528', 'format' : 'iframe', 'height' : 50, 'width' : 320, 'params' : {} };</script>
       <script src="https://bancadeltempoidea.org/22/8c51e3c6e22b700ea7f548944de49528"></script>
     </div>
 
-    <div class="cine-action-grid">
+    <div class="cine-action-grid" id="cineActionGrid">
+      <button class="cine-btn btn-watch-now" id="btnWatchOnline" style="display:none;" onclick="openWatchPlayer()">▶ Watch Online</button>
       <button class="cine-btn btn-download" onclick="scrollToDownload()">📥 Download Options</button>
     </div>
 
-    <!-- মুভির ভেতরের স্পন্সর কার্ড (১ম কোডের সেম) -->
-    <div class="detail-sponsor-card" onclick="openEntryAd()">
+    <!-- মুভির ভেতরের স্পন্সর কার্ড -->
+    <div class="detail-sponsor-card" id="detailSponsorCard" onclick="openEntryAd()">
       <div class="detail-sponsor-left"><span class="sponsor-tag">SPONSORED</span><span class="sponsor-headline">🎁 স্পেশাল অফার ও ফ্রি গিফট আনলক করুন</span></div>
       <span class="sponsor-cta">দেখুন ➔</span>
     </div>
@@ -412,7 +421,18 @@
     </div>
   </div>
 
-  <!-- ৫ সেকেন্ডের ভেরিফিকেশন মডাল — ১ম কোডের সেম (300x250 ব্যানার অ্যাডসহ) -->
+  <!-- Watch Online প্লেয়ার মডাল -->
+  <div class="watch-modal-backdrop" id="watchPlayerModal" onclick="if(event.target===this) closeWatchPlayer()">
+    <div class="watch-modal-box">
+      <div class="watch-modal-head">
+        <strong id="watchPlayerTitle" style="font-size:13.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">▶ Watch Online</strong>
+        <button class="cine-back-btn" onclick="closeWatchPlayer()">✕ Close</button>
+      </div>
+      <div class="watch-modal-body" id="watchPlayerContainer"></div>
+    </div>
+  </div>
+
+  <!-- ৫ সেকেন্ডের ভেরিফিকেশন মডাল -->
   <div class="monetag-overlay-modal" id="monetagUnlockModal">
     <div class="monetag-ad-card">
       <div class="monetag-top-row">
@@ -433,7 +453,7 @@
     </div>
   </div>
 
-  <!-- বটম নেভিগেশন (শুধু Home, Trending, Recently Added) -->
+  <!-- বটম নেভিগেশন -->
   <nav class="bottom-nav">
     <div class="nav-item active" onclick="goHome()"><span class="nav-icon">🏠</span><span>Home</span></div>
     <div class="nav-item" onclick="openSeeAll('trending')"><span class="nav-icon">🔥</span><span>Trending</span></div>
@@ -445,12 +465,30 @@
     let ADS_ENABLED = true;
     let UNLOCK_WAIT_SEC = 5;
     let ENTRY_AD_URL = "https://auctionr.org/4/65f43ffc33fe79a1323bfe7402ae52f3";
+    let DEFAULT_AD1 = "https://auctionr.org/4/65f43ffc33fe79a1323bfe7402ae52f3";
     let DEFAULT_AD2 = "https://asiafilm.org/4/13ea836dfdd1e0cc3f590b100bff3fb6";
+    let BACKUP_AD1 = "";
+    let BACKUP_AD2 = "";
     let MONETAG_DIRECT_MAIN = "https://uplcm.com/4/12312628";
     let MONETAG_BACKUP_1 = "https://uplcm.com/4/12154636";
     let MONETAG_BACKUP_2 = "https://uplcm.com/4/12312510";
 
     const toBnDigits = (n) => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
+    const cleanRatingText = (r) => String(r || '').replace(/[⭐★]/g, '').trim() || '8.0';
+
+    function escapeHtml(s) {
+      return String(s || '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+    }
+
+    function normalizeImgUrl(url) {
+      let u = String(url || '').trim();
+      if (!u) return '';
+      const gd = u.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/)
+        || u.match(/drive\.google\.com\/(?:open|uc)\?(?:[^#]*&)?id=([a-zA-Z0-9_-]+)/);
+      if (gd) return `https://lh3.googleusercontent.com/d/${gd[1]}=s800`;
+      if (/^http:\/\//i.test(u)) u = u.replace(/^http:\/\//i, 'https://');
+      return u;
+    }
 
     let allMovies = [], heroMovies = [];
     let currentHeroIndex = 0, heroAutoTimer = null, currentMovie = null, activeCategory = 'All';
@@ -514,7 +552,17 @@
     function toggleClearBtn() { const input = document.getElementById('searchInput'), btn = document.getElementById('clearSearchBtn'); if (btn) btn.style.display = input.value.length > 0 ? 'flex' : 'none'; }
     function clearSearchInput() { document.getElementById('searchInput').value = ''; toggleClearBtn(); goHome(); }
 
-    function handleImageError(img) { img.onerror = null; img.src = 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140"><rect width="100%" height="100%" fill="%2312131a"/><text x="50%" y="50%" fill="%23e11d48" font-size="12" font-family="sans-serif" font-weight="bold" text-anchor="middle" dy=".3em">🔞 18+ Viral</text></svg>'; }
+    // স্মার্ট ইমেজ লোডার (Postimages / হটলিংক ব্লক হলেও wsrv.nl দিয়ে ছবি আনবে)
+    function handleImageError(img) {
+      const orig = img.dataset.origSrc || img.getAttribute('src') || '';
+      if (!img.dataset.retried && orig && /^https?:\/\//i.test(orig) && !orig.includes('wsrv.nl') && !orig.includes('via.placeholder.com')) {
+        img.dataset.retried = '1';
+        img.src = 'https://wsrv.nl/?url=' + encodeURIComponent(orig) + '&w=500&output=jpg&q=88';
+        return;
+      }
+      img.onerror = null;
+      img.src = 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140"><rect width="100%" height="100%" fill="%2312131a"/><text x="50%" y="50%" fill="%23e11d48" font-size="12" font-family="sans-serif" font-weight="bold" text-anchor="middle" dy=".3em">🔞 18+ Viral</text></svg>';
+    }
 
     function openSafeUrl(url) {
       if (!url || url === '#' || !/^https?:\/\//i.test(url)) return;
@@ -524,7 +572,70 @@
       }
       window.open(url, '_blank', 'noopener,noreferrer');
     }
-    function openEntryAd() { openSafeUrl(ENTRY_AD_URL); }
+    function openEntryAd() { if (ADS_ENABLED) openSafeUrl(ENTRY_AD_URL); }
+
+    // এডমিন প্যানেল থেকে ads.json লোড ও কানেক্ট
+    function loadAdsConfigFromGitHub() {
+      fetch(`./ads.json?t=${Date.now()}`, { cache: 'no-store' })
+        .then(r => { if (!r.ok) throw new Error('no ads.json'); return r.json(); })
+        .then(cfg => {
+          if (!cfg || typeof cfg !== 'object') return;
+          ADS_ENABLED = cfg.adsEnabled !== false;
+          if (cfg.unlockWaitSec) UNLOCK_WAIT_SEC = Math.max(1, parseInt(cfg.unlockWaitSec, 10) || 5);
+          if (cfg.entryAdUrl) ENTRY_AD_URL = cfg.entryAdUrl;
+          if (cfg.nonSheetAd1) DEFAULT_AD1 = cfg.nonSheetAd1;
+          if (cfg.nonSheetAd2) DEFAULT_AD2 = cfg.nonSheetAd2;
+          if (cfg.backupAd1) BACKUP_AD1 = cfg.backupAd1;
+          if (cfg.backupAd2) BACKUP_AD2 = cfg.backupAd2;
+          if (cfg.monetagMain) MONETAG_DIRECT_MAIN = cfg.monetagMain;
+          if (cfg.monetagBackup1) MONETAG_BACKUP_1 = cfg.monetagBackup1;
+          if (cfg.monetagBackup2) MONETAG_BACKUP_2 = cfg.monetagBackup2;
+
+          if (!ADS_ENABLED) {
+            ['topBannerAdBox', 'bottomAdSection', 'detailBannerAdBox', 'detailSponsorCard'].forEach(id => {
+              const el = document.getElementById(id);
+              if (el) el.style.display = 'none';
+            });
+          }
+        })
+        .catch(() => {});
+    }
+
+    // এডমিন প্যানেলের CinePatch Engine (cinepatch.json) কানেক্ট
+    function loadCinePatchesFromGitHub() {
+      fetch(`./cinepatch.json?t=${Date.now()}`, { cache: 'no-store' })
+        .then(r => { if (!r.ok) throw new Error('no cinepatch.json'); return r.json(); })
+        .then(patches => {
+          if (!Array.isArray(patches)) return;
+          patches.forEach(p => {
+            if (!p || p.enabled === false) return;
+            if (p.css && p.css.trim()) {
+              const st = document.createElement('style');
+              st.setAttribute('data-cinepatch', p.id || '');
+              st.textContent = p.css;
+              document.head.appendChild(st);
+            }
+            if (p.html && p.html.trim()) {
+              const target = (p.targetSelector && document.querySelector(p.targetSelector)) || document.body;
+              if (target) {
+                const wrap = document.createElement('div');
+                wrap.setAttribute('data-cinepatch-html', p.id || '');
+                wrap.innerHTML = p.html;
+                target.appendChild(wrap);
+              }
+            }
+            if (p.js && p.js.trim()) {
+              try {
+                const sc = document.createElement('script');
+                sc.setAttribute('data-cinepatch-js', p.id || '');
+                sc.textContent = p.js;
+                document.body.appendChild(sc);
+              } catch (e) {}
+            }
+          });
+        })
+        .catch(() => {});
+    }
 
     function getCellVal(c, index) {
       if (!c || !c[index] || c[index].v === null || c[index].v === undefined) return '';
@@ -582,7 +693,7 @@
     }
 
     function formatDetailsHTML(m) {
-      return `<div>📂 <b>Category:</b> ${m.category || 'Viral'}</div><div>🗣️ <b>Language:</b> ${m.language || 'বাংলা'}</div><div>📺 <b>Quality:</b> ${m.badge || '18+ HD'}</div><div>📅 <b>Released date:</b> ${m.releaseDate || '2026'}</div>`;
+      return `<div>📂 <b>Category:</b> ${escapeHtml(m.category || 'Viral')}</div><div>🗣️ <b>Language:</b> ${escapeHtml(m.language || 'বাংলা')}</div><div>📺 <b>Quality:</b> ${escapeHtml(m.badge || '18+ HD')}</div><div>📅 <b>Released date:</b> ${escapeHtml(m.releaseDate || '2026')}</div>`;
     }
 
     function fetchMoviesFromSheetFallback() {
@@ -600,18 +711,19 @@
             const titleStr = getCellVal(c, 0);
             if (!titleStr || titleStr.toLowerCase() === 'title') continue;
             const catVal = getCellVal(c, 1) || 'ট্রেন্ডিং ভিডিও';
-            const ratingVal = getCellVal(c, 2) || '8.0';
-            const imgVal = getCellVal(c, 3);
-            const ad1Val = getCellVal(c, 4) || ENTRY_AD_URL;
+            const ratingVal = cleanRatingText(getCellVal(c, 2));
+            const imgVal = normalizeImgUrl(getCellVal(c, 3));
+            const ad1Val = getCellVal(c, 4) || DEFAULT_AD1;
             const ad2Val = getCellVal(c, 5).startsWith('http') ? getCellVal(c, 5) : DEFAULT_AD2;
             const dlVal = getCellVal(c, 6) || getCellVal(c, 5) || '#';
             const isPinned = getCellVal(c, 7).toLowerCase() === 'yes';
 
             const item = {
               id: i + 1, title: titleStr, category: catVal,
-              rating: ratingVal.startsWith('⭐') ? ratingVal : `⭐ ${ratingVal}`,
+              rating: ratingVal,
               image: imgVal, backdrop: imgVal, ad1: ad1Val, ad2: ad2Val,
               badge: '18+ HD', year: '2026', language: 'বাংলা', releaseDate: '2026',
+              watchUrl: '',
               links: (dlVal && dlVal !== '#') ? [{ link: dlVal, label: '📥 ডাউনলোড করুন [HD]' }] : [],
               structuredEpisodes: [], pinned: isPinned,
               trending: isPinned || catVal.includes('ট্রেন্ডিং') || catVal.toLowerCase().includes('trending'),
@@ -633,7 +745,7 @@
     }
 
     function fetchMoviesFromGitHub() {
-      const cached = localStorage.getItem('ss_gh_movies_cache_v2');
+      const cached = localStorage.getItem('ss_gh_movies_cache_v3');
       if (cached) {
         try {
           allMovies = JSON.parse(cached);
@@ -656,15 +768,16 @@
               singleLinks.push({ link: m.downloadUrl, label: '📥 ডাউনলোড করুন [HD]' });
             }
             const sortOrder = (m.sortOrder && parseInt(m.sortOrder, 10) > 0) ? parseInt(m.sortOrder, 10) : null;
-            const rStr = String(m.rating || '8.0').trim();
+            const normImg = normalizeImgUrl(m.image || '');
             const item = {
               id: m.id || (idx + 1),
               title: m.title || 'Untitled',
               category: m.category || 'ট্রেন্ডিং ভিডিও',
-              rating: rStr.startsWith('⭐') ? rStr : `⭐ ${rStr}`,
-              image: m.image || '', backdrop: m.image || '',
-              ad1: (m.ad1 && /^https?:\/\//i.test(m.ad1)) ? m.ad1 : ENTRY_AD_URL,
+              rating: cleanRatingText(m.rating),
+              image: normImg, backdrop: normImg,
+              ad1: (m.ad1 && /^https?:\/\//i.test(m.ad1)) ? m.ad1 : DEFAULT_AD1,
               ad2: (m.ad2 && /^https?:\/\//i.test(m.ad2)) ? m.ad2 : DEFAULT_AD2,
+              watchUrl: (m.watchUrl && /^https?:\/\//i.test(m.watchUrl)) ? m.watchUrl : '',
               badge: m.badge || '18+ HD',
               sortOrder, pinned: !!m.pinned,
               links: [...singleLinks, ...epParsed.legacy],
@@ -679,7 +792,7 @@
           });
 
           allMovies = applyCustomSortOrder(rawMovies);
-          localStorage.setItem('ss_gh_movies_cache_v2', JSON.stringify(allMovies));
+          localStorage.setItem('ss_gh_movies_cache_v3', JSON.stringify(allMovies));
 
           if (allMovies.length === 0) {
             document.getElementById('recentMoviesGrid').innerHTML = '<div style="grid-column:span 3; text-align:center; padding:40px 10px; color:#94a3b8;">এখনো কোনো ভিডিও যোগ করা হয়নি।</div>';
@@ -704,10 +817,13 @@
     }
     function updateHeroView() {
       const m = heroMovies[currentHeroIndex]; if (!m) return;
-      document.getElementById('heroBgImg').src = m.backdrop || m.image;
+      const bgImg = document.getElementById('heroBgImg');
+      delete bgImg.dataset.retried;
+      bgImg.dataset.origSrc = m.backdrop || m.image || '';
+      bgImg.src = m.backdrop || m.image || '';
       document.getElementById('heroTypeTag').innerText = `18+ EXCLUSIVE · ${m.badge || 'HD'}`;
       document.getElementById('heroTitle').innerText = m.title;
-      document.getElementById('heroRatingPill').innerText = `★ ${String(m.rating || '8.0').replace(/[⭐★]/g, '').trim()}`;
+      document.getElementById('heroRatingPill').innerText = `★ ${cleanRatingText(m.rating)}`;
       document.getElementById('heroGenresText').innerText = m.category || 'ট্রেন্ডিং ভিডিও';
       document.getElementById('heroDescText').innerText = `${m.language || 'বাংলা'} · ${m.category || 'Viral Video'} — SS Viral Zone`;
       document.querySelectorAll('.hero-dot').forEach((d, idx) => d.classList.toggle('active', idx === currentHeroIndex));
@@ -721,7 +837,8 @@
       if (forceBadge === 'FEATURED') badgeClass = 'featured-badge';
       const pinTag = m.pinned ? '<span class="pin-badge">📌 PINNED</span>' : '';
       const posterSrc = m.image || ('https://via.placeholder.com/300x450/12131a/e11d48?text=' + encodeURIComponent(m.title));
-      return `<div class="movie-card ${m.pinned ? 'is-pinned' : ''}" onclick="openCineDetail('${m.id}')"><div class="movie-poster-wrap"><div class="card-rating-badge"><span>★</span> ${String(m.rating||'8.0').replace(/[⭐★]/g,'').trim()}</div>${displayBadge ? `<span class="quality-badge ${badgeClass}">${displayBadge}</span>` : ''}${pinTag}<img src="${posterSrc}" alt="${m.title}" loading="lazy" onerror="handleImageError(this)"></div><div class="movie-info"><div class="movie-title" title="${m.title}">${m.title}</div><div class="movie-submeta">${m.year||'2026'} · ${m.category||'Viral'}</div></div></div>`;
+      const safeTitle = escapeHtml(m.title);
+      return `<div class="movie-card ${m.pinned ? 'is-pinned' : ''}" onclick="openCineDetail('${escapeHtml(m.id)}')"><div class="movie-poster-wrap"><div class="card-rating-badge"><span>★</span> ${escapeHtml(cleanRatingText(m.rating))}</div>${displayBadge ? `<span class="quality-badge ${badgeClass}">${escapeHtml(displayBadge)}</span>` : ''}${pinTag}<img src="${escapeHtml(posterSrc)}" data-orig-src="${escapeHtml(posterSrc)}" alt="${safeTitle}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this)"></div><div class="movie-info"><div class="movie-title" title="${safeTitle}">${safeTitle}</div><div class="movie-submeta">${escapeHtml(m.year||'2026')} · ${escapeHtml(m.category||'Viral')}</div></div></div>`;
     }
 
     function renderTrendingSlider(list) {
@@ -844,17 +961,32 @@
       currentMovie = movieObj;
       if (document.getElementById('cineDetailView').style.display !== 'block') previousScrollPosition = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
       localStorage.setItem('ss_last_opened_id', currentMovie.id);
+
       const posterSrc = currentMovie.image || 'https://via.placeholder.com/300';
       document.getElementById('cineHeroBanner').style.backgroundImage = `url('${currentMovie.backdrop || posterSrc}')`;
-      document.getElementById('cinePosterImg').src = posterSrc;
+
+      const posterEl = document.getElementById('cinePosterImg');
+      delete posterEl.dataset.retried;
+      posterEl.dataset.origSrc = posterSrc;
+      posterEl.src = posterSrc;
+
       document.getElementById('cineMovieTitle').innerText = currentMovie.title;
-      document.getElementById('cineRatingChip').innerText = `⭐ ${String(currentMovie.rating || '8.0').replace(/[⭐★]/g, '').trim()}`;
+      document.getElementById('cineRatingChip').innerText = `⭐ ${cleanRatingText(currentMovie.rating)}`;
       document.getElementById('cineQualityChip').innerText = currentMovie.badge || '18+ HD';
       document.getElementById('cineDetailsDescBox').innerHTML = currentMovie.details;
 
-      resetUnlockFlowUI();
-      document.getElementById('qualityContainer').style.display = 'none';
-      document.getElementById('adUnlockBox').style.display = 'block';
+      const watchBtn = document.getElementById('btnWatchOnline');
+      if (watchBtn) watchBtn.style.display = currentMovie.watchUrl ? 'flex' : 'none';
+
+      if (!ADS_ENABLED) {
+        document.getElementById('adUnlockBox').style.display = 'none';
+        renderDownloadButtons();
+        document.getElementById('qualityContainer').style.display = 'flex';
+      } else {
+        resetUnlockFlowUI();
+        document.getElementById('qualityContainer').style.display = 'none';
+        document.getElementById('adUnlockBox').style.display = 'block';
+      }
 
       const detailView = document.getElementById('cineDetailView');
       detailView.style.display = 'block';
@@ -866,14 +998,32 @@
     function closeCineDetail() {
       localStorage.removeItem('ss_last_opened_id');
       clearMonetagAndTimers();
+      closeWatchPlayer();
       document.getElementById('cineDetailView').style.display = 'none';
       if (tg?.BackButton) tg.BackButton.hide();
       window.scrollTo({ top: previousScrollPosition, behavior: 'auto' });
     }
 
+    function openWatchPlayer() {
+      if (!currentMovie || !currentMovie.watchUrl) return;
+      const u = currentMovie.watchUrl.trim();
+      document.getElementById('watchPlayerTitle').innerText = '▶ ' + currentMovie.title;
+      const box = document.getElementById('watchPlayerContainer');
+      if (/\.(mp4|mkv|webm|mov|m3u8)(\?|$)/i.test(u)) {
+        box.innerHTML = `<video src="${escapeHtml(u)}" controls autoplay playsinline style="width:100%; max-height:65vh; background:#000;"></video>`;
+      } else {
+        box.innerHTML = `<iframe src="${escapeHtml(u)}" style="width:100%; height:300px; border:none;" allowfullscreen></iframe>`;
+      }
+      document.getElementById('watchPlayerModal').style.display = 'flex';
+    }
+    function closeWatchPlayer() {
+      const m = document.getElementById('watchPlayerModal'), c = document.getElementById('watchPlayerContainer');
+      if (c) c.innerHTML = '';
+      if (m) m.style.display = 'none';
+    }
+
     function scrollToDownload() { document.getElementById('downloadSectionBox').scrollIntoView({ behavior: 'smooth' }); }
 
-    /* ১ম কোডের সেম-টু-সেম ৩-স্টেপ + ৫ সেকেন্ড ভেরিফিকেশন আনলক সিস্টেম */
     function clearMonetagAndTimers() {
       clearInterval(monetagCountdownTimer); clearTimeout(returnFallbackTimer);
       monetagCountdownTimer = null; returnFallbackTimer = null;
@@ -891,9 +1041,9 @@
 
     function getAdsterraUrlForStep(step) {
       if (!currentMovie) return ENTRY_AD_URL;
-      if (step === 1) return currentMovie.ad1 || ENTRY_AD_URL;
-      if (step === 2) return currentMovie.ad2 || DEFAULT_AD2;
-      return ENTRY_AD_URL || DEFAULT_AD2;
+      if (step === 1) return currentMovie.ad1 || BACKUP_AD1 || ENTRY_AD_URL;
+      if (step === 2) return currentMovie.ad2 || BACKUP_AD2 || DEFAULT_AD2;
+      return BACKUP_AD1 || ENTRY_AD_URL || DEFAULT_AD2;
     }
 
     function getMonetagUrlForStep(step) { return step === 1 ? MONETAG_DIRECT_MAIN : (step === 2 ? MONETAG_BACKUP_1 : MONETAG_BACKUP_2); }
@@ -956,7 +1106,7 @@
         if (tg?.HapticFeedback) tg.HapticFeedback.notificationOccurred('success');
         openSafeUrl(finalLink);
       };
-      qBtn.innerHTML = `<span>📥 ${label}</span><span class="indicator-light light-blue"></span>`;
+      qBtn.innerHTML = `<span>📥 ${escapeHtml(label)}</span><span class="indicator-light light-blue"></span>`;
       return qBtn;
     }
 
@@ -970,7 +1120,7 @@
           const epBox = document.createElement('div'); epBox.className = 'episode-group-box';
           const headerBtn = document.createElement('button'); headerBtn.className = 'episode-group-header';
           headerBtn.onclick = () => toggleEpisodePanel(idx);
-          headerBtn.innerHTML = `<span>🎬 ${ep.name}</span><span style="font-size:11px; color:#facc15;">${ep.qualities.length} Quality ▾</span>`;
+          headerBtn.innerHTML = `<span>🎬 ${escapeHtml(ep.name)}</span><span style="font-size:11px; color:#facc15;">${ep.qualities.length} Quality ▾</span>`;
           const qWrap = document.createElement('div'); qWrap.className = 'episode-qualities-wrap'; qWrap.id = `epQualities_${idx}`; qWrap.style.display = idx === 0 ? 'flex' : 'none';
           ep.qualities.forEach(q => qWrap.appendChild(createQualityBtnElement(q.label, q.link)));
           epBox.appendChild(headerBtn); epBox.appendChild(qWrap); container.appendChild(epBox);
@@ -983,10 +1133,11 @@
 
     function checkDirectMovieLink() {
       const id = urlParams.get('id') || localStorage.getItem('ss_last_opened_id');
-      if (id) {
-        const f = allMovies.find(m => String(m.id) === String(id));
-        if (f) openCineDetail(f.id);
-      }
+      if (!id) return;
+      const detailOpen = document.getElementById('cineDetailView').style.display === 'block';
+      if (detailOpen && currentMovie && String(currentMovie.id) === String(id)) return;
+      const f = allMovies.find(m => String(m.id) === String(id));
+      if (f) openCineDetail(f.id);
     }
 
     function copyMovieShareLink() {
@@ -996,6 +1147,8 @@
       else prompt("Copy link:", u);
     }
 
+    loadAdsConfigFromGitHub();
+    loadCinePatchesFromGitHub();
     fetchMoviesFromGitHub();
   </script>
 </body>
