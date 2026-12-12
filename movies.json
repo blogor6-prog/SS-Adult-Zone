@@ -132,14 +132,29 @@
     "id": 1795000204979,
     "title": "বৌদির প'রকীয়া ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/J4TQSp0B/6260332498474700797.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=696b99ec-0c2e-4e2b-9c71-bd768e2bd39d",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=696b99ec-0c2e-4e2b-9c71-bd768e2bd39d",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-12",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "12/12/2026, 12:55:37"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204978,
