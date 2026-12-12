@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1797058549224,
+    "name": "Telegram Privacy Button Text",
+    "enabled": true,
+    "targetSelector": "",
+    "css": "",
+    "html": "",
+    "js": "(function () {\n  function formatPrivacyBotText(rawLabel) {\n    const clean = String(rawLabel || \"\").trim();\n    const lower = clean.toLowerCase();\n    const isGeneric = !clean || lower === \"download hd\" || lower === \"download\" || lower === \"hd\" || clean.includes(\"ডাউনলোড করুন\");\n    const tagMatch = clean.match(/\\b(480p|720p|1080p|2k|4k|sd|fhd|uhd|hevc|web-dl|fast server)\\b/i);\n\n    if (isGeneric) return \"✈️ প্রাইভেসি সুরক্ষার জন্য ভিডিওটি টেলিগ্রাম বটে দেখুন\";\n    if (tagMatch) return \"✈️ প্রাইভেসি সুরক্ষার জন্য টেলিগ্রাম বটে দেখুন [\" + tagMatch[1].toUpperCase() + \"]\";\n    return \"✈️ প্রাইভেসি সুরক্ষার জন্য টেলিগ্রাম বটে দেখুন (\" + clean + \")\";\n  }\n\n  window.createQualityBtnElement = function (label, rawLink) {\n    let finalLink = String(rawLink || \"\").trim();\n    if (!/^https?:\\/\\//i.test(finalLink)) finalLink = \"https://\" + finalLink;\n    const qBtn = document.createElement(\"div\");\n    qBtn.className = \"quality-btn\";\n    qBtn.onclick = function () {\n      if (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.HapticFeedback) {\n        window.Telegram.WebApp.HapticFeedback.notificationOccurred(\"success\");\n      }\n      openSafeUrl(finalLink);\n    };\n    const safeText = typeof escapeHtml === \"function\" ? escapeHtml(formatPrivacyBotText(label)) : formatPrivacyBotText(label);\n    qBtn.innerHTML = `<span>${safeText}</span><span class=\"indicator-light light-blue\"></span>`;\n    return qBtn;\n  };\n})();",
+    "updatedAt": "12/12/2026, 12:55:49"
+  }
+]
