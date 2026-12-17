@@ -216,14 +216,29 @@
     "id": 1795000204976,
     "title": "গা'র্লফ্রেন্ডকে ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/vT6DZHMg/6289836321048040264.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=347ed512-97ae-42fc-8a5d-ba5b36b8f4b3",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=347ed512-97ae-42fc-8a5d-ba5b36b8f4b3",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-17",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "17/12/2026, 23:25:44"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204975,
