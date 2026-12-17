@@ -126,6 +126,20 @@
     .featured-badge { background: linear-gradient(135deg, #e11d48, #f97316) !important; }
     .adult-badge { background: linear-gradient(135deg, #dc2626, #991b1b) !important; }
     .pin-badge { position: absolute; bottom: 6px; left: 6px; background: #f59e0b; color: #000; font-size: 8.5px; font-weight: 800; padding: 2px 6px; border-radius: 4px; z-index: 4; }
+
+    /* প্রতিটি কার্ডের সেভ বাটন */
+    .card-save-btn {
+      position: absolute; bottom: 6px; right: 6px; z-index: 5;
+      width: 28px; height: 28px; border-radius: 50%;
+      background: rgba(10, 10, 16, 0.85); backdrop-filter: blur(6px);
+      border: 1px solid rgba(255, 255, 255, 0.25); color: #fff;
+      font-size: 13px; display: flex; align-items: center; justify-content: center; cursor: pointer;
+    }
+    .card-save-btn.saved {
+      background: #e11d48; border-color: #fda4af; color: #fff;
+      box-shadow: 0 2px 8px rgba(225, 29, 72, 0.55);
+    }
+
     .movie-info { padding: 6px 2px 2px 2px; }
     .movie-title { font-size: 11.5px; font-weight: 800; color: #f4f4f5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .movie-submeta { font-size: 10px; color: var(--text-muted); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -140,9 +154,10 @@
 
     /* বটম নেভিগেশন */
     .bottom-nav { position: fixed; bottom: 0; left: 0; width: 100%; height: 60px; background: rgba(10, 10, 14, 0.96); backdrop-filter: blur(12px); border-top: 1px solid var(--border-color); display: flex; justify-content: space-around; align-items: center; z-index: 999; padding: 4px 0; }
-    .nav-item { display: flex; flex-direction: column; align-items: center; color: var(--text-muted); font-size: 10px; text-decoration: none; cursor: pointer; gap: 3px; position: relative; }
+    .nav-item { display: flex; flex-direction: column; align-items: center; color: var(--text-muted); font-size: 10px; text-decoration: none; cursor: pointer; gap: 3px; position: relative; flex: 1; }
     .nav-item.active { color: var(--primary); font-weight: bold; }
     .nav-icon { font-size: 18px; }
+    .nav-saved-badge { position: absolute; top: -2px; right: 22%; background: #e11d48; color: #fff; font-size: 9px; font-weight: 800; padding: 1px 5px; border-radius: 999px; line-height: 1.2; }
 
     /* নিচের অ্যাড সেকশন */
     .bottom-ad-section { margin: 22px 12px 10px 12px; padding-top: 15px; border-top: 1px solid var(--border-color); display: flex; flex-direction: column; gap: 14px; }
@@ -174,6 +189,8 @@
     .cine-btn { padding: 12px; border-radius: 999px; font-size: 13.5px; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; border: none; text-decoration: none; }
     .btn-download { background: linear-gradient(135deg, #16a34a, #15803d); color: #fff; box-shadow: 0 4px 16px rgba(22, 163, 74, 0.35); }
     .btn-watch-now { background: linear-gradient(135deg, #e11d48, #f97316); color: #fff; box-shadow: 0 4px 16px rgba(225, 29, 72, 0.35); }
+    .btn-save-movie { background: #1c1218; border: 1px solid rgba(225, 29, 72, 0.65); color: #fda4af; }
+    .btn-save-movie.saved { background: linear-gradient(135deg, #e11d48, #be123c); border-color: #fb7185; color: #fff; box-shadow: 0 4px 16px rgba(225, 29, 72, 0.35); }
 
     .detail-sponsor-card {
       margin: 6px 14px 4px 14px; background: linear-gradient(135deg, rgba(225, 29, 72, 0.16), rgba(249, 115, 22, 0.14));
@@ -216,6 +233,39 @@
     .modal-ad-300x250-wrap { width: 100%; max-width: 300px; min-height: 250px; margin: 0 auto 10px auto; display: flex; justify-content: center; align-items: center; background: #0a0b10; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.08); overflow: hidden; }
     .monetag-visit-btn { width: 100%; padding: 10px 14px; border: none; border-radius: 999px; background: linear-gradient(135deg, #e11d48, #f97316); color: #fff; font-size: 12.5px; font-weight: 800; cursor: pointer; box-shadow: 0 4px 14px rgba(225, 29, 72, 0.4); }
     .monetag-warn-note { font-size: 11px; color: #fca5a5; line-height: 1.4; }
+
+    /* এড ব্লকার সতর্কতা মডাল */
+    .adblock-warning-modal {
+      display: none; position: fixed; inset: 0;
+      background: rgba(5, 5, 10, 0.94); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      z-index: 9950; justify-content: center; align-items: center; padding: 16px;
+    }
+    .adblock-warning-card {
+      width: 100%; max-width: 370px; background: linear-gradient(160deg, #1f1016 0%, #0d0d14 100%);
+      border: 1.5px solid #ef4444; border-radius: 18px; padding: 22px 18px; text-align: center;
+      box-shadow: 0 20px 55px rgba(239, 68, 68, 0.35);
+    }
+    .adblock-icon-circle {
+      width: 56px; height: 56px; margin: 0 auto 12px auto; border-radius: 50%;
+      background: rgba(239, 68, 68, 0.16); border: 1.5px solid rgba(239, 68, 68, 0.5);
+      display: flex; align-items: center; justify-content: center; font-size: 28px;
+    }
+    .adblock-warning-card h3 { font-size: 17px; color: #ffffff; font-weight: 800; margin-bottom: 8px; }
+    .adblock-warning-card p { font-size: 13px; color: #e2e8f0; line-height: 1.6; margin-bottom: 14px; }
+    .adblock-steps-box {
+      background: rgba(0, 0, 0, 0.45); border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 10px; padding: 10px 12px; text-align: left; font-size: 12px; color: #fca5a5;
+      line-height: 1.65; margin-bottom: 16px;
+    }
+    .adblock-retry-btn {
+      width: 100%; padding: 12px; border: none; border-radius: 999px;
+      background: linear-gradient(135deg, #ef4444, #dc2626); color: #fff;
+      font-size: 13.5px; font-weight: 800; cursor: pointer; margin-bottom: 8px;
+    }
+    .adblock-close-btn {
+      width: 100%; padding: 10px; border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 999px;
+      background: transparent; color: #cbd5e1; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
 
     /* Watch Online প্লেয়ার মডাল */
     .watch-modal-backdrop { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.92); backdrop-filter: blur(8px); z-index: 9600; align-items: center; justify-content: center; padding: 12px; }
@@ -279,6 +329,7 @@
       <div class="dropdown-menu" id="dropdownMenu">
         <div onclick="openSeeAll('trending', event)">🔥 Trending Now</div>
         <div onclick="openSeeAll('recent', event)">🆕 Recently Added</div>
+        <div onclick="openSavedView(event)">🔖 My Saved Videos</div>
         <div onclick="selectCategory('All', event)">🌐 All Videos</div>
         <div onclick="selectCategory('কক্সবাজার', event)">🏖️ কক্সবাজার</div>
         <div onclick="selectCategory('কট খাওয়া', event)">🔥 কট খাওয়া</div>
@@ -401,6 +452,7 @@
 
     <div class="cine-action-grid" id="cineActionGrid">
       <button class="cine-btn btn-watch-now" id="btnWatchOnline" style="display:none;" onclick="openWatchPlayer()">▶ Watch Online</button>
+      <button class="cine-btn btn-save-movie" id="btnSaveCurrentMovie" onclick="toggleSaveCurrentMovie()">🔖 Save Video</button>
       <button class="cine-btn btn-download" onclick="scrollToDownload()">📥 Download Options</button>
     </div>
 
@@ -453,11 +505,31 @@
     </div>
   </div>
 
-  <!-- বটম নেভিগেশন -->
+  <!-- এড ব্লকার সতর্কতা মডাল -->
+  <div class="adblock-warning-modal" id="adblockWarningModal">
+    <div class="adblock-warning-card">
+      <div class="adblock-icon-circle">🚫</div>
+      <h3>AdBlocker / Private DNS চালু আছে!</h3>
+      <p>আপনার মোবাইল বা ব্রাউজারে <b>AdBlocker</b> চালু থাকায় বিজ্ঞাপন ও ডাউনলোড সার্ভার ব্লক হয়ে আছে।</p>
+      <div class="adblock-steps-box">
+        <b>সমাধানের উপায়:</b><br>
+        ১. ফোনের <b>Settings → Private DNS</b> (AdGuard/NextDNS) থাকলে <b>Off / Automatic</b> করুন।<br>
+        ২. ব্রাউজার বা <b>Brave Shield / AdBlock</b> এক্সটেনশন বন্ধ করুন।
+      </div>
+      <button type="button" class="adblock-retry-btn" id="adblockRetryBtn" onclick="recheckAdBlockerAndContinue()">🔄 AdBlocker বন্ধ করেছি (আবার দেখুন)</button>
+      <button type="button" class="adblock-close-btn" onclick="closeAdblockWarning()">বন্ধ করুন</button>
+    </div>
+  </div>
+
+  <!-- এড ব্লকার ডিটেক্ট করার জন্য হিডেন বেইট এলিমেন্ট -->
+  <div class="adsbox ad-banner pub_300x250 ad-slot" id="cpAdBait" style="position:fixed; left:-9999px; top:-9999px; width:10px; height:10px; pointer-events:none; opacity:0.01;">&nbsp;</div>
+
+  <!-- বটম নেভিগেশন (Recently Added এর পাশে Saved) -->
   <nav class="bottom-nav">
-    <div class="nav-item active" onclick="goHome()"><span class="nav-icon">🏠</span><span>Home</span></div>
-    <div class="nav-item" onclick="openSeeAll('trending')"><span class="nav-icon">🔥</span><span>Trending</span></div>
-    <div class="nav-item" onclick="openSeeAll('recent')"><span class="nav-icon">🆕</span><span>Recently Added</span></div>
+    <div class="nav-item active" id="navHomeItem" onclick="goHome()"><span class="nav-icon">🏠</span><span>Home</span></div>
+    <div class="nav-item" id="navTrendingItem" onclick="openSeeAll('trending')"><span class="nav-icon">🔥</span><span>Trending</span></div>
+    <div class="nav-item" id="navRecentItem" onclick="openSeeAll('recent')"><span class="nav-icon">🆕</span><span>Recently Added</span></div>
+    <div class="nav-item" id="navSavedItem" onclick="openSavedView(event)"><span class="nav-icon">🔖</span><span>Saved</span><span class="nav-saved-badge" id="navSavedBadge">0</span></div>
   </nav>
 
   <script>
@@ -496,6 +568,7 @@
     const urlParams = new URLSearchParams(window.location.search);
     let homePage = parseInt(urlParams.get('page')) || parseInt(localStorage.getItem('ss_current_page')) || 1;
     let fullListPage = 1, fullListCurrentMovies = [], currentUnlockStep = 1, previousScrollPosition = 0;
+    let isViewingSaved = false;
 
     let waitingReturnStep = 0;
     let returnFallbackTimer = null;
@@ -509,6 +582,200 @@
     const tg = isInsideTelegram ? window.Telegram.WebApp : null;
     if (tg) { try { tg.ready(); tg.expand(); } catch (e) {} }
 
+    /* =========================================================
+       ১. আলাদা আলাদা ইউজারের জন্য Save ভিডিও সিস্টেম
+       ========================================================= */
+    function getUserSaveStorageKey() {
+      const tgUserId = tg?.initDataUnsafe?.user?.id;
+      return tgUserId ? `ss_saved_movies_u_${tgUserId}` : 'ss_saved_movies_guest_v1';
+    }
+
+    function getSavedMovies() {
+      try {
+        const raw = localStorage.getItem(getUserSaveStorageKey());
+        const arr = raw ? JSON.parse(raw) : [];
+        return Array.isArray(arr) ? arr : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function setSavedMovies(list) {
+      localStorage.setItem(getUserSaveStorageKey(), JSON.stringify(list));
+    }
+
+    function isMovieSaved(movieId) {
+      const targetId = String(movieId);
+      return getSavedMovies().some(item => String(item.id) === targetId);
+    }
+
+    function findMovieByIdAnywhere(movieId) {
+      const targetId = String(movieId);
+      return allMovies.find(m => String(m.id) === targetId)
+        || fullListCurrentMovies.find(m => String(m.id) === targetId)
+        || heroMovies.find(m => String(m.id) === targetId)
+        || getSavedMovies().find(m => String(m.id) === targetId)
+        || null;
+    }
+
+    function toggleSaveMovieById(movieId, event) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      const targetId = String(movieId);
+      const list = getSavedMovies();
+      const idx = list.findIndex(item => String(item.id) === targetId);
+
+      if (idx > -1) {
+        list.splice(idx, 1);
+      } else {
+        const movieObj = findMovieByIdAnywhere(targetId);
+        if (!movieObj) return;
+        list.unshift({ ...movieObj });
+      }
+
+      setSavedMovies(list);
+      if (tg?.HapticFeedback) tg.HapticFeedback.impactOccurred('light');
+      updateAllSaveUI();
+
+      // ইউজার যদি Saved পেজের ভেতরে থেকে রিমুভ করে, তবে লিস্ট সাথে সাথে আপডেট হবে
+      if (isViewingSaved && document.getElementById('fullListViewBlock').style.display === 'block') {
+        renderSavedGridList();
+      }
+    }
+
+    function toggleSaveCurrentMovie() {
+      if (!currentMovie) return;
+      toggleSaveMovieById(currentMovie.id);
+    }
+
+    function updateAllSaveUI() {
+      const savedList = getSavedMovies();
+      const badgeEl = document.getElementById('navSavedBadge');
+      if (badgeEl) badgeEl.innerText = savedList.length;
+
+      // প্রতিটি কার্ডের সেভ আইকন আপডেট (শুধু নির্দিষ্ট movie id অনুযায়ী)
+      document.querySelectorAll('.card-save-btn').forEach(btn => {
+        const mId = decodeURIComponent(btn.getAttribute('data-movie-id') || '');
+        const saved = isMovieSaved(mId);
+        btn.classList.toggle('saved', saved);
+        btn.innerText = saved ? '✓' : '🔖';
+      });
+
+      // ডিটেইলস পেজের Save Video বাটন আপডেট
+      const detailSaveBtn = document.getElementById('btnSaveCurrentMovie');
+      if (detailSaveBtn && currentMovie) {
+        const saved = isMovieSaved(currentMovie.id);
+        detailSaveBtn.classList.toggle('saved', saved);
+        detailSaveBtn.innerText = saved ? '✓ Saved (সেভ করা আছে)' : '🔖 Save Video';
+      }
+    }
+
+    function setActiveBottomNav(tab) {
+      document.querySelectorAll('.bottom-nav .nav-item').forEach(el => el.classList.remove('active'));
+      const map = { home: 'navHomeItem', trending: 'navTrendingItem', recent: 'navRecentItem', saved: 'navSavedItem' };
+      const target = document.getElementById(map[tab]);
+      if (target) target.classList.add('active');
+    }
+
+    function openSavedView(event) {
+      if (event) event.stopPropagation();
+      closeCineDetail();
+      isViewingSaved = true;
+      setActiveBottomNav('saved');
+      document.getElementById('dropdownMenu').style.display = 'none';
+      document.getElementById('heroBannerSection').style.display = 'none';
+      document.getElementById('homeSectionsContainer').style.display = 'none';
+      document.getElementById('fullListViewBlock').style.display = 'block';
+      fullListPage = 1;
+      renderSavedGridList();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderSavedGridList() {
+      const savedRaw = getSavedMovies();
+      // মূল লিস্ট থেকে ফ্রেশ ডাটা থাকলে তা নিবে, নাহলে সেভ করা ডাটা নিবে
+      fullListCurrentMovies = savedRaw.map(s => allMovies.find(m => String(m.id) === String(s.id)) || s);
+      document.getElementById('fullViewTitle').innerText = `🔖 My Saved Videos (${fullListCurrentMovies.length})`;
+
+      const grid = document.getElementById('fullListGrid');
+      const pagBar = document.getElementById('fullListPaginationBar');
+      if (fullListCurrentMovies.length === 0) {
+        grid.innerHTML = '<div style="grid-column:span 3; text-align:center; color:#a1a1aa; padding:45px 10px; font-size:14px;">আপনি এখনো কোনো ভিডিও সেভ করেননি!<br><span style="font-size:12px; color:#71717a;">যেকোনো ভিডিওর 🔖 বাটনে ক্লিক করে সেভ করুন।</span></div>';
+        pagBar.style.display = 'none';
+        return;
+      }
+      renderFullListPage(null);
+    }
+
+    /* =========================================================
+       ২. AdBlocker / Private DNS ডিটেকশন সিস্টেম
+       ========================================================= */
+    async function detectAdBlocker() {
+      if (!ADS_ENABLED) return false;
+      if (navigator.onLine === false) return false;
+
+      // চেক ১: কসমেটিক বেইট এলিমেন্ট অ্যাড ব্লকার দ্বারা হাইড হয়েছে কি না
+      const bait = document.getElementById('cpAdBait');
+      if (bait) {
+        const st = window.getComputedStyle(bait);
+        if (bait.offsetHeight === 0 || st.display === 'none' || st.visibility === 'hidden') {
+          return true;
+        }
+      }
+
+      // চেক ২: রিয়েল অ্যাড সার্ভার নেটওয়ার্ক/DNS দিয়ে ব্লক করা আছে কি না
+      const probeUrls = [
+        'https://n6wxm.com/vignette.min.js',
+        'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+      ];
+
+      let blockedCount = 0;
+      await Promise.all(probeUrls.map(async (url) => {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 2500);
+        try {
+          await fetch(url + '?t=' + Date.now(), { mode: 'no-cors', cache: 'no-store', signal: controller.signal });
+        } catch (err) {
+          if (err && err.name !== 'AbortError') {
+            blockedCount++;
+          }
+        } finally {
+          clearTimeout(timer);
+        }
+      }));
+
+      return blockedCount >= 1;
+    }
+
+    function showAdblockWarning() {
+      const m = document.getElementById('adblockWarningModal');
+      if (m) m.style.display = 'flex';
+    }
+
+    function closeAdblockWarning() {
+      const m = document.getElementById('adblockWarningModal');
+      if (m) m.style.display = 'none';
+    }
+
+    async function recheckAdBlockerAndContinue() {
+      const btn = document.getElementById('adblockRetryBtn');
+      if (btn) { btn.disabled = true; btn.innerText = '⏳ চেক করা হচ্ছে...'; }
+      const blocked = await detectAdBlocker();
+      if (btn) { btn.disabled = false; btn.innerText = '🔄 AdBlocker বন্ধ করেছি (আবার দেখুন)'; }
+
+      if (blocked) {
+        alert('❌ এখনো AdBlocker বা Private DNS চালু আছে! অনুগ্রহ করে সেটি বন্ধ করে আবার চেষ্টা করুন।');
+      } else {
+        closeAdblockWarning();
+        resetUnlockFlowUI('✅ ধন্যবাদ! AdBlocker বন্ধ হয়েছে, এখন ডাউনলোড লিংক আনলক করুন:');
+      }
+    }
+
+    /* =========================================================
+       ৩. মূল সাইটের ফাংশনসমূহ
+       ========================================================= */
     function injectMonetagVignette() {
       if (!ADS_ENABLED || monetagVignetteInjected) return;
       monetagVignetteInjected = true;
@@ -523,19 +790,30 @@
       injectMonetagVignette();
     }
 
-    window.addEventListener('DOMContentLoaded', () => { setTimeout(() => hideSplashAndInit(), 2100); });
+    window.addEventListener('DOMContentLoaded', () => {
+      updateAllSaveUI();
+      setTimeout(() => hideSplashAndInit(), 2100);
+    });
 
     window.addEventListener('scroll', () => {
       const header = document.getElementById('topGlassHeader');
       if (window.scrollY > 40) header.classList.add('scrolled'); else header.classList.remove('scrolled');
     });
 
-    function handleUserReturnToSite() {
+    // বিজ্ঞাপন থেকে ব্যাক আসার সাথে সাথেই AdBlocker চেক + ভেরিফিকেশন
+    async function handleUserReturnToSite() {
       if (waitingReturnStep > 0 && document.getElementById('cineDetailView').style.display === 'block') {
         const step = waitingReturnStep;
         waitingReturnStep = 0;
         clearTimeout(returnFallbackTimer);
         returnFallbackTimer = null;
+
+        const hasAdBlock = await detectAdBlocker();
+        if (hasAdBlock) {
+          resetUnlockFlowUI('⚠️ আপনার ফোনে AdBlocker / Private DNS চালু আছে! বন্ধ করে আবার চেষ্টা করুন:');
+          showAdblockWarning();
+          return;
+        }
         openMonetagCountdownOverlay(step);
       }
     }
@@ -552,7 +830,6 @@
     function toggleClearBtn() { const input = document.getElementById('searchInput'), btn = document.getElementById('clearSearchBtn'); if (btn) btn.style.display = input.value.length > 0 ? 'flex' : 'none'; }
     function clearSearchInput() { document.getElementById('searchInput').value = ''; toggleClearBtn(); goHome(); }
 
-    // স্মার্ট ইমেজ লোডার (Postimages / হটলিংক ব্লক হলেও wsrv.nl দিয়ে ছবি আনবে)
     function handleImageError(img) {
       const orig = img.dataset.origSrc || img.getAttribute('src') || '';
       if (!img.dataset.retried && orig && /^https?:\/\//i.test(orig) && !orig.includes('wsrv.nl') && !orig.includes('via.placeholder.com')) {
@@ -574,7 +851,6 @@
     }
     function openEntryAd() { if (ADS_ENABLED) openSafeUrl(ENTRY_AD_URL); }
 
-    // এডমিন প্যানেল থেকে ads.json লোড ও কানেক্ট
     function loadAdsConfigFromGitHub() {
       fetch(`./ads.json?t=${Date.now()}`, { cache: 'no-store' })
         .then(r => { if (!r.ok) throw new Error('no ads.json'); return r.json(); })
@@ -601,7 +877,6 @@
         .catch(() => {});
     }
 
-    // এডমিন প্যানেলের CinePatch Engine (cinepatch.json) কানেক্ট
     function loadCinePatchesFromGitHub() {
       fetch(`./cinepatch.json?t=${Date.now()}`, { cache: 'no-store' })
         .then(r => { if (!r.ok) throw new Error('no cinepatch.json'); return r.json(); })
@@ -740,7 +1015,7 @@
           checkDirectMovieLink();
         })
         .catch(() => {
-          document.getElementById('recentMoviesGrid').innerHTML = '<div style="grid-column:span 3; text-align:center; padding:40px 10px; color:#ef4444;">ভিডিও লোড হতে সমস্যা হয়েছে!</div>';
+          document.getElementById('recentMoviesGrid').innerHTML = '<div style="grid-column: span 3; text-align: center; padding: 40px 10px; color: #ef4444;">ভিডিও লোড হতে সমস্যা হয়েছে!</div>';
         });
     }
 
@@ -838,7 +1113,10 @@
       const pinTag = m.pinned ? '<span class="pin-badge">📌 PINNED</span>' : '';
       const posterSrc = m.image || ('https://via.placeholder.com/300x450/12131a/e11d48?text=' + encodeURIComponent(m.title));
       const safeTitle = escapeHtml(m.title);
-      return `<div class="movie-card ${m.pinned ? 'is-pinned' : ''}" onclick="openCineDetail('${escapeHtml(m.id)}')"><div class="movie-poster-wrap"><div class="card-rating-badge"><span>★</span> ${escapeHtml(cleanRatingText(m.rating))}</div>${displayBadge ? `<span class="quality-badge ${badgeClass}">${escapeHtml(displayBadge)}</span>` : ''}${pinTag}<img src="${escapeHtml(posterSrc)}" data-orig-src="${escapeHtml(posterSrc)}" alt="${safeTitle}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this)"></div><div class="movie-info"><div class="movie-title" title="${safeTitle}">${safeTitle}</div><div class="movie-submeta">${escapeHtml(m.year||'2026')} · ${escapeHtml(m.category||'Viral')}</div></div></div>`;
+      const encId = encodeURIComponent(String(m.id));
+      const saved = isMovieSaved(m.id);
+
+      return `<div class="movie-card ${m.pinned ? 'is-pinned' : ''}" onclick="openCineDetail(decodeURIComponent('${encId}'))"><div class="movie-poster-wrap"><div class="card-rating-badge"><span>★</span> ${escapeHtml(cleanRatingText(m.rating))}</div>${displayBadge ? `<span class="quality-badge ${badgeClass}">${escapeHtml(displayBadge)}</span>` : ''}${pinTag}<button type="button" class="card-save-btn ${saved ? 'saved' : ''}" data-movie-id="${encId}" onclick="toggleSaveMovieById(decodeURIComponent('${encId}'), event)" title="Save Video">${saved ? '✓' : '🔖'}</button><img src="${escapeHtml(posterSrc)}" data-orig-src="${escapeHtml(posterSrc)}" alt="${safeTitle}" referrerpolicy="no-referrer" loading="lazy" onerror="handleImageError(this)"></div><div class="movie-info"><div class="movie-title" title="${safeTitle}">${safeTitle}</div><div class="movie-submeta">${escapeHtml(m.year||'2026')} · ${escapeHtml(m.category||'Viral')}</div></div></div>`;
     }
 
     function renderTrendingSlider(list) {
@@ -864,10 +1142,13 @@
         window.history.replaceState({}, '', window.location.pathname + '?page=' + p);
         renderRecentMovies(); window.scrollTo({ top: 0, behavior: 'smooth' });
       });
+      updateAllSaveUI();
     }
 
     function openSeeAll(type, event) {
       if (event) event.stopPropagation();
+      isViewingSaved = false;
+      setActiveBottomNav(type === 'trending' ? 'trending' : 'recent');
       document.getElementById('dropdownMenu').style.display = 'none';
       document.getElementById('heroBannerSection').style.display = 'none';
       document.getElementById('homeSectionsContainer').style.display = 'none';
@@ -890,10 +1171,13 @@
       if (fullListCurrentMovies.length === 0) { grid.innerHTML = '<p style="grid-column:span 3; text-align:center; color:#94a3b8; padding:40px;">কোনো ভিডিও পাওয়া যায়নি!</p>'; document.getElementById('fullListPaginationBar').style.display = 'none'; return; }
       grid.innerHTML = fullListCurrentMovies.slice((fullListPage - 1) * itemsPerPage, fullListPage * itemsPerPage).map(m => createMovieCardHTML(m, forceBadge)).join('');
       renderPagination(fullListCurrentMovies.length, fullListPage, 'fullListPaginationBar', (p) => { fullListPage = p; renderFullListPage(forceBadge); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+      updateAllSaveUI();
     }
 
     function goHome() {
       closeCineDetail();
+      isViewingSaved = false;
+      setActiveBottomNav('home');
       document.getElementById('fullListViewBlock').style.display = 'none';
       document.getElementById('heroBannerSection').style.display = 'block';
       document.getElementById('homeSectionsContainer').style.display = 'block';
@@ -918,6 +1202,7 @@
       const q = document.getElementById('searchInput').value.trim();
       if (!q) { goHome(); return; }
       searchDebounce = setTimeout(() => {
+        isViewingSaved = false;
         document.getElementById('heroBannerSection').style.display = 'none';
         document.getElementById('homeSectionsContainer').style.display = 'none';
         document.getElementById('fullListViewBlock').style.display = 'block';
@@ -933,6 +1218,7 @@
 
     function selectCategory(cat, event) {
       if (event) event.stopPropagation();
+      isViewingSaved = false;
       activeCategory = cat;
       document.getElementById('dropdownMenu').style.display = 'none';
       selectCategoryPill(cat);
@@ -956,7 +1242,7 @@
     document.addEventListener('click', () => { const m = document.getElementById('dropdownMenu'); if (m) m.style.display = 'none'; });
 
     function openCineDetail(id) {
-      const movieObj = allMovies.find(m => String(m.id) === String(id)) || fullListCurrentMovies.find(m => String(m.id) === String(id)) || heroMovies.find(m => String(m.id) === String(id));
+      const movieObj = findMovieByIdAnywhere(id);
       if (!movieObj) return;
       currentMovie = movieObj;
       if (document.getElementById('cineDetailView').style.display !== 'block') previousScrollPosition = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
@@ -973,7 +1259,7 @@
       document.getElementById('cineMovieTitle').innerText = currentMovie.title;
       document.getElementById('cineRatingChip').innerText = `⭐ ${cleanRatingText(currentMovie.rating)}`;
       document.getElementById('cineQualityChip').innerText = currentMovie.badge || '18+ HD';
-      document.getElementById('cineDetailsDescBox').innerHTML = currentMovie.details;
+      document.getElementById('cineDetailsDescBox').innerHTML = currentMovie.details || formatDetailsHTML(currentMovie);
 
       const watchBtn = document.getElementById('btnWatchOnline');
       if (watchBtn) watchBtn.style.display = currentMovie.watchUrl ? 'flex' : 'none';
@@ -988,6 +1274,8 @@
         document.getElementById('adUnlockBox').style.display = 'block';
       }
 
+      updateAllSaveUI();
+
       const detailView = document.getElementById('cineDetailView');
       detailView.style.display = 'block';
       detailView.scrollTop = 0;
@@ -999,6 +1287,7 @@
       localStorage.removeItem('ss_last_opened_id');
       clearMonetagAndTimers();
       closeWatchPlayer();
+      closeAdblockWarning();
       document.getElementById('cineDetailView').style.display = 'none';
       if (tg?.BackButton) tg.BackButton.hide();
       window.scrollTo({ top: previousScrollPosition, behavior: 'auto' });
@@ -1022,7 +1311,13 @@
       if (m) m.style.display = 'none';
     }
 
-    function scrollToDownload() { document.getElementById('downloadSectionBox').scrollIntoView({ behavior: 'smooth' }); }
+    async function scrollToDownload() {
+      document.getElementById('downloadSectionBox').scrollIntoView({ behavior: 'smooth' });
+      const hasAdBlock = await detectAdBlocker();
+      if (hasAdBlock) {
+        showAdblockWarning();
+      }
+    }
 
     function clearMonetagAndTimers() {
       clearInterval(monetagCountdownTimer); clearTimeout(returnFallbackTimer);
@@ -1081,7 +1376,7 @@
       else if (monetagActiveStep === 3) { currentUnlockStep = 4; if (btn) { btn.disabled = false; btn.innerText = '🔓 ৪র্থ ক্লিকে ডাউনলোড লিংক দেখুন'; } if (notice) notice.innerText = '🎉 ১০০% আনলক সম্পন্ন! নিচের বাটনে ক্লিক করে ডাউনলোড লিংক দেখুন:'; if (fill) fill.style.width = '100%'; }
     }
 
-    function handleAdUnlockStep() {
+    async function handleAdUnlockStep() {
       if (!currentMovie) return;
       const btn = document.getElementById('adStepBtn'), notice = document.getElementById('adStepNotice');
       if (!ADS_ENABLED || currentUnlockStep === 4) {
@@ -1090,12 +1385,32 @@
         document.getElementById('qualityContainer').style.display = 'flex';
         return;
       }
+
+      // ডাউনলোড বাটনে ক্লিক করার সাথে সাথে AdBlocker চেক
+      const hasAdBlock = await detectAdBlocker();
+      if (hasAdBlock) {
+        resetUnlockFlowUI('⚠️ AdBlocker / Private DNS চালু থাকায় ডাউনলোড আনলক হচ্ছে না!');
+        showAdblockWarning();
+        return;
+      }
+
       const stepToRun = currentUnlockStep; waitingReturnStep = stepToRun;
       if (btn) { btn.disabled = true; btn.innerText = '⏳ বিজ্ঞাপন দেখে ব্যাক আসুন...'; }
       if (notice) notice.innerText = `স্টেপ ${stepToRun}/৩: বিজ্ঞাপন ওপেন হয়েছে—ব্যাক এলেই ${toBnDigits(UNLOCK_WAIT_SEC)} সেকেন্ডের ভেরিফিকেশন চালু হবে।`;
       openSafeUrl(getAdsterraUrlForStep(stepToRun));
       clearTimeout(returnFallbackTimer);
-      returnFallbackTimer = setTimeout(() => { if (waitingReturnStep === stepToRun && document.visibilityState === 'visible') { waitingReturnStep = 0; openMonetagCountdownOverlay(stepToRun); } }, 1800);
+      returnFallbackTimer = setTimeout(async () => {
+        if (waitingReturnStep === stepToRun && document.visibilityState === 'visible') {
+          waitingReturnStep = 0;
+          const blockedNow = await detectAdBlocker();
+          if (blockedNow) {
+            resetUnlockFlowUI('⚠️ আপনার ফোনে AdBlocker চালু আছে! বন্ধ করে আবার চেষ্টা করুন:');
+            showAdblockWarning();
+            return;
+          }
+          openMonetagCountdownOverlay(stepToRun);
+        }
+      }, 1800);
     }
 
     function toggleEpisodePanel(idx) { const el = document.getElementById(`epQualities_${idx}`); if (el) el.style.display = (el.style.display === 'none') ? 'flex' : 'none'; }
@@ -1152,4 +1467,4 @@
     fetchMoviesFromGitHub();
   </script>
 </body>
-</html>
+      </html>
