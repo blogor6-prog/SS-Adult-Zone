@@ -214,14 +214,29 @@
     "id": 1795000204975,
     "title": "গ্রামের দেশি জি'নিস ..",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/kXVVXsww/6294026117479862999.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=94273722-a84f-48e8-93b4-4006513b5c4c",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=94273722-a84f-48e8-93b4-4006513b5c4c",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-17",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "17/12/2026, 23:25:44"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204974,
