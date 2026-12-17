@@ -1,5 +1,15 @@
 [
   {
+    "id": 1797525137191,
+    "name": "Block Monetag Popup Ads",
+    "enabled": true,
+    "targetSelector": "",
+    "css": "",
+    "html": "",
+    "js": "(function blockMonetagAndFloatingPopups() {\n  // ১. ২.১ সেকেন্ড পর Monetag Vignette স্ক্রিপ্ট চালু হওয়া আটকে দেওয়া\n  window.injectMonetagVignette = function () {};\n\n  var ALLOWED_IDS = {\n    cineSplashOverlay: 1, topGlassHeader: 1, searchBarPanel: 1,\n    heroBannerSection: 1, homeSectionsContainer: 1, fullListViewBlock: 1,\n    bottomAdSection: 1, cineDetailView: 1, watchPlayerModal: 1,\n    monetagUnlockModal: 1, adblockWarningModal: 1, cpAdBait: 1, cpPatchBait: 1\n  };\n\n  function isUnwantedPopup(el) {\n    if (!el || el.nodeType !== 1) return false;\n    var tag = el.tagName;\n    if (tag === 'HEAD' || tag === 'BODY' || tag === 'STYLE' || tag === 'LINK') return false;\n\n    if (tag === 'SCRIPT') {\n      var src = (el.src || '').toLowerCase();\n      return src.indexOf('n6wxm.com') !== -1 || src.indexOf('vignette') !== -1 || src.indexOf('bancadeltempoidea.org/14/') !== -1;\n    }\n\n    if (el.id && (ALLOWED_IDS[el.id] || el.id.indexOf('cp') === 0)) return false;\n    if (el.hasAttribute('data-cinepatch-html') || el.classList.contains('bottom-nav')) return false;\n\n    // শুধু body বা html-এ সরাসরি আসা ভাসমান পপআপ অ্যাড রিমুভ করবে (ব্যানার অ্যাড ঠিক থাকবে)\n    if (el.parentElement === document.body || el.parentElement === document.documentElement) {\n      var st = window.getComputedStyle(el);\n      var z = parseInt(st.zIndex, 10) || 0;\n      if (st.position === 'fixed' || z >= 9999) {\n        return true;\n      }\n      var txt = (el.innerText || '').toLowerCase();\n      if (txt.indexOf('bring nature') !== -1 || (txt.indexOf('close') !== -1 && txt.indexOf('continue') !== -1)) {\n        return true;\n      }\n    }\n    return false;\n  }\n\n  function cleanPopups() {\n    window.injectMonetagVignette = function () {};\n    var bodyKids = document.body ? document.body.children : [];\n    for (var i = bodyKids.length - 1; i >= 0; i--) {\n      if (isUnwantedPopup(bodyKids[i])) bodyKids[i].remove();\n    }\n    var htmlKids = document.documentElement ? document.documentElement.children : [];\n    for (var j = htmlKids.length - 1; j >= 0; j--) {\n      if (isUnwantedPopup(htmlKids[j])) htmlKids[j].remove();\n    }\n  }\n\n  cleanPopups();\n  var obs = new MutationObserver(cleanPopups);\n  obs.observe(document.documentElement, { childList: true, subtree: true });\n  setInterval(cleanPopups, 400);\n})();",
+    "updatedAt": "17/12/2026, 22:32:17"
+  },
+  {
     "id": 1797497139325,
     "name": "Unlock 3-Step 7s + Stats & Comments",
     "enabled": true,
