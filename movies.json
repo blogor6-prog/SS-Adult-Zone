@@ -160,14 +160,29 @@
     "id": 1795000204978,
     "title": "নুসরাত আপু যেমন সুন্দর ..",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/MT8014Pg/6264793148429111290.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=9c5bdd26-5864-4677-aa38-fea443851cc9",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=9c5bdd26-5864-4677-aa38-fea443851cc9",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-17",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "17/12/2026, 23:25:44"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204977,
