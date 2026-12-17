@@ -173,14 +173,29 @@
     "id": 1795000204977,
     "title": "New gf",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/sxTpd2jv/6280631368614089767.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=9b5684f8-31a0-44c7-a80d-def2761b7928",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=9b5684f8-31a0-44c7-a80d-def2761b7928",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-17",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "17/12/2026, 22:24:54"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204976,
