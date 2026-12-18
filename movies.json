@@ -1221,20 +1221,29 @@
     "id": 1795000204940,
     "title": "করা মালের করা কালেকশন",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/JnT8j36s/2026-10-11-02-08-37.jpg",
     "ad1": "https://auctionr.org/4/81600715177eea404486411b72771077",
     "ad2": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
-    "downloadUrl": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
-    "pinned": false,
-    "expiredLinks": [
+    "watchUrl": "",
+    "links": [
       {
-        "source": "Download HD",
-        "url": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
-        "code": "UNREACHABLE"
+        "link": "https://video-downloads.googleusercontent.com/ADGPM2m7g6oLpVsxvNkaDkJUn5XRh_B1QCc_tuI3MXGHP458-LX89bxsEqdKzvKlDJDfDCziUnuC8NSr3AvnzsZwaQZbKmHorfn6YJknNxaOo0dhovjX-4SIhu5F82xeppdaH6ybgvxVMIv4RhEz9mg_pKEQoWSByazgg1tivaqxyqxzATRrARYzeDoihmxgbWyvrclc8VPItNxGd2AXDMakgbBYguMtgvTSaPjtodwtENEISeWj798LVtYMz3UJSupffnIvj_qqFiqTNl-7HTIEN7iB0hbpFDNAvqBPx-Xx2vmSA6UZvij41fHWeBP9FJTdxyP61GaqhJ2zFoTdfViZiU0RrfnTzwN6xn7KH2QyaGJWYhAaPnEiosurRW3DaSYi62-CtgjoXo7EvNSMx-fXnqsAtxvJBW7O0zqKKOq6fCmWipCxPj8kZuWcnQX-gYmFINNLx4mTlTipZVQletrCvNWMQa5qANgxntoAT1RYdKvE-UWbdV5SJdzTfy-nt6xpgGzkjeCV5Q1IhWC84RztD_uB11A_MLWWem5ZaE80j0-12ohDva69ealHi4OJeThvbK1EtDpDVnvMDijiDtajgoP2dhL2UJ7pGjoUKNVZwT0GNfBOeREz63TTh_ERV323YLm26hddWtCPN_tUc6FikeZzKoEUNy9xjAYoUYWr6NO-BKElfPb5orHm0Vh3TwOyPyjkAg3zDLLQbTjjcb4EAl3LcxXILzd1QiQnS3yf1JIRsZlVOIJaLy5j7CzdRgRweRieVnxd97Xv1qSSrSjfTFdXhtQOTgKRDQ5kENNwW3ZFeBQx1q-9paLtuBiC7QvgX2hvzGZ7Vv5jy5xWRxxhkoxPSiG3cvdI3I1593NC4XiYw6bktqAakQYytrdvcNWYguzfelcXFvmjrUY9DFNmj3ecwFA1cWPHkSi8-stvaUOJqDOPYEVaBqxDB92w4FgTVLFpdZOhR5reKQ1MIpRSKTU-5sPoZAZ7r6BXTacTueHzEw8RBck1fKIJEMLA-Ta8oNA6wBVMS-1h5W2ekJhcA5v77pt5ZOFxME-hiWEpDwodZ6mErXjd4n_U_5iv0XNSe8TSEdizeoF2UJSNp0bHnz2XUA1X2nRQx5knu8XlIEFx42pG4_JAEe94dcQihNMJDYTTjigM0IDdQJaRbWJucCv-fsB5OB_z104hXfD6ILS2qvolgSXTzoFwQFMj5_k-c2KtxLur5ayAKaDCLn4vUmhx1ekZiFtYNGvtMg5Wa640LRI4oceb9ZAqaUxCxotuB08ww21o",
+        "label": "Download HD"
       }
     ],
-    "lastLinkCheck": "18/12/2026, 18:42:45"
+    "downloadUrl": "https://video-downloads.googleusercontent.com/ADGPM2m7g6oLpVsxvNkaDkJUn5XRh_B1QCc_tuI3MXGHP458-LX89bxsEqdKzvKlDJDfDCziUnuC8NSr3AvnzsZwaQZbKmHorfn6YJknNxaOo0dhovjX-4SIhu5F82xeppdaH6ybgvxVMIv4RhEz9mg_pKEQoWSByazgg1tivaqxyqxzATRrARYzeDoihmxgbWyvrclc8VPItNxGd2AXDMakgbBYguMtgvTSaPjtodwtENEISeWj798LVtYMz3UJSupffnIvj_qqFiqTNl-7HTIEN7iB0hbpFDNAvqBPx-Xx2vmSA6UZvij41fHWeBP9FJTdxyP61GaqhJ2zFoTdfViZiU0RrfnTzwN6xn7KH2QyaGJWYhAaPnEiosurRW3DaSYi62-CtgjoXo7EvNSMx-fXnqsAtxvJBW7O0zqKKOq6fCmWipCxPj8kZuWcnQX-gYmFINNLx4mTlTipZVQletrCvNWMQa5qANgxntoAT1RYdKvE-UWbdV5SJdzTfy-nt6xpgGzkjeCV5Q1IhWC84RztD_uB11A_MLWWem5ZaE80j0-12ohDva69ealHi4OJeThvbK1EtDpDVnvMDijiDtajgoP2dhL2UJ7pGjoUKNVZwT0GNfBOeREz63TTh_ERV323YLm26hddWtCPN_tUc6FikeZzKoEUNy9xjAYoUYWr6NO-BKElfPb5orHm0Vh3TwOyPyjkAg3zDLLQbTjjcb4EAl3LcxXILzd1QiQnS3yf1JIRsZlVOIJaLy5j7CzdRgRweRieVnxd97Xv1qSSrSjfTFdXhtQOTgKRDQ5kENNwW3ZFeBQx1q-9paLtuBiC7QvgX2hvzGZ7Vv5jy5xWRxxhkoxPSiG3cvdI3I1593NC4XiYw6bktqAakQYytrdvcNWYguzfelcXFvmjrUY9DFNmj3ecwFA1cWPHkSi8-stvaUOJqDOPYEVaBqxDB92w4FgTVLFpdZOhR5reKQ1MIpRSKTU-5sPoZAZ7r6BXTacTueHzEw8RBck1fKIJEMLA-Ta8oNA6wBVMS-1h5W2ekJhcA5v77pt5ZOFxME-hiWEpDwodZ6mErXjd4n_U_5iv0XNSe8TSEdizeoF2UJSNp0bHnz2XUA1X2nRQx5knu8XlIEFx42pG4_JAEe94dcQihNMJDYTTjigM0IDdQJaRbWJucCv-fsB5OB_z104hXfD6ILS2qvolgSXTzoFwQFMj5_k-c2KtxLur5ayAKaDCLn4vUmhx1ekZiFtYNGvtMg5Wa640LRI4oceb9ZAqaUxCxotuB08ww21o",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-18",
+    "draft": false,
+    "expiredLinks": [],
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204939,
