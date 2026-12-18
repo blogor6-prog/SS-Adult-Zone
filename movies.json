@@ -720,14 +720,29 @@
     "id": 1795000204958,
     "title": "বাঙালি নতুন ভাবি ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/PrYkf8G7/image1788196608.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=293069dd-19d1-478b-9caf-cbc70d3685e0",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=293069dd-19d1-478b-9caf-cbc70d3685e0",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-18",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "18/12/2026, 18:42:45"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204957,
