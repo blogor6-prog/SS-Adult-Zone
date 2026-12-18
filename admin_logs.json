@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797599484328,
+    "time": "18/12/2026, 19:11:24",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Update Ads",
+    "target": "ads.json",
+    "details": "Ads OFF"
+  },
+  {
     "id": 1797599476100,
     "time": "18/12/2026, 19:11:16",
     "admin": "Main Admin",
