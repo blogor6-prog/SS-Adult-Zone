@@ -440,14 +440,29 @@
     "id": 1795000204968,
     "title": "বর্তমানের ট্রেন্ডিং ভিডিও দেখুন🔥",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/k5ZJZPP7/image1786899893.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=ebf4a257-d20a-4ad6-8a52-4a75a03bb300",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=ebf4a257-d20a-4ad6-8a52-4a75a03bb300",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-18",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "18/12/2026, 17:42:18"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204967,
