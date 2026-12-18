@@ -496,14 +496,29 @@
     "id": 1795000204966,
     "title": "ব'য়ফ্রেন্ডকে সব কিছু ..",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/DyF2RcHJ/image1787072284.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=8bdeea66-88f3-4eb3-a13a-8375f317829c",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=8bdeea66-88f3-4eb3-a13a-8375f317829c",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-18",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "18/12/2026, 17:42:18"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204965,
