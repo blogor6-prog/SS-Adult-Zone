@@ -804,14 +804,29 @@
     "id": 1795000204955,
     "title": "গা'র্লফ্রেন্ডকে একা পেয়ে ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/tJtQ5LN5/image1788707041.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=251d9184-69dc-42e6-9a40-54c7e7897f7c",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=251d9184-69dc-42e6-9a40-54c7e7897f7c",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-18",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "18/12/2026, 18:42:45"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204954,
