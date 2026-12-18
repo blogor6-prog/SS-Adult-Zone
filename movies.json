@@ -832,14 +832,29 @@
     "id": 1795000204954,
     "title": "প্রতিবেশী ভা'বিকে ..",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/jjGXjCrV/image1788800110.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=8ac4e245-2ba3-4a8f-9d1a-5572439115b4",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=8ac4e245-2ba3-4a8f-9d1a-5572439115b4",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-18",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "18/12/2026, 18:42:45"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204953,
