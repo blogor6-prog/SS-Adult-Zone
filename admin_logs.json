@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797580614984,
+    "time": "18/12/2026, 13:56:54",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "VPN & AdBlock Guard",
+    "details": ""
+  },
+  {
     "id": 1797580612044,
     "time": "18/12/2026, 13:56:52",
     "admin": "Main Admin",
