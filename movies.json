@@ -272,14 +272,29 @@
     "id": 1795000204974,
     "title": "গা'র্লফ্রেন্ডকে ঘুরতে নিয়ে গিয়ে ....",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/0QWQ9KwX/image1785847422.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=e740070e-ffc5-4fb6-aaa6-5de557daa118",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=e740070e-ffc5-4fb6-aaa6-5de557daa118",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-18",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "18/12/2026, 17:42:18"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204973,
