@@ -1109,20 +1109,29 @@
     "id": 1795000204944,
     "title": "এতো বড় বড় পমপম মাথায় নষ্ট",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/K8NmZyPn/IMG-20261012-08581839.jpg",
     "ad1": "https://auctionr.org/4/81600715177eea404486411b72771077",
     "ad2": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
-    "downloadUrl": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
-    "pinned": false,
-    "expiredLinks": [
+    "watchUrl": "",
+    "links": [
       {
-        "source": "Download HD",
-        "url": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
-        "code": "UNREACHABLE"
+        "link": "https://video-downloads.googleusercontent.com/ADGPM2kyBH1M2_QsWd4mwqoc7Ox--Z4XBUWKeMM54eJqPcBVhsCNMBQfLq_5JQOPWRoVyYBF-EuYFRL8nWm5xPqd5j3CqM8hlVRuIu-KH-hbqeUGKb-FFPeSngyYYVIa0t0ULo4J8NLCMiox0gx1QAr1E9SXqNthcqkM20ClNrDoVq49VX2D6WOtx5X2oNA-GBUE0LQ7u2tKCeb_mpAcfRCcSLcS0_UuzyEeYq-rN-8Rwl2WOUNIQ2bUJw85aKlVehEj_D1nAn_KRjbZicxm015YZM9zl2LYCfVdWdPbSUMEir4kaadNpzQ8mx1XUUm2ri6P93F1zzYAFLTG9Hl4meAUcwGa85PcP3gfdA-l-t2H0vsZs1pYr_SSE3QDWZGadrjoJwGdxYIzvuCiISp5d_MSqBbhrDGgfMvztq4W_gkUJtDwh4LvcJ8__jTVxJlzhZdVgoY_jJb9nrtGkaf43k7Hw3V-SAtT8AIO41ijQ1Y3LKCGgQSZE62mtpaFUHgIAOHnLlV0_GMUqccTMS9FFTpINFAJ7qbG0tPxthHGcPnupEXWlH7fbHdwijK9gL_gKwg3KbdIJBHVKnq0CpsRRxp_Bw9FQ61w477R_ATujEPXf6xby1VEMSqyGZepyVxIxjvMgr-RRTLIOYQ7GvjLAxya7DiiDEM_kNV7y7FRRM-Ret6Di4YBrbYaJspHFvWC8CIsDyq_-Ne0L_Sh95_knauPCIUrBzBM8k2Hlc-M78u4shVVlF1aCSrAh1ZkeWwCUaHU_DRUeKZ3R0eaMoylDYKZecXEo4O8CKbpqwDLxPRiKhxLQu1XRuBZH2hfnRLiwcrr4H83JjkorVzIFnU87VGQ4gFSaoMXS0kqB-YtKXBrUJP_BJfBe8CxXMtQ5sKPrR3-KKZk0KeCW2uFEE3RRXv__--jEbTJ4g7jLJtRp7tobYue4ESUeSuNaQu0Mh2q5mhZ9MgvKmA-JFvvZo74sTZCEOroigSICEdvzUh-Vo2wNCqmLm62w6PF0vcBZ3oRh680KFzUz5sQDJdcI7-f_AQIbzEnl-xFocMf-u20X9dWvYpGRiS7w0VkhH5whLzCKFpNd9E-LcTvePCBijBuhGAworCmbPqqmFuFG29tgfLCVlz9J-_IGMFCN6Fv3atbEkzvhaUHwZTID6JSbdL1WkTu7Eaf0evW8u2JV4TI_vtt3byHZ7hOXkGpu1V0lK-hec6C9_6KAR_RP-ijmwYVrUYIhB3wF2ruZVLgewi-3cAGJ7H5ES9TJ-XzcS3jE9OlXmFTOPrL0zRP",
+        "label": "Download HD"
       }
     ],
-    "lastLinkCheck": "18/12/2026, 18:42:45"
+    "downloadUrl": "https://video-downloads.googleusercontent.com/ADGPM2kyBH1M2_QsWd4mwqoc7Ox--Z4XBUWKeMM54eJqPcBVhsCNMBQfLq_5JQOPWRoVyYBF-EuYFRL8nWm5xPqd5j3CqM8hlVRuIu-KH-hbqeUGKb-FFPeSngyYYVIa0t0ULo4J8NLCMiox0gx1QAr1E9SXqNthcqkM20ClNrDoVq49VX2D6WOtx5X2oNA-GBUE0LQ7u2tKCeb_mpAcfRCcSLcS0_UuzyEeYq-rN-8Rwl2WOUNIQ2bUJw85aKlVehEj_D1nAn_KRjbZicxm015YZM9zl2LYCfVdWdPbSUMEir4kaadNpzQ8mx1XUUm2ri6P93F1zzYAFLTG9Hl4meAUcwGa85PcP3gfdA-l-t2H0vsZs1pYr_SSE3QDWZGadrjoJwGdxYIzvuCiISp5d_MSqBbhrDGgfMvztq4W_gkUJtDwh4LvcJ8__jTVxJlzhZdVgoY_jJb9nrtGkaf43k7Hw3V-SAtT8AIO41ijQ1Y3LKCGgQSZE62mtpaFUHgIAOHnLlV0_GMUqccTMS9FFTpINFAJ7qbG0tPxthHGcPnupEXWlH7fbHdwijK9gL_gKwg3KbdIJBHVKnq0CpsRRxp_Bw9FQ61w477R_ATujEPXf6xby1VEMSqyGZepyVxIxjvMgr-RRTLIOYQ7GvjLAxya7DiiDEM_kNV7y7FRRM-Ret6Di4YBrbYaJspHFvWC8CIsDyq_-Ne0L_Sh95_knauPCIUrBzBM8k2Hlc-M78u4shVVlF1aCSrAh1ZkeWwCUaHU_DRUeKZ3R0eaMoylDYKZecXEo4O8CKbpqwDLxPRiKhxLQu1XRuBZH2hfnRLiwcrr4H83JjkorVzIFnU87VGQ4gFSaoMXS0kqB-YtKXBrUJP_BJfBe8CxXMtQ5sKPrR3-KKZk0KeCW2uFEE3RRXv__--jEbTJ4g7jLJtRp7tobYue4ESUeSuNaQu0Mh2q5mhZ9MgvKmA-JFvvZo74sTZCEOroigSICEdvzUh-Vo2wNCqmLm62w6PF0vcBZ3oRh680KFzUz5sQDJdcI7-f_AQIbzEnl-xFocMf-u20X9dWvYpGRiS7w0VkhH5whLzCKFpNd9E-LcTvePCBijBuhGAworCmbPqqmFuFG29tgfLCVlz9J-_IGMFCN6Fv3atbEkzvhaUHwZTID6JSbdL1WkTu7Eaf0evW8u2JV4TI_vtt3byHZ7hOXkGpu1V0lK-hec6C9_6KAR_RP-ijmwYVrUYIhB3wF2ruZVLgewi-3cAGJ7H5ES9TJ-XzcS3jE9OlXmFTOPrL0zRP",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-18",
+    "draft": false,
+    "expiredLinks": [],
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204943,
