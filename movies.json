@@ -860,14 +860,29 @@
     "id": 1795000204953,
     "title": "বাংলাদেশী টিকটকার ..",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/wxFmf3bK/image1788972115-(1).jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=bf23d157-d2fd-4712-a349-1c7c340742dd",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=bf23d157-d2fd-4712-a349-1c7c340742dd",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-18",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "18/12/2026, 18:42:45"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204952,
