@@ -300,14 +300,29 @@
     "id": 1795000204973,
     "title": "মেরি আপুর ডা'ব দে'খে ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/XYfYpz5x/image1786380268.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=1a58aa16-6e51-4b30-9cb9-5017c75ca4a7",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=1a58aa16-6e51-4b30-9cb9-5017c75ca4a7",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-18",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "18/12/2026, 17:42:18"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204972,
