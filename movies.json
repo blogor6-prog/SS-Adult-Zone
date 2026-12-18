@@ -664,14 +664,29 @@
     "id": 1795000204960,
     "title": "প্র'বাসী ভা'বির ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/ZRbqpxmC/image1787850770.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=fc2bbea3-1405-4921-9ed1-dc9f2d8b41b4",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=fc2bbea3-1405-4921-9ed1-dc9f2d8b41b4",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-18",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "18/12/2026, 18:42:45"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204959,
