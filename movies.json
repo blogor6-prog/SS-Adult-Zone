@@ -580,14 +580,29 @@
     "id": 1795000204963,
     "title": "বাংলাদেশী Sumaiya saeed ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/qq49D1RL/image1787416050.jpg",
     "ad1": "",
     "ad2": "",
-    "downloadUrl": "#",
-    "pinned": false,
+    "watchUrl": "",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=cc9b5405-1ac5-443c-a5e9-bb458416d142",
+        "label": "720p"
+      }
+    ],
+    "downloadUrl": "https://t.me/vitarvideo_bot?start=cc9b5405-1ac5-443c-a5e9-bb458416d142",
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-18",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "18/12/2026, 17:42:18"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204962,
