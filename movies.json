@@ -42,7 +42,7 @@
     "image": "https://i.postimg.cc/TwQh1rBL/IMG-20261207-09023328-(1).jpg",
     "ad1": "",
     "ad2": "",
-    "watchUrl": "বাংলা",
+    "watchUrl": "",
     "links": [
       {
         "link": "https://t.me/vitarvideo_bot?start=5f011c66-a3c7-4106-9d1d-e639d3ce3cf6",
@@ -56,14 +56,8 @@
     "releaseDate": "2026-12-18",
     "addedDate": "2026-12-18",
     "draft": false,
-    "expiredLinks": [
-      {
-        "source": "Watch Online",
-        "url": "বাংলা",
-        "code": "BAD_URL"
-      }
-    ],
-    "lastLinkCheck": "19/12/2026, 13:54:15"
+    "expiredLinks": [],
+    "lastLinkCheck": ""
   },
   {
     "id": 1797609889402,
