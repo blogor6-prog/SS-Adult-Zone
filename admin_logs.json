@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797670647509,
+    "time": "19/12/2026, 14:57:27",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "Report & Request Buttons",
+    "details": ""
+  },
+  {
     "id": 1797670051076,
     "time": "19/12/2026, 14:47:31",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "CinePatch Engine",
     "target": "Telegram Privacy Button Text",
     "details": "Active"
-  },
-  {
-    "id": 1797058541772,
-    "time": "12/12/2026, 12:55:41",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Link Scan",
-    "target": "সব 105টি ভিডিও",
-    "details": "26টি ভিডিওতে নষ্ট লিংক"
   }
 ]
