@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797668531227,
+    "time": "19/12/2026, 14:22:11",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "Red-Blue Tutorial Button",
+    "details": "Active"
+  },
+  {
     "id": 1797668510410,
     "time": "19/12/2026, 14:21:50",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "WhatsApp Photo Post",
     "target": "তমা আপুর বয়ফ্রেন্ড ...",
     "details": "With Poster"
-  },
-  {
-    "id": 1797051362480,
-    "time": "12/12/2026, 10:56:02",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "AdminPatch Engine",
-    "target": "WhatsApp Auto Poster",
-    "details": "Active"
   }
 ]
