@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797670652870,
+    "time": "19/12/2026, 14:57:32",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "Gmail Problem Report",
+    "details": ""
+  },
+  {
     "id": 1797670647509,
     "time": "19/12/2026, 14:57:27",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Edit Video",
     "target": "বৌদির প'রকীয়া ...",
     "details": "Published"
-  },
-  {
-    "id": 1797058550742,
-    "time": "12/12/2026, 12:55:50",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "Telegram Privacy Button Text",
-    "details": "Active"
   }
 ]
