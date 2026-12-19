@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797667098635,
+    "time": "19/12/2026, 13:58:18",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "Live Online Visitors Tracker",
+    "details": "Active"
+  },
+  {
     "id": 1797666885993,
     "time": "19/12/2026, 13:54:45",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Telegram Photo Post",
     "target": "তানিশা আপুর গাছের আম ...",
-    "details": "@supersp49"
-  },
-  {
-    "id": 1796981772954,
-    "time": "11/12/2026, 15:36:12",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Telegram Photo Post",
-    "target": "পাশের বাসার ভা'বীর সাথে ...",
     "details": "@supersp49"
   }
 ]
