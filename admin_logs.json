@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797669809198,
+    "time": "19/12/2026, 14:43:29",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "Red-Blue Tutorial Button",
+    "details": "Active"
+  },
+  {
     "id": 1797669792323,
     "time": "19/12/2026, 14:43:12",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Update Ads",
     "target": "ads.json",
     "details": "Ads OFF"
-  },
-  {
-    "id": 1797052463980,
-    "time": "12/12/2026, 11:14:23",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "AdminPatch Engine",
-    "target": "WhatsApp Auto Poster",
-    "details": "Active"
   }
 ]
