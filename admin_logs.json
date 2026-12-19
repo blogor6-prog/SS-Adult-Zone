@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797671505716,
+    "time": "19/12/2026, 15:11:45",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "AdminPatch Engine",
+    "target": "(() => {   // টপবারে Live 5s ব্যাজ যোগ করা   const topRight = document.querySelector(\".topbar-right\");   if (topRight && !document.getElementById(\"ssAdminLive5sPill\")) {     const pill = document.createElement(\"span\");     pill.id = \"ssAdminLive5sPill\";     pill.innerText = \"🟢 Live 5s\";     pill.title = \"প্রতি ৫ সেকেন্ডে লাইভ আপডেট হচ্ছে (ক্লিক করলে এখনই রিফ্রেশ হবে)\";     Object.assign(pill.style, {       background: \"rgba(34, 197, 94, 0.16)\",       border: \"1px solid rgba(34, 197, 94, 0.45)\",       color: \"#4ade80\",       padding: \"4px 8px\",       borderRadius: \"999px\",       fontSize: \"11px\",       fontWeight: \"800\",       cursor: \"pointer\",       whiteSpace: \"nowrap\"     });     pill.onclick = () => runLiveRefresh(true);     topRight.insertBefore(pill, topRight.firstChild);   }    let tickCount = 0;   let isRefreshing = false;    async function runLiveRefresh(manual = false) {     const shell = document.getElementById(\"adminShell\");     if (!shell || shell.style.display === \"none\") return;     if (!manual && document.visibilityState !== \"visible\") return;     if (isRefreshing) return;     isRefreshing = true;      const pill = document.getElementById(\"ssAdminLive5sPill\");     if (pill) pill.style.opacity = \"0.55\";      try {       const tasks = [];       if (typeof window.__ssLoadLiveUsers === \"function\") tasks.push(window.__ssLoadLiveUsers());       if (typeof window.__ssLoadDlStats === \"function\") tasks.push(window.__ssLoadDlStats());       if (typeof window.__ssLoadSearchTrends === \"function\") tasks.push(window.__ssLoadSearchTrends());       if (typeof window.__ssLoadUserReports === \"function\") tasks.push(window.__ssLoadUserReports());       await Promise.allSettled(tasks);        // প্রতি ৬০ সেকেন্ডে (১২তম সাইকেলে) ব্যাকগ্রাউন্ডে movies.json চেক (এডিটর বন্ধ থাকলে)       tickCount++;       const editingOpen = [\"tabEditor\", \"tabCinePatch\", \"tabAdminPatch\", \"tabAds\", \"tabSettings\"]         .some(id => document.getElementById(id)?.style.display === \"block\");        if ((manual || tickCount % 12 === 0) && !editingOpen && typeof window.ghGetJson === \"function\" && !window.isScanningNow) {         try {           const res = await window.ghGetJson(\"movies.json\", []);           if (res && res.sha && typeof shaMap !== \"undefined\" && res.sha !== shaMap.movies) {             allMovies = Array.isArray(res.data) ? res.data : [];             shaMap.movies = res.sha;             if (typeof renderDashboardStats === \"function\") renderDashboardStats();             if (typeof renderExpiredSummary === \"function\") renderExpiredSummary();             if (typeof renderMoviesTable === \"function\") renderMoviesTable();           }         } catch (e) {}       }     } finally {       isRefreshing = false;       if (pill) pill.style.opacity = \"1\";     }   }    // অ্যাডমিনে ঢোকার সাথে সাথেই রান করা   runLiveRefresh(true);    // লগইন করার সাথে সাথেই অটো রিফ্রেশ ট্রিগার করা   const shellEl = document.getElementById(\"adminShell\");   if (shellEl && !window.__ssAdminShellObs) {     window.__ssAdminShellObs = true;     new MutationObserver(() => {       if (shellEl.style.display === \"block\") runLiveRefresh(true);     }).observe(shellEl, { attributes: true, attributeFilter: [\"style\"] });   }    // পুরোনো টাইমার থাকলে পরিষ্কার করে প্রতি ৫ সেকেন্ডে চালু করা   if (window.__ssAdmin5sLoop) clearInterval(window.__ssAdmin5sLoop);   window.__ssAdmin5sLoop = setInterval(() => runLiveRefresh(false), 5000); })();",
+    "details": "Active"
+  },
+  {
     "id": 1797670714081,
     "time": "19/12/2026, 14:58:34",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "CinePatch Engine",
     "target": "Save Video Option",
     "details": "Active"
-  },
-  {
-    "id": 1797492036467,
-    "time": "17/12/2026, 13:20:36",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Link Scan",
-    "target": "সব 105টি ভিডিও",
-    "details": "26টি ভিডিওতে নষ্ট লিংক"
   }
 ]
