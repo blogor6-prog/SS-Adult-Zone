@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797667497631,
+    "time": "19/12/2026, 14:04:57",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "AdminPatch Engine",
+    "target": "Search Trend Viewer",
+    "details": "Active"
+  },
+  {
     "id": 1797667471071,
     "time": "19/12/2026, 14:04:31",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Link Scan",
     "target": "সব 105টি ভিডিও",
     "details": "0টি ভিডিওতে নষ্ট লিংক"
-  },
-  {
-    "id": 1796981910939,
-    "time": "11/12/2026, 15:38:30",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Update Ads",
-    "target": "ads.json",
-    "details": "ON (5s)"
   }
 ]
