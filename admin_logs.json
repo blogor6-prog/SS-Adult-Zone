@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797685265624,
+    "time": "19/12/2026, 19:01:05",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Photo Post",
+    "target": "নদী আপুর যে ঝাল ..",
+    "details": "@supersp49"
+  },
+  {
     "id": 1797685260634,
     "time": "19/12/2026, 19:01:00",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "CinePatch Engine",
     "target": "Unlock 3-Step 7s + Stats & Comments",
     "details": "Active"
-  },
-  {
-    "id": 1797495824370,
-    "time": "17/12/2026, 14:23:44",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Delete CinePatch",
-    "target": "Bottom Nav Saved & Video",
-    "details": ""
   }
 ]
