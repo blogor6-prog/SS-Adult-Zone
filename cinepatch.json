@@ -1,5 +1,15 @@
 [
   {
+    "id": 1797667469217,
+    "name": "Search Trend Tracker",
+    "enabled": true,
+    "targetSelector": "",
+    "css": "",
+    "html": "",
+    "js": "(() => {\n  if (window.__ssSearchTrendTracker) return;\n  window.__ssSearchTrendTracker = true;\n\n  const DB_URL = \"https://ss-viral-zone-default-rtdb.firebaseio.com\";\n  const getBDDate = () => new Date(Date.now() + 6 * 3600 * 1000).toISOString().slice(0, 10);\n  const safeKey = (s) => (s || \"\").toString().trim().toLowerCase().replace(/[.#$\\[\\]\\/\\\\?&=]+/g, \"_\").replace(/\\s+/g, \"_\").slice(0, 80);\n\n  const searchInp = document.getElementById(\"searchInput\");\n  if (!searchInp) return;\n\n  let sTimer = null, lastQuery = \"\";\n  searchInp.addEventListener(\"input\", () => {\n    clearTimeout(sTimer);\n    sTimer = setTimeout(() => {\n      const q = searchInp.value.trim();\n      if (q.length < 2 || q.toLowerCase() === lastQuery) return;\n      lastQuery = q.toLowerCase();\n      const sKey = safeKey(q);\n      if (!sKey) return;\n      const body = JSON.stringify({ term: q.slice(0, 80), count: { \".sv\": { increment: 1 } } });\n      fetch(`${DB_URL}/search_stats/daily/${getBDDate()}/${encodeURIComponent(sKey)}.json`, { method: \"PATCH\", headers: { \"Content-Type\": \"application/json\" }, body }).catch(() => {});\n      fetch(`${DB_URL}/search_stats/all_time/${encodeURIComponent(sKey)}.json`, { method: \"PATCH\", headers: { \"Content-Type\": \"application/json\" }, body }).catch(() => {});\n    }, 1300);\n  });\n})();",
+    "updatedAt": "19/12/2026, 14:04:29"
+  },
+  {
     "id": 1797667096669,
     "name": "Live Online Visitors Tracker",
     "enabled": true,
