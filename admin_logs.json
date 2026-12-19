@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797669446152,
+    "time": "19/12/2026, 14:37:26",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "Red-Blue Tutorial Button",
+    "details": "Active"
+  },
+  {
     "id": 1797669117031,
     "time": "19/12/2026, 14:31:57",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "WhatsApp HD Photo Post",
     "target": "তানিশা আপুর গাছের আম ...",
     "details": "HD Poster"
-  },
-  {
-    "id": 1797052232079,
-    "time": "12/12/2026, 11:10:32",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "AdminPatch Engine",
-    "target": "WhatsApp Auto Poster",
-    "details": "Active"
   }
 ]
