@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797685260634,
+    "time": "19/12/2026, 19:01:00",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Photo Post",
+    "target": "এত সুন্দর গা'র্লফ্রেন্ড ...",
+    "details": "@supersp49"
+  },
+  {
     "id": 1797685259128,
     "time": "19/12/2026, 19:00:59",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Delete CinePatch",
     "target": "Bottom Nav Saved & Video",
     "details": ""
-  },
-  {
-    "id": 1797495815942,
-    "time": "17/12/2026, 14:23:35",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Link Scan",
-    "target": "সব 105টি ভিডিও",
-    "details": "26টি ভিডিওতে নষ্ট লিংক"
   }
 ]
