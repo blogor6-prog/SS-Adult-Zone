@@ -2,7 +2,7 @@
   {
     "id": 1797611122968,
     "name": "Auto Default Movie Form",
-    "enabled": false,
+    "enabled": true,
     "targetSelector": "",
     "css": "",
     "html": "",
