@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797735616860,
+    "time": "20/12/2026, 09:00:16",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Link Scan",
+    "target": "সব 111টি ভিডিও",
+    "details": "0টি ভিডিওতে নষ্ট লিংক"
+  },
+  {
     "id": 1797686430929,
     "time": "19/12/2026, 19:20:30",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Link Scan",
     "target": "সব 105টি ভিডিও",
     "details": "0টি ভিডিওতে নষ্ট লিংক"
-  },
-  {
-    "id": 1797517103078,
-    "time": "17/12/2026, 20:18:23",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Update Ads",
-    "target": "ads.json",
-    "details": "Ads OFF"
   }
 ]
