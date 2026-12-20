@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797753767675,
+    "time": "20/12/2026, 14:02:47",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Link Scan",
+    "target": "সব 111টি ভিডিও",
+    "details": "0টি ভিডিওতে নষ্ট লিংক"
+  },
+  {
     "id": 1797740224187,
     "time": "20/12/2026, 10:17:04",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Update Ads",
     "target": "ads.json",
     "details": "ON (5s)"
-  },
-  {
-    "id": 1797518726290,
-    "time": "17/12/2026, 20:45:26",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "Unlock 3-Step 7s + Stats & Comments",
-    "details": "Active"
   }
 ]
