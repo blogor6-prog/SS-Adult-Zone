@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797784198511,
+    "time": "20/12/2026, 22:29:58",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "Netlify Domain Adsterra Ads",
+    "details": ""
+  },
+  {
     "id": 1797783709020,
     "time": "20/12/2026, 22:21:49",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Edit Video",
     "target": "New gf",
     "details": "Published"
-  },
-  {
-    "id": 1797525139852,
-    "time": "17/12/2026, 22:32:19",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "Block Monetag Popup Ads",
-    "details": "Active"
   }
 ]
