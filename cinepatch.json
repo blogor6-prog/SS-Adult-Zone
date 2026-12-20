@@ -1,5 +1,15 @@
 [
   {
+    "id": 1797778850885,
+    "name": "Floating Bottom Nav & Netlify Fix",
+    "enabled": true,
+    "targetSelector": "",
+    "css": "",
+    "html": "",
+    "js": "(function(){\n  if (window.__ssFloatNavApplied) return;\n  window.__ssFloatNavApplied = true;\n\n  function applyFloatingNav() {\n    document.body.style.setProperty('padding-bottom', '125px', 'important');\n\n    // 1) Find the bottom navigation bar automatically (keeps all icons/labels/actions intact)\n    const candidates = document.querySelectorAll('nav, footer, div');\n    for (const el of candidates) {\n      const cs = getComputedStyle(el);\n      if (cs.position !== 'fixed') continue;\n      const r = el.getBoundingClientRect();\n      if (r.height < 40 || r.height > 100 || r.width < window.innerWidth * 0.65) continue;\n      if (r.bottom < window.innerHeight - 20) continue;\n\n      const txt = (el.textContent || '').toLowerCase();\n      if (txt.includes('netlify')) continue;\n      const hits = ['home', 'trending', 'watchlist', 'profile'].filter(k => txt.includes(k)).length;\n      if (hits >= 2) {\n        el.style.setProperty('position', 'fixed', 'important');\n        el.style.setProperty('left', '12px', 'important');\n        el.style.setProperty('right', '12px', 'important');\n        el.style.setProperty('bottom', '52px', 'important');\n        el.style.setProperty('width', 'auto', 'important');\n        el.style.setProperty('max-width', '520px', 'important');\n        el.style.setProperty('margin', '0 auto', 'important');\n        el.style.setProperty('border-radius', '9999px', 'important');\n        el.style.setProperty('background', 'rgba(18, 19, 24, 0.88)', 'important');\n        el.style.setProperty('backdrop-filter', 'blur(20px)', 'important');\n        el.style.setProperty('-webkit-backdrop-filter', 'blur(20px)', 'important');\n        el.style.setProperty('border', '1px solid rgba(255, 255, 255, 0.14)', 'important');\n        el.style.setProperty('box-shadow', '0 12px 35px rgba(0, 0, 0, 0.85)', 'important');\n        el.style.setProperty('padding', '6px 10px', 'important');\n        el.style.setProperty('z-index', '999', 'important');\n        break;\n      }\n    }\n\n    // 2) Lift the floating Request/Report button neatly above the pill\n    document.querySelectorAll('a, button, div').forEach(el => {\n      const cs = getComputedStyle(el);\n      if (cs.position !== 'fixed') return;\n      const r = el.getBoundingClientRect();\n      if (r.height > 85 || r.width > 260) return;\n      const t = el.textContent || '';\n      if (t.includes('রিকোয়েস্ট') || t.includes('সমস্যা')) {\n        el.style.setProperty('bottom', '118px', 'important');\n        el.style.setProperty('z-index', '998', 'important');\n      }\n    });\n  }\n\n  applyFloatingNav();\n  setTimeout(applyFloatingNav, 600);\n  setTimeout(applyFloatingNav, 1500);\n  window.addEventListener('resize', applyFloatingNav);\n})();",
+    "updatedAt": "20/12/2026, 21:00:50"
+  },
+  {
     "id": 1797673890952,
     "name": "Netlify Domain Adsterra Ads",
     "enabled": true,
