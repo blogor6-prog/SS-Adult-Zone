@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797866655615,
+    "time": "21/12/2026, 21:24:15",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "ss-protect-links-posters",
+    "details": "Active"
+  },
+  {
     "id": 1797863554682,
     "time": "21/12/2026, 20:32:34",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Edit Video",
     "target": "গা'র্লফ্রেন্ডকে ঘুরতে নিয়ে গিয়ে ....",
     "details": "Published"
-  },
-  {
-    "id": 1797594141808,
-    "time": "18/12/2026, 17:42:21",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Link Scan",
-    "target": "সব 105টি ভিডিও",
-    "details": "26টি ভিডিওতে নষ্ট লিংক"
   }
 ]
