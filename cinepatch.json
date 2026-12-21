@@ -2,7 +2,7 @@
   {
     "id": 1797844258226,
     "name": "ss-direct-movie-opener",
-    "enabled": false,
+    "enabled": true,
     "targetSelector": "",
     "css": "",
     "html": "",
