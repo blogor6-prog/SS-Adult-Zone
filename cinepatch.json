@@ -1,5 +1,15 @@
 [
   {
+    "id": 1797844258226,
+    "name": "ss-direct-movie-opener",
+    "enabled": true,
+    "targetSelector": "",
+    "css": "",
+    "html": "",
+    "js": "(function () {\n  var p = new URLSearchParams(window.location.search);\n  var targetId = p.get(\"id\");\n  var targetTitle = p.get(\"title\");\n  if (!targetId && !targetTitle) return;\n\n  if (typeof window.hideSplashAndInit === \"function\") {\n    window.hideSplashAndInit();\n  }\n\n  var attempts = 0;\n  var timer = setInterval(function () {\n    attempts++;\n    if (typeof allMovies !== \"undefined\" && Array.isArray(allMovies) && allMovies.length > 0) {\n      var found = null;\n      if (targetId) {\n        found = allMovies.find(function (m) { return String(m.id) === String(targetId); });\n      }\n      if (!found && targetTitle) {\n        var tLow = targetTitle.trim().toLowerCase();\n        found = allMovies.find(function (m) { return (m.title || \"\").trim().toLowerCase() === tLow; })\n          || allMovies.find(function (m) { return (m.title || \"\").toLowerCase().indexOf(tLow) !== -1; });\n      }\n      if (found && typeof window.openCineDetail === \"function\") {\n        clearInterval(timer);\n        window.openCineDetail(found.id);\n        return;\n      }\n    }\n    if (attempts > 40) clearInterval(timer);\n  }, 200);\n})();",
+    "updatedAt": "21/12/2026, 15:10:58"
+  },
+  {
     "id": 1797778850885,
     "name": "floating-a2z-bottom-nav",
     "enabled": true,
