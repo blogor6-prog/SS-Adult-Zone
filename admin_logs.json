@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797832427345,
+    "time": "21/12/2026, 11:53:47",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "ss-visitor-activity-",
+    "details": ""
+  },
+  {
     "id": 1797832342862,
     "time": "21/12/2026, 11:52:22",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "CinePatch Engine",
     "target": "Unlock 3-Step 7s + Stats & Comments",
     "details": "Active"
-  },
-  {
-    "id": 1797529836926,
-    "time": "17/12/2026, 23:50:36",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Video",
-    "target": "গা'র্লফ্রেন্ডকে ...",
-    "details": "Published"
   }
 ]
