@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797832435738,
+    "time": "21/12/2026, 11:53:55",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete AdminPatch",
+    "target": "ss-admin-activity-panel",
+    "details": ""
+  },
+  {
     "id": 1797832427345,
     "time": "21/12/2026, 11:53:47",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "CinePatch Engine",
     "target": "Auto Refresh 2m & Mobile Back Fix",
-    "details": "Active"
-  },
-  {
-    "id": 1797530301081,
-    "time": "17/12/2026, 23:58:21",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "Unlock 3-Step 7s + Stats & Comments",
     "details": "Active"
   }
 ]
