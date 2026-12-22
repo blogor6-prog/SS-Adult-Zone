@@ -2,7 +2,7 @@
   {
     "id": 1797954229555,
     "name": "ss-download-adblock-helper",
-    "enabled": true,
+    "enabled": false,
     "targetSelector": "",
     "css": "",
     "html": "",
