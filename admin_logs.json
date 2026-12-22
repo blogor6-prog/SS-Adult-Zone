@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797979660290,
+    "time": "23/12/2026, 04:47:40",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "ss-protect-links-posters",
+    "details": "Active"
+  },
+  {
     "id": 1797979012176,
     "time": "23/12/2026, 04:36:52",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Add Video",
     "target": "ভাবিকে কলা বাগানে এনে চোদাচুদি করলাম",
     "details": "Published"
-  },
-  {
-    "id": 1797608952905,
-    "time": "18/12/2026, 21:49:12",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Link Scan",
-    "target": "সব 105টি ভিডিও",
-    "details": "0টি ভিডিওতে নষ্ট লিংক"
   }
 ]
