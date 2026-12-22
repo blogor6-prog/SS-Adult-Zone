@@ -12,7 +12,7 @@
   {
     "id": 1797945942351,
     "name": "ss-tg-watch-download-buttons",
-    "enabled": false,
+    "enabled": true,
     "targetSelector": "",
     "css": "",
     "html": "",
