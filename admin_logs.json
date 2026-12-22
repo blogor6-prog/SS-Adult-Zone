@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797979012176,
+    "time": "23/12/2026, 04:36:52",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete AdminPatch",
+    "target": "ss-protect-links-posters",
+    "details": ""
+  },
+  {
     "id": 1797978999999,
     "time": "23/12/2026, 04:36:39",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Link Scan",
     "target": "সব 105টি ভিডিও",
     "details": "0টি ভিডিওতে নষ্ট লিংক"
-  },
-  {
-    "id": 1797604339143,
-    "time": "18/12/2026, 20:32:19",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "SS Viral Master System",
-    "details": "Active"
   }
 ]
