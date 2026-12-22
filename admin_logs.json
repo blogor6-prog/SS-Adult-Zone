@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797945117824,
+    "time": "22/12/2026, 19:11:57",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete AdminPatch",
+    "target": "SS-admin-telegram-autopost",
+    "details": ""
+  },
+  {
     "id": 1797945074475,
     "time": "22/12/2026, 19:11:14",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Edit Video",
     "target": "বাংলাদেশি বৌ'দির..",
-    "details": "Published"
-  },
-  {
-    "id": 1797597250110,
-    "time": "18/12/2026, 18:34:10",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Video",
-    "target": "সেই লেভেলের ..",
     "details": "Published"
   }
 ]
