@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797955690921,
+    "time": "22/12/2026, 22:08:10",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "ss-download-adblock-helper",
+    "details": ""
+  },
+  {
     "id": 1797955680986,
     "time": "22/12/2026, 22:08:00",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Edit Video",
     "target": "মা ছেলে অস্থির ভাইরাল ভিডিও",
-    "details": "Published"
-  },
-  {
-    "id": 1797599130800,
-    "time": "18/12/2026, 19:05:30",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Video",
-    "target": "এই কাপলের অস্থির চোদাচুদি ভিডিও",
     "details": "Published"
   }
 ]
