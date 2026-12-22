@@ -2,7 +2,7 @@
   {
     "id": 1797866653286,
     "name": "ss-protect-links-posters",
-    "enabled": true,
+    "enabled": false,
     "targetSelector": "",
     "css": "img {\n  pointer-events: none !important;\n  -webkit-touch-callout: none !important;\n  -webkit-user-drag: none !important;\n  user-select: none !important;\n  -webkit-user-select: none !important;\n}\nbody, .movie-card, .quality-btn, .cine-btn, .btn-hero-play, .btn-hero-info {\n  -webkit-touch-callout: none !important;\n  user-select: none !important;\n  -webkit-user-select: none !important;\n}\ninput, textarea {\n  user-select: text !important;\n  -webkit-user-select: text !important;\n}",
     "html": "",
