@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797978999999,
+    "time": "23/12/2026, 04:36:39",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "ss-protect-links-posters",
+    "details": ""
+  },
+  {
     "id": 1797978877038,
     "time": "23/12/2026, 04:34:37",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "CinePatch Engine",
     "target": "SS Viral Master System",
-    "details": "Active"
-  },
-  {
-    "id": 1797603867938,
-    "time": "18/12/2026, 20:24:27",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "AdminPatch Engine",
-    "target": "Users & Coins Gift Manager",
     "details": "Active"
   }
 ]
