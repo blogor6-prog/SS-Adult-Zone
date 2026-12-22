@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797945927862,
+    "time": "22/12/2026, 19:25:27",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete AdminPatch",
+    "target": "ss-admin-telegram-autopost",
+    "details": ""
+  },
+  {
     "id": 1797945405166,
     "time": "22/12/2026, 19:16:45",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Edit Video",
     "target": "নিঝুম আপু গাছের আম ..",
-    "details": "Published"
-  },
-  {
-    "id": 1797597387322,
-    "time": "18/12/2026, 18:36:27",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Video",
-    "target": "বর্তমানের ট্রেন্ডিং ভিডিও দেখুন🔥",
     "details": "Published"
   }
 ]
