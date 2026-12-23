@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798002632583,
+    "time": "23/12/2026, 11:10:32",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Quick Edit Video",
+    "target": "যখন দিতে চায় না তখন আমি জোর করে দেয়",
+    "details": "Updated (Auto-Sync)"
+  },
+  {
     "id": 1798002618444,
     "time": "23/12/2026, 11:10:18",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Link Scan",
     "target": "সব 111টি ভিডিও",
     "details": "1টি ভিডিওতে নষ্ট লিংক"
-  },
-  {
-    "id": 1797660137635,
-    "time": "19/12/2026, 12:02:17",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Telegram Photo Post",
-    "target": "এই কড়া মালের অস্থির ২টা ভাইরাল ভিডিও",
-    "details": "@supersp49"
   }
 ]
