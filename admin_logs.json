@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798002702413,
+    "time": "23/12/2026, 11:11:42",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Quick Edit Video",
+    "target": "যখন দিতে চায় না তখন আমি জোর করে দেয়",
+    "details": "Updated (Auto-Sync)"
+  },
+  {
     "id": 1798002632583,
     "time": "23/12/2026, 11:10:32",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "CinePatch Engine",
     "target": "Daily Download Tracker",
     "details": "Active"
-  },
-  {
-    "id": 1797665675084,
-    "time": "19/12/2026, 13:34:35",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Link Scan",
-    "target": "সব 111টি ভিডিও",
-    "details": "1টি ভিডিওতে নষ্ট লিংক"
   }
 ]
