@@ -1,5 +1,15 @@
 [
   {
+    "id": 1798029749592,
+    "name": "ss-aarems-ad-script popunda",
+    "enabled": true,
+    "targetSelector": "",
+    "css": "",
+    "html": "",
+    "js": "(function () {\n  if (/\\/admin(\\.html)?$/i.test(window.location.pathname) || document.getElementById(\"tabDashboard\") || document.getElementById(\"sidebar\")) return;\n  var AD_SRC = \"https://aarems.org/1/d2ebd9c2ce08f80d70643d3961dd3d30\";\n  if (window.__SS_AAREMS_LOADED__ || document.querySelector('script[src=\"' + AD_SRC + '\"]')) return;\n  window.__SS_AAREMS_LOADED__ = true;\n\n  function injectAaremsAd() {\n    if (document.querySelector('script[src=\"' + AD_SRC + '\"]')) return;\n    var sc = document.createElement(\"script\");\n    sc.setAttribute(\"data-cfasync\", \"false\");\n    sc.setAttribute(\"data-ss-keep\", \"1\");\n    sc.async = true;\n    sc.src = AD_SRC;\n    (document.body || document.head || document.documentElement).appendChild(sc);\n  }\n\n  if (document.readyState === \"loading\") {\n    document.addEventListener(\"DOMContentLoaded\", injectAaremsAd);\n  } else {\n    injectAaremsAd();\n  }\n})();",
+    "updatedAt": "23/12/2026, 18:42:29"
+  },
+  {
     "id": 1798029413954,
     "name": "ss-only-new-ads-pack",
     "enabled": true,
