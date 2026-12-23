@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798043458703,
+    "time": "23/12/2026, 22:30:58",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "ss-profile-copy-user-id",
+    "details": "Active"
+  },
+  {
     "id": 1798043123901,
     "time": "23/12/2026, 22:25:23",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "CinePatch Engine",
     "target": "Thumbs Up Down Reaction",
-    "details": "Active"
-  },
-  {
-    "id": 1797668531227,
-    "time": "19/12/2026, 14:22:11",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "Red-Blue Tutorial Button",
     "details": "Active"
   }
 ]
