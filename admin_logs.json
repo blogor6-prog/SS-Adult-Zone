@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798078400752,
+    "time": "24/12/2026, 08:13:20",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "AdminPatch Engine",
+    "target": "ss-live-activity-tracker",
+    "details": "Active"
+  },
+  {
     "id": 1798075308855,
     "time": "24/12/2026, 07:21:48",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "CinePatch Engine",
     "target": "Red-Blue Tutorial Button",
-    "details": "Active"
-  },
-  {
-    "id": 1797669792323,
-    "time": "19/12/2026, 14:43:12",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "Thumbs Up Down Reaction",
     "details": "Active"
   }
 ]
