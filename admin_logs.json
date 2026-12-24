@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798130701263,
+    "time": "24/12/2026, 22:45:01",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Photo Post",
+    "target": "আপুর সুন্দর জিনিস...",
+    "details": "-1003809465750"
+  },
+  {
     "id": 1798130696648,
     "time": "24/12/2026, 22:44:56",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Link Scan",
     "target": "সব 111টি ভিডিও",
     "details": "0টি ভিডিওতে নষ্ট লিংক"
-  },
-  {
-    "id": 1797673893537,
-    "time": "19/12/2026, 15:51:33",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "Netlify Domain Adsterra Ads",
-    "details": "Active"
   }
 ]
