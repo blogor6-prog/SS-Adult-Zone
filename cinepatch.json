@@ -1,5 +1,15 @@
 [
   {
+    "id": 1798130102100,
+    "name": "batton",
+    "enabled": true,
+    "targetSelector": "",
+    "css": "",
+    "html": "",
+    "js": "(function() {\n  if (window.__ssJumpBtnAdded) return;\n  window.__ssJumpBtnAdded = true;\n\n  var st = document.createElement('style');\n  st.textContent =\n    '#detailBannerAdBox{display:flex !important;flex-direction:column;align-items:center;justify-content:center;padding:6px 8px !important;min-height:54px !important;background:rgba(18,19,26,0.92) !important;}' +\n    '.ss-jump-bottom-btn{width:100%;padding:12px 16px;border:none;border-radius:999px;background:linear-gradient(135deg,#e11d48,#f97316);color:#ffffff;font-size:13.5px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 4px 16px rgba(225,29,72,0.4);}';\n  document.head.appendChild(st);\n\n  function mountJumpButton() {\n    var box = document.getElementById('detailBannerAdBox');\n    if (!box || document.getElementById('ssJumpBottomBtn')) return;\n\n    var btn = document.createElement('button');\n    btn.id = 'ssJumpBottomBtn';\n    btn.type = 'button';\n    btn.className = 'ss-jump-bottom-btn';\n    btn.innerHTML = '⬇ নিচে ডাউনলোড বাটনে যান';\n    btn.onclick = function(e) {\n      e.preventDefault();\n      e.stopPropagation();\n      var dv = document.getElementById('cineDetailView');\n      if (dv) {\n        dv.scrollTo({ top: dv.scrollHeight, behavior: 'smooth' });\n      } else {\n        window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });\n      }\n    };\n\n    box.innerHTML = '';\n    box.appendChild(btn);\n  }\n\n  mountJumpButton();\n  if (typeof window.openCineDetail === 'function' && !window.__ssJumpHooked) {\n    window.__ssJumpHooked = true;\n    var origOpen = window.openCineDetail;\n    window.openCineDetail = function() {\n      var res = origOpen.apply(this, arguments);\n      mountJumpButton();\n      return res;\n    };\n  }\n})();",
+    "updatedAt": "24/12/2026, 22:35:02"
+  },
+  {
     "id": 1798043455605,
     "name": "ss-profile-copy-user-id",
     "enabled": true,
