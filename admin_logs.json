@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798215064154,
+    "time": "25/12/2026, 22:11:04",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "ss-home-sparkle-tutorial-btn",
+    "details": "Active"
+  },
+  {
     "id": 1798215047998,
     "time": "25/12/2026, 22:10:47",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "CinePatch Engine",
     "target": "ss-protect-links-posters",
     "details": "Active"
-  },
-  {
-    "id": 1797863554682,
-    "time": "21/12/2026, 20:32:34",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Link Scan",
-    "target": "সব 112টি ভিডিও",
-    "details": "0টি ভিডিওতে নষ্ট লিংক"
   }
 ]
