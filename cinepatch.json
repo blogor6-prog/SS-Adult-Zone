@@ -1,5 +1,15 @@
 [
   {
+    "id": 1798199824773,
+    "name": "3 ডট ডাউনলোড বাটন বাদ",
+    "enabled": true,
+    "targetSelector": "",
+    "css": "",
+    "html": "",
+    "js": "(function() {\n  if (window.__ssHideVideoDownloadDot) return;\n  window.__ssHideVideoDownloadDot = true;\n\n  function lockAllVideos() {\n    document.querySelectorAll('video').forEach(function(v) {\n      if (v.getAttribute('controlsList') !== 'nodownload') {\n        v.setAttribute('controlsList', 'nodownload');\n        v.setAttribute('disablePictureInPicture', 'true');\n        v.oncontextmenu = function() { return false; };\n      }\n    });\n  }\n\n  lockAllVideos();\n  if (document.body) {\n    new MutationObserver(lockAllVideos).observe(document.body, { childList: true, subtree: true });\n  }\n  setInterval(lockAllVideos, 800);\n})();",
+    "updatedAt": "25/12/2026, 17:57:04"
+  },
+  {
     "id": 1798191630443,
     "name": "সরাসরি ভিডিও কোড",
     "enabled": true,
