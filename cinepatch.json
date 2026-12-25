@@ -122,7 +122,7 @@
   {
     "id": 1797668551433,
     "name": "Thumbs Up Down Reaction",
-    "enabled": true,
+    "enabled": false,
     "targetSelector": "",
     "css": "",
     "html": "",
