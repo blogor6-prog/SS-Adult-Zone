@@ -62,7 +62,7 @@
   {
     "id": 1797982231637,
     "name": "ss_ad_settings.json",
-    "enabled": true,
+    "enabled": false,
     "targetSelector": "",
     "css": "",
     "html": "",
