@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798203110657,
+    "time": "25/12/2026, 18:51:50",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "ss-auto-coin-recovery",
+    "details": "Active"
+  },
+  {
     "id": 1798203091288,
     "time": "25/12/2026, 18:51:31",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Move to Trash",
     "target": "কি অবস্থা স্কুল ছাত্রীর দুধ টিপাটিপি খেতে খেতে ঝুলে গিছে",
     "details": ""
-  },
-  {
-    "id": 1797844998501,
-    "time": "21/12/2026, 15:23:18",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Video",
-    "target": "কি অবস্থা স্কুল ছাত্রীর দুধ টিপাটিপি খেতে খেতে ঝুলে গিছে",
-    "details": "Published"
   }
 ]
