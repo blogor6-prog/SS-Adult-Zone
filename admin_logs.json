@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798304312425,
+    "time": "26/12/2026, 22:58:32",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "ss_ad_settings.json",
+    "details": ""
+  },
+  {
     "id": 1798303517834,
     "time": "26/12/2026, 22:45:17",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Quick Add Video",
     "target": "গ্রামের কচি মেয়ের শাড়ি খুলে বয়ফ্রেন্ডকে ভিডিও করে দিচ্ছে",
     "details": "Published"
-  },
-  {
-    "id": 1798277440380,
-    "time": "26/12/2026, 15:30:40",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Link Scan",
-    "target": "সব 131টি ভিডিও",
-    "details": "1টি ভিডিওতে নষ্ট লিংক"
   }
 ]
