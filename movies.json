@@ -3281,14 +3281,29 @@
     "id": 1795000204886,
     "title": "হুজুরের হুজুরানী অস্থির ভাইরাল ভিডিও",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/prf0RmY5/1793962884810.jpg",
     "ad1": "https://auctionr.org/4/81600715177eea404486411b72771077",
     "ad2": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/124/media_124.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=8faa2812-c86d-4538-a290-e7844292ac17",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=8faa2812-c86d-4538-a290-e7844292ac17",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 19:30:18"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204885,
