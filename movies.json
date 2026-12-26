@@ -1126,14 +1126,29 @@
     "id": 1795000204982,
     "title": "এই সুন্দরী মামুনির ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/gkP9nkKW/6249169444680699824.jpg",
     "ad1": "",
     "ad2": "",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/84/media_84.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=f39b9a61-7332-4e70-8f24-a9a17ed8c84f",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=f39b9a61-7332-4e70-8f24-a9a17ed8c84f",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 17:44:13"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204981,
