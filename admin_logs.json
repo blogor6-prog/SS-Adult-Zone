@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798266211460,
+    "time": "26/12/2026, 12:23:31",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Quick Edit Video",
+    "target": "অনামিকা ২ পাট ভিডিও উফ🥵",
+    "details": "Updated (Auto-Sync)"
+  },
+  {
     "id": 1798266026656,
     "time": "26/12/2026, 12:20:26",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "CinePatch Engine",
     "target": "ss-protect-links-posters",
-    "details": "Active"
-  },
-  {
-    "id": 1797948282297,
-    "time": "22/12/2026, 20:04:42",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "AdminPatch Engine",
-    "target": "ss-tg-watch-download-buttons",
     "details": "Active"
   }
 ]
