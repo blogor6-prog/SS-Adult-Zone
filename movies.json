@@ -641,7 +641,7 @@
     "image": "https://raw.githubusercontent.com/blogor6-prog/SS-Adult-Zone/main/posters/poster_1797956172883.jpg",
     "ad1": "",
     "ad2": "",
-    "watchUrl": "",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/65/%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%B2%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A1_%E0%A6%AC%E0%A6%AF%E0%A6%BC%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%87%E0%A6%B0_%E0%A6%AB%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%AB%E0%A6%BE%E0%A6%9F%E0%A6%BF_%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%B0_%E0%A6%9A%E0%A7%81%E0%A6%A6%E0%A6%BE%E0%A6%9A%E0%A7%81%E0%A6%A6%E0%A6%BF_%E0%A6%AD%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%93.mp4",
     "links": [
       {
         "link": "https://t.me/vitarvideo_bot?start=071dd372-dd0a-4887-9abe-12ce6fa1f12a",
@@ -656,7 +656,14 @@
     "addedDate": "2026-12-22",
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 17:44:13"
+    "lastLinkCheck": "26/12/2026, 17:44:13",
+    "watchUrls": [
+      {
+        "label": "ভিডিও 1",
+        "url": "https://sp5249-fast-media-stream.hf.space/stream/65/%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%B2%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A1_%E0%A6%AC%E0%A6%AF%E0%A6%BC%E0%A6%AB%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%87%E0%A6%B0_%E0%A6%AB%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%AB%E0%A6%BE%E0%A6%9F%E0%A6%BF_%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%B0_%E0%A6%9A%E0%A7%81%E0%A6%A6%E0%A6%BE%E0%A6%9A%E0%A7%81%E0%A6%A6%E0%A6%BF_%E0%A6%AD%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%93.mp4"
+      }
+    ],
+    "quickAdded": true
   },
   {
     "id": 1797950817261,
