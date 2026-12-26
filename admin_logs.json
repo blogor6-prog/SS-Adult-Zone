@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798277754032,
+    "time": "26/12/2026, 15:35:54",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Photo Post",
+    "target": "ওরে ভাইরে ভাই এ কি মাল মাথায় নষ্ট",
+    "details": "-1003809465750"
+  },
+  {
     "id": 1798277750915,
     "time": "26/12/2026, 15:35:50",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "CinePatch Engine",
     "target": "ss-download-adblock-helper",
-    "details": "Active"
-  },
-  {
-    "id": 1797953244013,
-    "time": "22/12/2026, 21:27:24",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "AdminPatch Engine",
-    "target": "Live Online Monitor",
     "details": "Active"
   }
 ]
