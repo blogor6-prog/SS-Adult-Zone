@@ -606,7 +606,7 @@
     "image": "https://raw.githubusercontent.com/blogor6-prog/SS-Adult-Zone/main/posters/poster_1797956466760.jpg",
     "ad1": "",
     "ad2": "",
-    "watchUrl": "",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/64/%25E0%25A6%25A6%25E0%25A7%2581%25E0%25A6%25A7%25E0%25A6%2597%25E0%25A7%2581%25E0%25A6%25B2%25E0%25A7%258B.mp4",
     "links": [
       {
         "link": "https://t.me/vitarvideo_bot?start=df7cbc89-7e35-4d3e-a024-1b3ad9db3861",
@@ -622,7 +622,13 @@
     "draft": false,
     "expiredLinks": [],
     "lastLinkCheck": "26/12/2026, 17:44:13",
-    "quickAdded": true
+    "quickAdded": true,
+    "watchUrls": [
+      {
+        "label": "ভিডিও 1",
+        "url": "https://sp5249-fast-media-stream.hf.space/stream/64/%25E0%25A6%25A6%25E0%25A7%2581%25E0%25A6%25A7%25E0%25A6%2597%25E0%25A7%2581%25E0%25A6%25B2%25E0%25A7%258B.mp4"
+      }
+    ]
   },
   {
     "id": 1797956192842,
