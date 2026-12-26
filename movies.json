@@ -1014,14 +1014,29 @@
     "id": 1795000204986,
     "title": "জারা আপুর ক'চি ডাব ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/T1LshBpC/6235771182531678366.jpg",
     "ad1": "",
     "ad2": "",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/80/media_80.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=0eb72338-abcc-423c-a00b-5e637e84c94d",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=0eb72338-abcc-423c-a00b-5e637e84c94d",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 17:44:13"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204985,
