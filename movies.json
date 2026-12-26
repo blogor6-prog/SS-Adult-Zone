@@ -111,7 +111,42 @@
     "addedDate": "2026-12-25",
     "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 12:10:16"
+    "lastLinkCheck": "26/12/2026, 12:10:16",
+    "watchUrls": [
+      {
+        "label": "ভিডিও 1",
+        "url": "https://sp5249-fast-media-stream.hf.space/stream/39/media_39.mp4"
+      },
+      {
+        "label": "ভিডিও 2",
+        "url": "https://sp5249-fast-media-stream.hf.space/stream/46/media_46.mp4"
+      },
+      {
+        "label": "ভিডিও 3",
+        "url": "https://sp5249-fast-media-stream.hf.space/stream/47/media_47.mp4"
+      },
+      {
+        "label": "ভিডিও 4",
+        "url": "https://sp5249-fast-media-stream.hf.space/stream/48/media_48.mp4"
+      },
+      {
+        "label": "ভিডিও 5",
+        "url": "https://sp5249-fast-media-stream.hf.space/stream/49/media_49.mp4"
+      },
+      {
+        "label": "ভিডিও 6",
+        "url": "https://sp5249-fast-media-stream.hf.space/stream/50/media_50.mp4"
+      },
+      {
+        "label": "ভিডিও 7",
+        "url": "https://sp5249-fast-media-stream.hf.space/stream/51/media_51.mp4"
+      },
+      {
+        "label": "ভিডিও 8",
+        "url": "https://sp5249-fast-media-stream.hf.space/stream/52/media_52.mp4"
+      }
+    ],
+    "quickAdded": true
   },
   {
     "id": 1798130771535,
