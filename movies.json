@@ -1070,14 +1070,29 @@
     "id": 1795000204984,
     "title": "সাদিয়া আপুর ছোট গাছে..",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/RFNmQsWc/6242430933051052114.jpg",
     "ad1": "",
     "ad2": "",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/82/media_82.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=721f586e-a8e1-4eae-b84c-7589e87a1216",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=721f586e-a8e1-4eae-b84c-7589e87a1216",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 17:44:13"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204983,
