@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798265762616,
+    "time": "26/12/2026, 12:16:02",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "ss-multi-watch-switcher",
+    "details": ""
+  },
+  {
     "id": 1798265652991,
     "time": "26/12/2026, 12:14:12",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Telegram Photo Post",
     "target": "সহবাসের পর স্ত্রী ফরজ গোসল করছে",
     "details": "@supersp49"
-  },
-  {
-    "id": 1797947272388,
-    "time": "22/12/2026, 19:47:52",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "AdminPatch Engine",
-    "target": "ss-fast-poster-link-maker",
-    "details": "Active"
   }
 ]
