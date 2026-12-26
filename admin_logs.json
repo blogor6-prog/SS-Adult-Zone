@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798278033052,
+    "time": "26/12/2026, 15:40:33",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Photo Post",
+    "target": "গার্লফ্রেন্ড এর জন্মদিন পালন করার পর সে*ক্স করার ভাইরাল হওয়া ৬ মিনিট ৩৫ সেকেন্ড এর ভিডিও",
+    "details": "-1003809465750"
+  },
+  {
     "id": 1798278029451,
     "time": "26/12/2026, 15:40:29",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Link Scan",
     "target": "সব 114টি ভিডিও",
     "details": "1টি ভিডিওতে নষ্ট লিংক"
-  },
-  {
-    "id": 1797954991426,
-    "time": "22/12/2026, 21:56:31",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "ss-download-adblock-helper",
-    "details": "Disabled"
   }
 ]
