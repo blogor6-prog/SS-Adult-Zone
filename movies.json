@@ -3074,14 +3074,29 @@
     "id": 1795000204901,
     "title": "এই অপু'টির ভি'ডিও দেখুন",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/dtq1FzJB/6145358367149462322-(1).jpg",
     "ad1": "https://auctionr.org/4/81600715177eea404486411b72771077",
     "ad2": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/139/media_139.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=e077f91f-d38b-401a-a4f2-a3445045b0de",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=e077f91f-d38b-401a-a4f2-a3445045b0de",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 21:09:25"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204900,
