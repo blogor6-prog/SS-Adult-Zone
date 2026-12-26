@@ -172,7 +172,7 @@
   {
     "id": 1797668529328,
     "name": "Red-Blue Tutorial Button",
-    "enabled": false,
+    "enabled": true,
     "targetSelector": "",
     "css": "",
     "html": "",
