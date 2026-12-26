@@ -2972,14 +2972,29 @@
     "id": 1795000204907,
     "title": "পাকিস্তানি কড়া মাল",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/tgDV6WpP/IMG-20261101-08211448.jpg",
     "ad1": "https://auctionr.org/4/81600715177eea404486411b72771077",
     "ad2": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/145/media_145.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=fe1da770-8c9c-4e63-9a0b-5e13f60a0dcd",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=fe1da770-8c9c-4e63-9a0b-5e13f60a0dcd",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 21:09:25"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204906,
