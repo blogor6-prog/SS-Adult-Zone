@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798265652991,
+    "time": "26/12/2026, 12:14:12",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Quick Edit Video",
+    "target": "অনামিকা ২ পাট ভিডিও উফ🥵",
+    "details": "Updated (Auto-Sync)"
+  },
+  {
     "id": 1798265552478,
     "time": "26/12/2026, 12:12:32",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "AdminPatch Engine",
     "target": "ss-fast-poster-link-maker",
     "details": "Active"
-  },
-  {
-    "id": 1797946135576,
-    "time": "22/12/2026, 19:28:55",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Telegram Photo Post",
-    "target": "ব'য়ফ্রেন্ডকে সব কিছু ..",
-    "details": "@supersp49"
   }
 ]
