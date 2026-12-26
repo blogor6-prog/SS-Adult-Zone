@@ -3165,14 +3165,29 @@
     "id": 1795000204894,
     "title": "কবিতা ভা'বীর ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/CKnX9LtB/6219626615214381650.jpg",
     "ad1": "https://auctionr.org/4/81600715177eea404486411b72771077",
     "ad2": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/132/media_132.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=a7e3dd0b-2dff-4889-a05c-8b2a7ea52a50",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=a7e3dd0b-2dff-4889-a05c-8b2a7ea52a50",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 19:30:18"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204893,
