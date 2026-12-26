@@ -3087,14 +3087,29 @@
     "id": 1795000204900,
     "title": "সাথী আপু'র ডা'বগুলো ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/mDys6gzK/6150087787567321248-(1).jpg",
     "ad1": "https://auctionr.org/4/81600715177eea404486411b72771077",
     "ad2": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/138/media_138.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=301b985e-1d2d-4e56-a3de-3bc99f635692",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=301b985e-1d2d-4e56-a3de-3bc99f635692",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 21:09:25"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204899,
