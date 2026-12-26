@@ -1154,14 +1154,29 @@
     "id": 1795000204981,
     "title": "তানিশা আপুর গাছের আম ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/W4dY5Q7w/6251509115230294334.jpg",
     "ad1": "",
     "ad2": "",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/92/media_92.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=78f551ec-1663-4158-a9f4-8a1c095c28d7",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=78f551ec-1663-4158-a9f4-8a1c095c28d7",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 19:30:18"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204980,
