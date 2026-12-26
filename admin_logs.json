@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798293692272,
+    "time": "26/12/2026, 20:01:32",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Video",
+    "target": "গা'র্লফ্রেন্ডকে ঘুরতে নিয়ে গিয়ে ....",
+    "details": "Published"
+  },
+  {
     "id": 1798293633128,
     "time": "26/12/2026, 20:00:33",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Quick Edit Video",
     "target": "যখন দিতে চায় না তখন আমি জোর করে দেয়",
     "details": "Updated (Auto-Sync)"
-  },
-  {
-    "id": 1798002523014,
-    "time": "23/12/2026, 11:08:43",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "AdminPatch Engine",
-    "target": "ss-quick-shortcut-uploader",
-    "details": "Active"
   }
 ]
