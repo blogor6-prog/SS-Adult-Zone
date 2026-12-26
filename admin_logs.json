@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798302149451,
+    "time": "26/12/2026, 22:22:29",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Photo Post",
+    "target": "কিউট মালটা কিন্তু একদম কচি",
+    "details": "-1003809465750"
+  },
+  {
     "id": 1798302133773,
     "time": "26/12/2026, 22:22:13",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Quick Edit Video",
     "target": "অনামিকা ২ পাট ভিডিও উফ🥵",
     "details": "Updated (Auto-Sync)"
-  },
-  {
-    "id": 1798266026656,
-    "time": "26/12/2026, 12:20:26",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "ss-watch-download-flow",
-    "details": "Active"
   }
 ]
