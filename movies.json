@@ -3230,14 +3230,29 @@
     "id": 1795000204889,
     "title": "সামিয়া আপু ...",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/CxBqqWX7/1793963044864.jpg",
     "ad1": "https://auctionr.org/4/81600715177eea404486411b72771077",
     "ad2": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/127/media_127.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=1dc3d2cc-247d-4aba-913b-ab278cea2486",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=1dc3d2cc-247d-4aba-913b-ab278cea2486",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 19:30:18"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204888,
