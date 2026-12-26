@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798285303105,
+    "time": "26/12/2026, 17:41:43",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Link Scan",
+    "target": "সব 134টি ভিডিও",
+    "details": "0টি ভিডিওতে নষ্ট লিংক"
+  },
+  {
     "id": 1798278033052,
     "time": "26/12/2026, 15:40:33",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "CinePatch Engine",
     "target": "ss-auto-live-sync)",
     "details": "Active"
-  },
-  {
-    "id": 1797955088700,
-    "time": "22/12/2026, 21:58:08",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Link Scan",
-    "target": "সব 114টি ভিডিও",
-    "details": "1টি ভিডিওতে নষ্ট লিংক"
   }
 ]
