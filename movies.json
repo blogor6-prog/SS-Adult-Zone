@@ -3314,6 +3314,7 @@
     "image": "https://i.postimg.cc/G2xpFngP/IMG-20261103-144137-549.jpg",
     "ad1": "https://auctionr.org/4/65f43ffc33fe79a1323bfe7402ae52f3",
     "ad2": "https://asiafilm.org/4/13ea836dfdd1e0cc3f590b100bff3fb6",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/122/media_122.mp4",
     "links": [
       {
         "link": "https://t.me/vitarvideo_bot?start=1b340da3-124b-4802-b580-720ec1ff37b8",
@@ -3325,7 +3326,9 @@
     "episodes": "",
     "language": "বাংলা",
     "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 19:30:18"
+    "lastLinkCheck": ""
   }
 ]
