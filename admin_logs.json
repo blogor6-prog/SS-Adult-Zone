@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798288340722,
+    "time": "26/12/2026, 18:32:20",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Video",
+    "target": "পাশের বাসার ভা'বীর সাথে ...",
+    "details": "Published"
+  },
+  {
     "id": 1798288311410,
     "time": "26/12/2026, 18:31:51",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "AdminPatch Engine",
     "target": "ss_ad_settings.json",
-    "details": "Active"
-  },
-  {
-    "id": 1797981277384,
-    "time": "23/12/2026, 05:14:37",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "AdminPatch Engine",
-    "target": "ss-admin-adsterra-manager",
     "details": "Active"
   }
 ]
