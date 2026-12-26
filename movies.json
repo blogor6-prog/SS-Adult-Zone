@@ -1182,14 +1182,29 @@
     "id": 1795000204980,
     "title": "দুই বন্ধু মিলে ..",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/hvcrRwVb/6258169076203065619.jpg",
     "ad1": "",
     "ad2": "",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/93/media_93.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=c67f4bad-dc17-4d56-a4d0-aa25fdffafb3",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=c67f4bad-dc17-4d56-a4d0-aa25fdffafb3",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 19:30:18"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204979,
