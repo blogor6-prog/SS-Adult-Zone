@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798301877373,
+    "time": "26/12/2026, 22:17:57",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Video",
+    "target": "এই কাপলের অস্থির চোদাচুদি ভিডিও",
+    "details": "Published"
+  },
+  {
     "id": 1798301237234,
     "time": "26/12/2026, 22:07:17",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Delete CinePatch",
     "target": "ss-multi-watch-switcher",
     "details": ""
-  },
-  {
-    "id": 1798265652991,
-    "time": "26/12/2026, 12:14:12",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Quick Edit Video",
-    "target": "অনামিকা ২ পাট ভিডিও উফ🥵",
-    "details": "Updated (Auto-Sync)"
   }
 ]
