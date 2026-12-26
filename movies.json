@@ -965,6 +965,7 @@
     "image": "https://i.postimg.cc/kGgnZJYR/6228846106112627306.jpg",
     "ad1": "",
     "ad2": "",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/77/media_77.mp4",
     "links": [
       {
         "link": "https://t.me/vitarvideo_bot?start=593ca8a5-2196-43aa-999c-5df9a0f3ab8e",
@@ -976,8 +977,10 @@
     "episodes": "",
     "language": "বাংলা",
     "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 17:44:13"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204987,
