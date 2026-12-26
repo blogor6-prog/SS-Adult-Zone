@@ -3243,14 +3243,29 @@
     "id": 1795000204888,
     "title": "তিথি আপু'র বড় গাছ..",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/wxQcxYYX/6298313968015054682.jpg",
     "ad1": "https://auctionr.org/4/81600715177eea404486411b72771077",
     "ad2": "https://asiafilm.org/4/a555ec6bc7d6af27618f9ba45943fffd",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/126/media_126.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=b2481084-6b58-4fa5-9527-177bd5a6987a",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=b2481084-6b58-4fa5-9527-177bd5a6987a",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 19:30:18"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204887,
