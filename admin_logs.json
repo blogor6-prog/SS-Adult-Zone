@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798303409086,
+    "time": "26/12/2026, 22:43:29",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Edit Video",
+    "target": "কেউ গিয়ে ওরে ঠান্ডা কর নাহলে কোলবালিশ ছিরে ফেলবে",
+    "details": "Published"
+  },
+  {
     "id": 1798303295747,
     "time": "26/12/2026, 22:41:35",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Quick Edit Video",
     "target": "অনামিকা ২ পাট ভিডিও উফ🥵",
     "details": "Updated (Auto-Sync)"
-  },
-  {
-    "id": 1798271660518,
-    "time": "26/12/2026, 13:54:20",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "AdminPatch Engine",
-    "target": "ss-quick-shortcut-uploader",
-    "details": "Active"
   }
 ]
