@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798265507747,
+    "time": "26/12/2026, 12:11:47",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Link Scan",
+    "target": "সব 131টি ভিডিও",
+    "details": "1টি ভিডিওতে নষ্ট লিংক"
+  },
+  {
     "id": 1798265469667,
     "time": "26/12/2026, 12:11:09",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Telegram Photo Post",
     "target": "ব'য়ফ্রেন্ডকে সব কিছু ..",
     "details": "@supersp49"
-  },
-  {
-    "id": 1797946081472,
-    "time": "22/12/2026, 19:28:01",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "AdminPatch Engine",
-    "target": "ss-tg-watch-download-buttons",
-    "details": "Active"
   }
 ]
