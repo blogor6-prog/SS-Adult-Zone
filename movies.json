@@ -1042,14 +1042,29 @@
     "id": 1795000204985,
     "title": "বাঙালি বৌদির ..",
     "category": "bangla",
-    "rating": "⭐",
+    "rating": "8.0",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": false,
     "image": "https://i.postimg.cc/BZRSN0cM/6239902975430168402.jpg",
     "ad1": "",
     "ad2": "",
+    "watchUrl": "https://sp5249-fast-media-stream.hf.space/stream/81/media_81.mp4",
+    "links": [
+      {
+        "link": "https://t.me/vitarvideo_bot?start=40bf1597-d6db-48ed-84aa-7e3d5942ff3d",
+        "label": "Download HD"
+      }
+    ],
     "downloadUrl": "https://t.me/vitarvideo_bot?start=40bf1597-d6db-48ed-84aa-7e3d5942ff3d",
-    "pinned": false,
+    "badge": "1080p",
+    "episodes": "",
+    "language": "বাংলা",
+    "releaseDate": "2026",
+    "addedDate": "2026-12-26",
+    "draft": false,
     "expiredLinks": [],
-    "lastLinkCheck": "26/12/2026, 17:44:13"
+    "lastLinkCheck": ""
   },
   {
     "id": 1795000204984,
