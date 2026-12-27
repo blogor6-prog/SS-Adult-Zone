@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798370417775,
+    "time": "27/12/2026, 17:20:17",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "AdminPatch Engine",
+    "target": "ss-tg-watch-download-buttons",
+    "details": "Active"
+  },
+  {
     "id": 1798370118074,
     "time": "27/12/2026, 17:15:18",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Quick Edit Video",
     "target": "যখন দিতে চায় না তখন আমি জোর করে দেয়",
-    "details": "Updated (Auto-Sync)"
-  },
-  {
-    "id": 1798285675218,
-    "time": "26/12/2026, 17:47:55",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Quick Edit Video",
-    "target": "প্রতিবেশী ভা'বিকে ই'চ্ছে মতো খে'ললো",
     "details": "Updated (Auto-Sync)"
   }
 ]
