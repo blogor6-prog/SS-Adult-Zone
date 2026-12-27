@@ -32,7 +32,7 @@
   {
     "id": 1797979689437,
     "name": "ss-admin-tg-photo-autofix",
-    "enabled": true,
+    "enabled": false,
     "targetSelector": "",
     "css": "",
     "html": "",
