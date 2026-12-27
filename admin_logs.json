@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798372000578,
+    "time": "27/12/2026, 17:46:40",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Photo Post",
+    "target": "বন্ধুর গার্লফ্রেন্ডকে ডেকে এনে জোরপূর্বক একটু ভালোবাসা দিয়ে",
+    "details": "-1003809465750"
+  },
+  {
     "id": 1798371951744,
     "time": "27/12/2026, 17:45:51",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Edit Video",
     "target": "সহবাসের পর স্ত্রী ফরজ গোসল করছে",
     "details": "Published"
-  },
-  {
-    "id": 1798287299445,
-    "time": "26/12/2026, 18:14:59",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Quick Edit Video",
-    "target": "বিবাহিত এই মেয়ের দুটো ভাইরাল ভিডিও",
-    "details": "Updated (Auto-Sync)"
   }
 ]
