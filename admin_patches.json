@@ -12,7 +12,7 @@
   {
     "id": 1798078397365,
     "name": "ss-live-activity-tracker",
-    "enabled": true,
+    "enabled": false,
     "targetSelector": "",
     "css": "",
     "html": "",
