@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798371896151,
+    "time": "27/12/2026, 17:44:56",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "AdminPatch Engine",
+    "target": "ss-tg-watch-download-buttons",
+    "details": "Disabled"
+  },
+  {
     "id": 1798371548147,
     "time": "27/12/2026, 17:39:08",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Edit Video",
     "target": "কি অবস্থা স্কুল ছাত্রীর দুধ টিপাটিপি খেতে খেতে ঝুলে গিছে",
     "details": "Published"
-  },
-  {
-    "id": 1798287174038,
-    "time": "26/12/2026, 18:12:54",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Quick Edit Video",
-    "target": "এই কড়া মালের অস্থির ২টা ভাইরাল ভিডিও",
-    "details": "Updated (Auto-Sync)"
   }
 ]
