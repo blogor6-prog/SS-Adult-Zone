@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798378882971,
+    "time": "27/12/2026, 19:41:22",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete AdminPatch",
+    "target": "Schedule Auto Upload",
+    "details": ""
+  },
+  {
     "id": 1798378832274,
     "time": "27/12/2026, 19:40:32",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Edit Video",
     "target": "New gf",
-    "details": "Published"
-  },
-  {
-    "id": 1798293541048,
-    "time": "26/12/2026, 19:59:01",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Video",
-    "target": "নুসরাত আপু যেমন সুন্দর ..",
     "details": "Published"
   }
 ]
