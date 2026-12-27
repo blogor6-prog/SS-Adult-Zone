@@ -5,6 +5,10 @@ on:
     - cron: '*/5 * * * *'
   workflow_dispatch:
 
+concurrency:
+  group: ss-auto-publish
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -18,7 +22,7 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Check and publish scheduled videos
+      - name: Publish due scheduled videos & post to Telegram
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
@@ -29,6 +33,7 @@ jobs:
           const schedFile = 'scheduled_movies.json';
           const moviesFile = 'movies.json';
           const SITE_URL = 'https://blogor6-prog.github.io/SS-Adult-Zone';
+          const DB_URL = 'https://ss-viral-zone-default-rtdb.firebaseio.com';
 
           if (!fs.existsSync(schedFile)) process.exit(0);
           let sched = [];
@@ -51,12 +56,17 @@ jobs:
 
           for (const item of due) {
             if (!existingIds.has(String(item.id))) {
+              const wantTg = item.autoTelegram !== false;
+              const putLast = !!item.putAtLast;
               const clean = { ...item };
-              const wantTg = clean.autoTelegram !== false;
               delete clean.publishAt;
               delete clean.autoTelegram;
+              delete clean.putAtLast;
               clean.draft = false;
-              movies.unshift(clean);
+
+              if (putLast) movies.push(clean);
+              else movies.unshift(clean);
+
               published.push({ movie: clean, wantTg });
             }
           }
@@ -66,12 +76,55 @@ jobs:
           fs.writeFileSync(schedFile, JSON.stringify(remaining, null, 2));
 
           const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-          const token = (process.env.TG_BOT_TOKEN || '').trim();
-          const channel = (process.env.TG_CHANNEL || '').trim().replace(/^https?:\/\/(t\.me|telegram\.me)\//i, '@');
+          const safeFbId = id => String(id || '').replace(/[^a-zA-Z0-9_-]/g, '_');
 
-          if (token && channel) {
-            for (const { movie: m, wantTg } of published) {
-              if (!wantTg) continue;
+          async function fetchImageBlob(imgUrl) {
+            const cleanUrl = String(imgUrl || '').trim();
+            if (!/^https?:\/\//i.test(cleanUrl)) return null;
+            const enc = encodeURIComponent(cleanUrl);
+            const urls = [
+              `https://wsrv.nl/?url=${enc}&output=jpg&n=-1`,
+              `https://images.weserv.nl/?url=${enc}&output=jpg`,
+              cleanUrl
+            ];
+            for (const u of urls) {
+              try {
+                const r = await fetch(u);
+                if (!r.ok) continue;
+                const cType = String(r.headers.get('content-type') || '');
+                if (cType.includes('text/html')) continue;
+                const buf = Buffer.from(await r.arrayBuffer());
+                if (buf.length > 400) return new Blob([buf], { type: 'image/jpeg' });
+              } catch {}
+            }
+            return null;
+          }
+
+          const token = (process.env.TG_BOT_TOKEN || '').trim();
+          let channel = (process.env.TG_CHANNEL || '').trim();
+          if (/^https?:\/\/(t\.me|telegram\.me)\//i.test(channel)) {
+            channel = '@' + channel.replace(/^https?:\/\/(t\.me|telegram\.me)\//i, '').split(/[/?#]/)[0];
+          }
+
+          for (const { movie: m, wantTg } of published) {
+            // ১) Firebase-এ ইনস্ট্যান্ট সিঙ্ক
+            try {
+              await fetch(`${DB_URL}/ss_live_movies_sync/items/m_${safeFbId(m.id)}.json`, {
+                method: 'PUT',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ ...m, _deleted: false, _syncTs: Date.now() })
+              });
+              if (Array.isArray(m.watchUrls) && m.watchUrls.length > 0) {
+                await fetch(`${DB_URL}/ss_multi_watch/${safeFbId(m.id)}.json`, {
+                  method: 'PUT',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify(m.watchUrls)
+                });
+              }
+            } catch {}
+
+            // ২) টেলিগ্রাম চ্যানেলে অটো পোস্ট
+            if (wantTg && token && channel) {
               const watchUrl = `${SITE_URL}/?id=${encodeURIComponent(String(m.id))}`;
               const caption =
                 `🔥 <b>নতুন ভাইরাল ভিডিও!</b>\n\n` +
@@ -81,27 +134,53 @@ jobs:
                 `📌 <b>নোট:</b> বন্ধুদের মাঝে শেয়ার করুন এবং পোস্টে বেশি বেশি রিয়াকশন দিন ❤️🔥`;
               const reply_markup = { inline_keyboard: [[{ text: '🔥 ▶ Watch & Download Now ⚡', url: watchUrl }]] };
 
-              try {
-                if (m.image && /^https?:\/\//i.test(m.image)) {
-                  await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, {
+              let sent = false;
+              if (m.image && /^https?:\/\//i.test(m.image)) {
+                try {
+                  const r1 = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ chat_id: channel, photo: m.image, caption, parse_mode: 'HTML', reply_markup })
                   });
-                } else {
+                  const j1 = await r1.json().catch(() => null);
+                  if (j1 && j1.ok) sent = true;
+                } catch {}
+
+                // সরাসরি লিংকে না গেলে প্রক্সি দিয়ে ছবি আপলোড
+                if (!sent) {
+                  try {
+                    const blob = await fetchImageBlob(m.image);
+                    if (blob) {
+                      const fd = new FormData();
+                      fd.append('chat_id', channel);
+                      fd.append('photo', blob, 'poster.jpg');
+                      fd.append('caption', caption);
+                      fd.append('parse_mode', 'HTML');
+                      fd.append('reply_markup', JSON.stringify(reply_markup));
+                      const r2 = await fetch(`https://api.telegram.org/bot${token}/sendPhoto`, { method: 'POST', body: fd });
+                      const j2 = await r2.json().catch(() => null);
+                      if (j2 && j2.ok) sent = true;
+                    }
+                  } catch {}
+                }
+              }
+
+              // ছবি একদমই না থাকলে টেক্সট পোস্ট
+              if (!sent) {
+                try {
                   await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ chat_id: channel, text: caption, parse_mode: 'HTML', reply_markup })
                   });
-                }
-              } catch {}
+                } catch {}
+              }
             }
           }
           EOF
           node /tmp/autopub.mjs
 
-      - name: Commit changes
+      - name: Commit and push updated JSON files
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
