@@ -132,7 +132,7 @@
   {
     "id": 1797050652986,
     "name": "WhatsApp Auto Poster",
-    "enabled": true,
+    "enabled": false,
     "targetSelector": "",
     "css": ".btn-wa-row { background: linear-gradient(135deg, #16a34a, #15803d) !important; color: #fff !important; }",
     "html": "",
