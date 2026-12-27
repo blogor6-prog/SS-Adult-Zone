@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798372533950,
+    "time": "27/12/2026, 17:55:33",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete AdminPatch",
+    "target": "ss-tg-watch-download-buttons",
+    "details": ""
+  },
+  {
     "id": 1798372514685,
     "time": "27/12/2026, 17:55:14",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Edit Video",
     "target": "জারা আপুর ক'চি ডাব ...",
-    "details": "Published"
-  },
-  {
-    "id": 1798288189569,
-    "time": "26/12/2026, 18:29:49",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Video",
-    "target": "গা'র্লফ্রেন্ডকে বিয়ে করবে বলে...",
     "details": "Published"
   }
 ]
