@@ -1,5 +1,15 @@
 [
   {
+    "id": 1798444623129,
+    "name": "Auto Switch Old HF Links to Worker",
+    "enabled": true,
+    "targetSelector": "",
+    "css": "",
+    "html": "",
+    "js": "(function () {\n  var OLD_HOSTS = [\n    \"sp5249-fast-media-stream.hf.space\",\n    \"sp5249-fast-media-stream-1.hf.space\"\n  ];\n  var NEW_HOST = \"fast-media-stream.blogor6.workers.dev\";\n\n  function fixUrl(val) {\n    if (!val || typeof val !== \"string\") return val;\n    var out = val;\n    for (var i = 0; i < OLD_HOSTS.length; i++) {\n      if (out.indexOf(OLD_HOSTS[i]) !== -1) {\n        out = out.split(OLD_HOSTS[i]).join(NEW_HOST);\n      }\n    }\n    return out;\n  }\n\n  var origFetch = window.fetch;\n  if (origFetch) {\n    window.fetch = async function (input, init) {\n      var res = await origFetch.apply(this, arguments);\n      try {\n        var reqUrl = typeof input === \"string\" ? input : (input && input.url) || \"\";\n        if (reqUrl.indexOf(\"movies.json\") !== -1 && res.ok) {\n          var txt = await res.text();\n          var fixed = fixUrl(txt);\n          return new Response(fixed, {\n            status: res.status,\n            statusText: res.statusText,\n            headers: res.headers\n          });\n        }\n      } catch (e) {}\n      return res;\n    };\n  }\n\n  function fixNode(root) {\n    if (!root || !root.querySelectorAll) return;\n    var els = root.querySelectorAll(\"a[href], video[src], source[src], iframe[src], [data-src], [data-video]\");\n    for (var i = 0; i < els.length; i++) {\n      var el = els[i];\n      [\"href\", \"src\", \"data-src\", \"data-video\"].forEach(function (attr) {\n        var oldVal = el.getAttribute(attr);\n        var newVal = fixUrl(oldVal);\n        if (newVal && newVal !== oldVal) {\n          el.setAttribute(attr, newVal);\n          if (el.tagName === \"SOURCE\" && el.parentElement && el.parentElement.tagName === \"VIDEO\") {\n            el.parentElement.load();\n          } else if (el.tagName === \"VIDEO\" && attr === \"src\") {\n            el.load();\n          }\n        }\n      });\n    }\n  }\n\n  fixNode(document);\n  document.addEventListener(\"DOMContentLoaded\", function () { fixNode(document); });\n  if (window.MutationObserver) {\n    new MutationObserver(function (muts) {\n      muts.forEach(function (m) {\n        m.addedNodes.forEach(function (n) {\n          if (n.nodeType === 1) fixNode(n);\n        });\n      });\n    }).observe(document.documentElement, { childList: true, subtree: true });\n  }\n})();",
+    "updatedAt": "28/12/2026, 13:57:03"
+  },
+  {
     "id": 1798372917029,
     "name": "ভিডিও দেখুন ট্র্যাকার (Watch Counter)",
     "enabled": true,
