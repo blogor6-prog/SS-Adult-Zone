@@ -2,7 +2,7 @@
   {
     "id": 1798459309225,
     "name": "Auto Convert Watch Now to Streamtape",
-    "enabled": true,
+    "enabled": false,
     "targetSelector": "",
     "css": "",
     "html": "<div class=\"card\" id=\"stBulkCard\" style=\"border-color:rgba(249,115,22,0.45);margin-bottom:16px;\">\n  <div class=\"card-head\" style=\"background:rgba(249,115,22,0.12);color:#fed7aa;\">\n    <span>📼 সব ভিডিওর শুধু Watch Now বাটন → Streamtape</span>\n  </div>\n  <div class=\"card-body\">\n    <div style=\"display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;\">\n      <div style=\"font-size:13px;color:#cbd5e1;\">\n        <div>প্রতিটি ভিডিওর ডাউনলোড লিংক ঠিক রেখে <b>শুধুমাত্র Watch Online (▶)</b> বাটনে Streamtape বসানো হবে।</div>\n        <div id=\"stBulkProgressText\" style=\"margin-top:6px;font-size:12px;color:#94a3b8;\">রেডি — বাটনে ক্লিক করলে কাজ শুরু হবে।</div>\n      </div>\n      <div style=\"display:flex;gap:8px;\">\n        <button type=\"button\" class=\"btn btn-amber\" id=\"btnStBulkStart\" onclick=\"startBulkStreamtapeMigrate()\">🚀 Watch Now-তে Streamtape দিন</button>\n        <button type=\"button\" class=\"btn btn-danger\" id=\"btnStBulkStop\" style=\"display:none;\" onclick=\"window.__stopStBulk=true\">⏹️ থামুন</button>\n      </div>\n    </div>\n  </div>\n</div>",
