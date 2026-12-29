@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798544434186,
+    "time": "29/12/2026, 17:40:34",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "ss-auto-live-sync)",
+    "details": ""
+  },
+  {
     "id": 1798544377934,
     "time": "29/12/2026, 17:39:37",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Edit Video",
     "target": "দাদা বৌদির অস্থির ভিডিও",
-    "details": "Published"
-  },
-  {
-    "id": 1798298164557,
-    "time": "26/12/2026, 21:16:04",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Video",
-    "target": "খানকি মাগী গোসল করতে গিয়েও হস্তমৈথুন করছে",
     "details": "Published"
   }
 ]
