@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798564848162,
+    "time": "29/12/2026, 23:20:48",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete AdminPatch",
+    "target": "ss-blogger-auto-sync",
+    "details": ""
+  },
+  {
     "id": 1798564229622,
     "time": "29/12/2026, 23:10:29",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Edit Video",
     "target": "মজা নে আর মজা দে বাংলা কথাসহ অস্থির ভিডিও",
-    "details": "Published"
-  },
-  {
-    "id": 1798298740510,
-    "time": "26/12/2026, 21:25:40",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Video",
-    "target": "এই মালের খেলার ভিডিও",
     "details": "Published"
   }
 ]
