@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798530161109,
+    "time": "29/12/2026, 13:42:41",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "Search Trend Tracker",
+    "details": ""
+  },
+  {
     "id": 1798530137594,
     "time": "29/12/2026, 13:42:17",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Edit Video",
     "target": "নদী আপুর যে ঝাল ..",
-    "details": "Published"
-  },
-  {
-    "id": 1798295598598,
-    "time": "26/12/2026, 20:33:18",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Edit Video",
-    "target": "সাদিয়া আপুর ভা'ইরাল ...",
     "details": "Published"
   }
 ]
