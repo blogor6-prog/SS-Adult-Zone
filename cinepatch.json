@@ -42,7 +42,7 @@
   {
     "id": 1798304702597,
     "name": "সব ভিডিও এক পেজে (পেজিনেশন বন্ধ)",
-    "enabled": true,
+    "enabled": false,
     "targetSelector": "",
     "css": "",
     "html": "",
