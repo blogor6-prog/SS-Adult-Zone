@@ -12,7 +12,7 @@
   {
     "id": 1798372940443,
     "name": "Watch Video Analytics",
-    "enabled": true,
+    "enabled": false,
     "targetSelector": "",
     "css": "",
     "html": "",
@@ -22,7 +22,7 @@
   {
     "id": 1798372689710,
     "name": "Live 5s",
-    "enabled": true,
+    "enabled": false,
     "targetSelector": "",
     "css": "",
     "html": "",
