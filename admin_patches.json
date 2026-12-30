@@ -22,7 +22,7 @@
   {
     "id": 1798372940443,
     "name": "Watch Video Analytics",
-    "enabled": false,
+    "enabled": true,
     "targetSelector": "",
     "css": "",
     "html": "",
