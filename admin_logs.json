@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798697014872,
+    "time": "31/12/2026, 12:03:34",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Photo Post",
+    "target": "এসব মাল দেখলে মাথা ঠিক থাকে না",
+    "details": "-1003809465750"
+  },
+  {
     "id": 1798697011589,
     "time": "31/12/2026, 12:03:31",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Edit Video",
     "target": "মডেলিং মালের ফিগার এবং জিনিস গুলো অস্থির",
     "details": "Published"
-  },
-  {
-    "id": 1798302623719,
-    "time": "26/12/2026, 22:30:23",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Quick Edit Video",
-    "target": "এই করা খানকির দুইটা অস্থির ভিডিও",
-    "details": "Updated (Auto-Sync)"
   }
 ]
