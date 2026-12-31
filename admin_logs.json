@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798725438452,
+    "time": "31/12/2026, 19:57:18",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Quick Edit Video",
+    "target": "অনামিকা সব একসাথে  ভিডিও উফ🥵",
+    "details": "Updated (Auto-Sync)"
+  },
+  {
     "id": 1798717446804,
     "time": "31/12/2026, 17:44:06",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Delete CinePatch",
     "target": "ss-home-sparkle-tutorial-btn",
     "details": ""
-  },
-  {
-    "id": 1798304705038,
-    "time": "26/12/2026, 23:05:05",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "সব ভিডিও এক পেজে (পেজিনেশন বন্ধ)",
-    "details": "Active"
   }
 ]
