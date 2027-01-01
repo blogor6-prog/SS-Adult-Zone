@@ -1,5 +1,14 @@
 [
   {
+    "id": 1798810822209,
+    "time": "01/01/2027, 19:40:22",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Telegram Photo Post",
+    "target": "প্রিয় নায়িকার সাথে এটা অন্যায় হলো",
+    "details": "-1003809465750"
+  },
+  {
     "id": 1798810816669,
     "time": "01/01/2027, 19:40:16",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Telegram Photo Post",
     "target": "বন্ধুর গার্লফ্রেন্ডকে ডেকে এনে জোরপূর্বক একটু ভালোবাসা দিয়ে দ",
     "details": "-1003809465750"
-  },
-  {
-    "id": 1798369762304,
-    "time": "27/12/2026, 17:09:22",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "AdminPatch Engine",
-    "target": "ss-tg-watch-download-buttons",
-    "details": "Active"
   }
 ]
